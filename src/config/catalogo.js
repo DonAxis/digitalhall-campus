@@ -20,6 +20,48 @@ export const LINEAS = [
           { n: 4, titulo: 'Programación en Python y depuración', estado: 'planeado' },
         ],
       },
+      {
+        id: 'matematicas',
+        titulo: 'Matemáticas Fundamentales',
+        publico: 'Para jóvenes y adultos que quieren dominar por fin las operaciones básicas, sin tono infantil. De 15 años en adelante.',
+        niveles: [
+          { n: 1, titulo: 'Cálculo mental y tablas', estado: 'proximamente' },
+          { n: 2, titulo: 'Fracciones, decimales y porcentajes', estado: 'planeado' },
+          { n: 3, titulo: 'Proporciones, regla de tres y gráficas', estado: 'planeado' },
+          { n: 4, titulo: 'Álgebra básica', estado: 'planeado' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'cursos',
+    titulo: 'Cursos',
+    descripcion: 'Cursos de una sola pieza para mejorar una habilidad concreta. Cada uno tiene su propio certificado.',
+    cursos: [
+      {
+        id: 'comprension-lectora',
+        titulo: 'Comprensión lectora',
+        lema: 'Deja de copiar: lee, entiende y contesta.',
+        publico: 'Para universitarios que lo toman al mismo tiempo que su carrera.',
+        lecciones: 6,
+        estado: 'proximamente',
+      },
+      {
+        id: 'gramatica-y-ortografia',
+        titulo: 'Escribe sin errores',
+        lema: 'El corrector sugiere, tú decides.',
+        publico: 'Gramática y ortografía para exámenes, trabajos escritos y correos del trabajo.',
+        lecciones: 7,
+        estado: 'proximamente',
+      },
+      {
+        id: 'tecnicas-de-estudio',
+        titulo: 'Primero tú, luego la IA',
+        lema: 'Técnicas de estudio en tiempos de IA.',
+        publico: 'Para estudiar de verdad y usar la IA para practicar, no para que piense por ti.',
+        lecciones: 7,
+        estado: 'proximamente',
+      },
     ],
   },
 ]

@@ -45,7 +45,8 @@ export default function Inicio() {
           <h2 className="font-serif text-3xl font-bold text-hall-navy mb-2">{linea.titulo}</h2>
           <p className="text-hall-dark/70 mb-8 max-w-2xl">{linea.descripcion}</p>
 
-          {linea.cursos.map((curso) => (
+          <div className={linea.cursos.some((c) => c.niveles) ? 'space-y-6' : 'grid sm:grid-cols-2 lg:grid-cols-3 gap-5'}>
+          {linea.cursos.map((curso) => curso.niveles ? (
             <article key={curso.id} className="bg-white rounded-lg border border-hall-navy/10 shadow-sm p-6 sm:p-8">
               <h3 className="font-serif text-2xl font-bold text-hall-navy mb-1">{curso.titulo}</h3>
               <p className="text-hall-dark/70 mb-6">{curso.publico}</p>
@@ -61,7 +62,18 @@ export default function Inicio() {
                 ))}
               </ol>
             </article>
+          ) : (
+            <article key={curso.id} className="bg-white rounded-lg border border-hall-navy/10 shadow-sm p-6 flex flex-col">
+              <h3 className="font-serif text-2xl font-bold text-hall-navy mb-1">{curso.titulo}</h3>
+              <p className="text-hall-navy/80 italic mb-3">{curso.lema}</p>
+              <p className="text-hall-dark/70 flex-1 mb-4">{curso.publico}</p>
+              <div className="flex items-center justify-between">
+                <span className="text-sm text-hall-dark/60">{curso.lecciones} lecciones</span>
+                <span className={`text-xs px-2 py-1 rounded ${etiquetaEstado(curso.estado)}`}>{ESTADOS[curso.estado]}</span>
+              </div>
+            </article>
           ))}
+          </div>
         </section>
       ))}
 
