@@ -39,11 +39,16 @@ export default function Inicio() {
         </div>
       </section>
 
-      {/* Catálogo */}
+      {/* Catálogo: todos los cursos en una sola sección (#rutas es el ancla de "Ver cursos") */}
+      <section id="rutas" className="max-w-6xl mx-auto px-4 py-16 scroll-mt-4">
+        <h2 className="font-serif text-3xl sm:text-4xl font-bold text-hall-navy mb-2">Nuestros cursos</h2>
+        <p className="text-hall-dark/70 mb-12 max-w-2xl">
+          {LINEAS.reduce((n, l) => n + l.cursos.length, 0)} cursos en preparación: rutas completas por niveles y cursos de una sola pieza.
+        </p>
       {LINEAS.map((linea) => (
-        <section key={linea.id} id={linea.id} className="max-w-6xl mx-auto px-4 py-16 scroll-mt-4">
-          <h2 className="font-serif text-3xl font-bold text-hall-navy mb-2">{linea.titulo}</h2>
-          <p className="text-hall-dark/70 mb-8 max-w-2xl">{linea.descripcion}</p>
+        <div key={linea.id} id={linea.id === 'rutas' ? undefined : linea.id} className="mb-14 last:mb-0 scroll-mt-4">
+          <h3 className="font-serif text-2xl font-bold text-hall-navy mb-1">{linea.titulo}</h3>
+          <p className="text-hall-dark/70 mb-6 max-w-2xl">{linea.descripcion}</p>
 
           <div className={linea.cursos.some((c) => c.niveles) ? 'space-y-6' : 'grid sm:grid-cols-2 lg:grid-cols-3 gap-5'}>
           {linea.cursos.map((curso) => curso.niveles ? (
@@ -74,8 +79,9 @@ export default function Inicio() {
             </article>
           ))}
           </div>
-        </section>
+        </div>
       ))}
+      </section>
 
       {/* Cómo funciona */}
       <section id="como-funciona" className="bg-white border-y border-hall-navy/10 scroll-mt-4">
