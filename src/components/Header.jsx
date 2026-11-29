@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { MARCA } from '../config/marca.js'
+import { useSesion } from '../auth/Sesion.jsx'
 
 export const Header = () => (
   <header className="bg-hall-navy text-white shadow-md">
@@ -12,10 +13,24 @@ export const Header = () => (
         </div>
       </Link>
       <nav className="flex items-center gap-5 text-sm">
-        <a href="#rutas" className="text-gray-300 hover:text-hall-gold transition-colors">Cursos</a>
-        <a href="#como-funciona" className="text-gray-300 hover:text-hall-gold transition-colors hidden sm:inline">Cómo funciona</a>
-        <a href={MARCA.biblioteca} className="text-gray-300 hover:text-hall-gold transition-colors">Biblioteca</a>
+        <a href="/#rutas" className="text-gray-300 hover:text-hall-gold transition-colors">Cursos</a>
+        <a href="/#como-funciona" className="text-gray-300 hover:text-hall-gold transition-colors hidden sm:inline">Cómo funciona</a>
+        <a href={MARCA.biblioteca} className="text-gray-300 hover:text-hall-gold transition-colors hidden sm:inline">Biblioteca</a>
+        <BotonCuenta />
       </nav>
     </div>
   </header>
 )
+
+const BotonCuenta = () => {
+  const { usuario, cargando } = useSesion()
+  if (cargando) return <span className="w-20" />
+  return (
+    <Link
+      to={usuario ? '/mi-cuenta' : '/entrar'}
+      className="border border-hall-gold text-hall-gold px-3 py-1.5 rounded hover:bg-hall-gold hover:text-hall-navy transition-colors"
+    >
+      {usuario ? 'Mi cuenta' : 'Entrar'}
+    </Link>
+  )
+}
