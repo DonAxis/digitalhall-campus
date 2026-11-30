@@ -5,6 +5,7 @@ import { auth } from '../firebase.js'
 import { useSesion } from '../auth/Sesion.jsx'
 import { mensajeDeError } from '../auth/errores.js'
 import { Tarjeta, Aviso, ajustesDeCorreo } from '../auth/Formulario.jsx'
+import { VitrinaEjemplo } from '../components/VitrinaEjemplo.jsx'
 
 const BotonSecundario = (props) => (
   <button
@@ -34,14 +35,15 @@ export default function MiCuenta() {
   }
 
   return (
-    <Tarjeta titulo="Mi cuenta" subtitulo={usuario.displayName ? `Hola, ${usuario.displayName}.` : undefined}>
+    <>
+    <Tarjeta titulo="Mi cuenta" subtitulo={usuario.displayName ? `Hola, ${usuario.displayName}.` : 'Hola.'}>
       {nueva && <Aviso tipo="ok">¡Listo! Tu cuenta quedó creada. Te enviamos un correo para confirmar tu dirección.</Aviso>}
       <Aviso tipo={mensaje.tipo}>{mensaje.texto}</Aviso>
 
       <dl className="text-sm mb-6 space-y-2">
         <div>
           <dt className="font-semibold text-hall-navy">Correo</dt>
-          <dd>{usuario.email}</dd>
+          <dd className="break-words [overflow-wrap:anywhere]">{usuario.email}</dd>
         </div>
         <div>
           <dt className="font-semibold text-hall-navy">Estado del correo</dt>
@@ -66,5 +68,7 @@ export default function MiCuenta() {
         Cerrar sesión
       </button>
     </Tarjeta>
+    <VitrinaEjemplo />
+    </>
   )
 }

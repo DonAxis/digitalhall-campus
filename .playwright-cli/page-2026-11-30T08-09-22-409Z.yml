@@ -1,0 +1,191 @@
+- generic [ref=f1e3]:
+  - banner [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - link [ref=f1e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f1e7]
+        - generic [ref=f1e8]:
+          - paragraph [ref=f1e9]: HALL
+          - paragraph [ref=f1e10]: Campus
+      - navigation [ref=f1e11]:
+        - link "Cursos" [ref=f1e12] [cursor=pointer]:
+          - /url: /#rutas
+  - main [ref=f1e13]:
+    - generic [ref=f1e15]:
+      - generic [ref=f1e16]:
+        - strong [ref=f1e17]: Vista de ejemplo.
+        - text: Así se verá tu vitrina cuando abran los cursos. Los datos de esta sección son inventados.
+      - generic [ref=f1e18]:
+        - generic [ref=f1e19]:
+          - heading "Tus medallas" [level=2] [ref=f1e20]
+          - paragraph [ref=f1e21]: Matemáticas Fundamentales · Nivel 1
+          - list [ref=f1e22]:
+            - listitem [ref=f1e23]:
+              - button "Sumar y restar mentalmente Oro · 100 %" [ref=f1e24] [cursor=pointer]:
+                - generic [ref=f1e31]: Sumar y restar mentalmente
+                - generic [ref=f1e32]: Oro · 100 %
+            - listitem [ref=f1e33]:
+              - button "Las tablas no son 100 datos Plata · 95 % o más" [ref=f1e34] [cursor=pointer]:
+                - generic [ref=f1e41]: Las tablas no son 100 datos
+                - generic [ref=f1e42]: Plata · 95 % o más
+            - listitem [ref=f1e43]:
+              - button "Las tablas difíciles Bronce · 90 % o más" [ref=f1e44] [cursor=pointer]:
+                - generic [ref=f1e51]: Las tablas difíciles
+                - generic [ref=f1e52]: Bronce · 90 % o más
+            - listitem [ref=f1e53]:
+              - button "Multiplicar números grandes Oro · 100 %" [ref=f1e54] [cursor=pointer]:
+                - generic [ref=f1e61]: Multiplicar números grandes
+                - generic [ref=f1e62]: Oro · 100 %
+            - listitem [ref=f1e63]:
+              - button "Lección 5" [disabled] [ref=f1e64]
+            - listitem [ref=f1e69]:
+              - button "Medalla oculta" [disabled] [ref=f1e70]:
+                - img [aria-hidden] [ref=f1e71]:
+                  - generic [ref=f1e74]: "?"
+        - generic [ref=f1e76]:
+          - heading "Días practicados" [level=2] [ref=f1e77]
+          - paragraph [ref=f1e78]:
+            - text: "Noviembre:"
+            - strong [ref=f1e79]: 16 días
+            - text: ". Sin rachas que se pierdan: cada día cuenta."
+          - generic [aria-hidden] [ref=f1e80]:
+            - generic [ref=f1e81]: L
+            - generic [ref=f1e82]: M
+            - generic [ref=f1e83]: M
+            - generic [ref=f1e84]: J
+            - generic [ref=f1e85]: V
+            - generic [ref=f1e86]: S
+            - generic [ref=f1e87]: D
+          - list [ref=f1e88]:
+            - listitem [aria-hidden] [ref=f1e89]
+            - listitem [aria-hidden] [ref=f1e90]
+            - listitem [aria-hidden] [ref=f1e91]
+            - listitem [aria-hidden] [ref=f1e92]
+            - listitem [aria-hidden] [ref=f1e93]
+            - listitem [aria-hidden] [ref=f1e94]
+            - listitem [ref=f1e95]:
+              - generic [ref=f1e96]: Sin práctica el
+              - text: "1"
+            - listitem [ref=f1e97]:
+              - generic [ref=f1e98]: Practicaste el
+              - text: "2"
+            - listitem [ref=f1e99]:
+              - generic [ref=f1e100]: Practicaste el
+              - text: "3"
+            - listitem [ref=f1e101]:
+              - generic [ref=f1e102]: Sin práctica el
+              - text: "4"
+            - listitem [ref=f1e103]:
+              - generic [ref=f1e104]: Practicaste el
+              - text: "5"
+            - listitem [ref=f1e105]:
+              - generic [ref=f1e106]: Practicaste el
+              - text: "6"
+            - listitem [ref=f1e107]:
+              - generic [ref=f1e108]: Sin práctica el
+              - text: "7"
+            - listitem [ref=f1e109]:
+              - generic [ref=f1e110]: Sin práctica el
+              - text: "8"
+            - listitem [ref=f1e111]:
+              - generic [ref=f1e112]: Practicaste el
+              - text: "9"
+            - listitem [ref=f1e113]:
+              - generic [ref=f1e114]: Practicaste el
+              - text: "10"
+            - listitem [ref=f1e115]:
+              - generic [ref=f1e116]: Sin práctica el
+              - text: "11"
+            - listitem [ref=f1e117]:
+              - generic [ref=f1e118]: Practicaste el
+              - text: "12"
+            - listitem [ref=f1e119]:
+              - generic [ref=f1e120]: Practicaste el
+              - text: "13"
+            - listitem [ref=f1e121]:
+              - generic [ref=f1e122]: Sin práctica el
+              - text: "14"
+            - listitem [ref=f1e123]:
+              - generic [ref=f1e124]: Sin práctica el
+              - text: "15"
+            - listitem [ref=f1e125]:
+              - generic [ref=f1e126]: Practicaste el
+              - text: "16"
+            - listitem [ref=f1e127]:
+              - generic [ref=f1e128]: Practicaste el
+              - text: "17"
+            - listitem [ref=f1e129]:
+              - generic [ref=f1e130]: Sin práctica el
+              - text: "18"
+            - listitem [ref=f1e131]:
+              - generic [ref=f1e132]: Practicaste el
+              - text: "19"
+            - listitem [ref=f1e133]:
+              - generic [ref=f1e134]: Sin práctica el
+              - text: "20"
+            - listitem [ref=f1e135]:
+              - generic [ref=f1e136]: Sin práctica el
+              - text: "21"
+            - listitem [ref=f1e137]:
+              - generic [ref=f1e138]: Sin práctica el
+              - text: "22"
+            - listitem [ref=f1e139]:
+              - generic [ref=f1e140]: Practicaste el
+              - text: "23"
+            - listitem [ref=f1e141]:
+              - generic [ref=f1e142]: Practicaste el
+              - text: "24"
+            - listitem [ref=f1e143]:
+              - generic [ref=f1e144]: Sin práctica el
+              - text: "25"
+            - listitem [ref=f1e145]:
+              - generic [ref=f1e146]: Practicaste el
+              - text: "26"
+            - listitem [ref=f1e147]:
+              - generic [ref=f1e148]: Practicaste el
+              - text: "27"
+            - listitem [ref=f1e149]:
+              - generic [ref=f1e150]: Sin práctica el
+              - text: "28"
+            - listitem [ref=f1e151]:
+              - generic [ref=f1e152]: Sin práctica el
+              - text: "29"
+            - listitem [ref=f1e153]:
+              - generic [ref=f1e154]: Practicaste el
+              - text: "30"
+        - generic [ref=f1e156]:
+          - heading "Trofeo del Nivel 1" [level=2] [ref=f1e157]
+          - paragraph [ref=f1e158]: Aprueba las 6 lecciones y el examen final para ganarlo con Roberto.
+          - paragraph [ref=f1e161]: 4 de 6 lecciones
+        - generic [ref=f1e162]:
+          - heading "Salón de fama" [level=2] [ref=f1e163]
+          - paragraph [ref=f1e164]: Noviembre · días practicados. Solo aparece quien lo acepta, con el apodo que elige.
+          - list [ref=f1e165]:
+            - listitem [ref=f1e166]:
+              - generic [ref=f1e167]: "1"
+              - generic [ref=f1e168]: Cometa
+              - generic [ref=f1e169]: 22 días
+            - listitem [ref=f1e170]:
+              - generic [ref=f1e171]: "2"
+              - generic [ref=f1e172]: La de las tablas
+              - generic [ref=f1e173]: 20 días
+            - listitem [ref=f1e174]:
+              - generic [ref=f1e175]: "3"
+              - generic [ref=f1e176]: Profe en pausa
+              - generic [ref=f1e177]: 18 días
+            - listitem [ref=f1e178]:
+              - generic [ref=f1e179]: "4"
+              - generic [ref=f1e180]: Tú
+              - generic [ref=f1e181]: 16 días
+            - listitem [ref=f1e182]:
+              - generic [ref=f1e183]: "5"
+              - generic [ref=f1e184]: Nopalito
+              - generic [ref=f1e185]: 15 días
+  - contentinfo [ref=f1e186]:
+    - generic [ref=f1e187]:
+      - paragraph [ref=f1e188]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f1e189]:
+        - link "Aviso de privacidad" [ref=f1e190] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f1e191] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

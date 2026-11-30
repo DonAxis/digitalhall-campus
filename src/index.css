@@ -3,7 +3,96 @@
 @tailwind utilities;
 
 @layer base {
+  html {
+    /* El encabezado no tapa el destino de los enlaces #rutas y #como-funciona */
+    scroll-padding-top: 1rem;
+    -webkit-text-size-adjust: 100%;
+  }
   body {
     @apply bg-hall-cream text-hall-dark antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  /* Superficies del navegador con los colores de la marca */
+  ::selection {
+    @apply bg-hall-gold/40 text-hall-dark;
+  }
+  input {
+    caret-color: theme('colors.hall.navy');
+  }
+  input[type='checkbox'] {
+    accent-color: theme('colors.hall.navy');
+  }
+  a {
+    text-underline-offset: 0.2em;
+  }
+  :focus-visible {
+    outline: 2px solid theme('colors.hall.gold');
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  /* Botones: respuesta inmediata al presionar */
+  button,
+  .presionable {
+    transition-property: transform, background-color, color, border-color, filter;
+    transition-duration: 160ms;
+    transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+    touch-action: manipulation;
+    user-select: none;
+  }
+  button:not(:disabled):active,
+  .presionable:active {
+    transform: scale(0.97);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    button:not(:disabled):active,
+    .presionable:active {
+      transform: none;
+    }
+  }
+}
+
+@layer components {
+  /* Reloj de los retos con tiempo: la barra se vacía en `animation-duration` */
+  .reloj {
+    animation: reloj linear forwards;
+  }
+  @keyframes reloj {
+    from { transform: scaleX(1); }
+    to { transform: scaleX(0); }
+  }
+  /* Entrada de un resultado o una respuesta: sube y aparece */
+  .aparecer {
+    animation: aparecer 420ms cubic-bezier(0.23, 1, 0.32, 1) both;
+  }
+  @keyframes aparecer {
+    from { opacity: 0; transform: translateY(8px); filter: blur(2px); }
+    to { opacity: 1; transform: none; filter: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .aparecer { animation: none; }
+  }
+}
+
+@layer components {
+  /* Vía del mapa de metro para niveles que aún no empiezan */
+  .via-punteada-v {
+    background: repeating-linear-gradient(180deg, rgb(26 39 68 / 0.18) 0 10px, transparent 10px 16px);
+  }
+  .via-punteada-h {
+    background: repeating-linear-gradient(90deg, rgb(26 39 68 / 0.18) 0 10px, transparent 10px 16px);
+  }
+}
+
+@layer components {
+  /* "Conoce a los profesores": las 5 tarjetas son ventanas de una misma foto.
+     El reflector y los rayos salen del pecho de Levi (tarjeta 0) y siguen en las
+     demás: cada tarjeta corre el centro según su lugar (--i) y el hueco entre
+     tarjetas (1rem, el gap-4 de la lista). */
+  .escenario {
+    --cx: calc(40% - var(--i, 0) * (100% + 1rem));
+    --cy: 42%;
+    background:
+      radial-gradient(ellipse 420% 150% at var(--cx) var(--cy), rgb(255 196 120 / 0.30) 0%, rgb(255 170 90 / 0.12) 30%, transparent 70%),
+      repeating-conic-gradient(from 0deg at var(--cx) var(--cy), #241e1d 0deg 10deg, #121419 10deg 20deg);
   }
 }

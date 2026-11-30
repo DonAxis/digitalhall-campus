@@ -1,6 +1,8 @@
 /** @type {import('tailwindcss').Config} */
 // Colores de la marca HALL (los mismos que la Biblioteca Digital).
 export default {
+  // En celular, :hover solo aplica donde existe puntero real (evita botones "pegados").
+  future: { hoverOnlyWhenSupported: true },
   content: ['./index.html', './src/**/*.{js,jsx}'],
   theme: {
     extend: {

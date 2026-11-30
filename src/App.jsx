@@ -10,11 +10,15 @@ import Registro from './pages/Registro.jsx'
 import Recuperar from './pages/Recuperar.jsx'
 import MiCuenta from './pages/MiCuenta.jsx'
 import Privacidad from './pages/Privacidad.jsx'
+import { VitrinaEjemplo } from './components/VitrinaEjemplo.jsx'
+
+// Vista de la vitrina sin iniciar sesión: solo en la página de prueba y en local.
+const verEjemplos = import.meta.env.DEV || import.meta.env.MODE === 'pruebas'
 
 export default function App() {
   return (
     <SesionProvider>
-      <div className="min-h-screen flex flex-col">
+      <div className="min-h-[100dvh] flex flex-col">
         <Header />
         <main className="flex-1">
           <Routes>
@@ -26,6 +30,7 @@ export default function App() {
             <Route path="/recuperar" element={<Recuperar />} />
             <Route path="/mi-cuenta" element={<SoloConSesion><MiCuenta /></SoloConSesion>} />
             <Route path="/privacidad" element={<Privacidad />} />
+            {verEjemplos && <Route path="/ejemplo-vitrina" element={<div className="pt-14"><VitrinaEjemplo /></div>} />}
             <Route path="*" element={<NoEncontrado />} />
           </Routes>
         </main>

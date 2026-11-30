@@ -14,7 +14,7 @@ export const LINEAS = [
         titulo: 'Lógica para pensar mejor',
         publico: 'Para cualquiera que quiera razonar con más claridad: del razonamiento paso a paso hasta programar en Python.',
         niveles: [
-          { n: 1, titulo: 'Lógica y razonamiento', estado: 'proximamente' },
+          { n: 1, titulo: 'Lógica y razonamiento', estado: 'proximamente', avance: { conVideo: 4, total: 6 } },
           { n: 2, titulo: 'Algoritmos y resolución de problemas', estado: 'planeado' },
           { n: 3, titulo: 'Pseudocódigo y diagramas de flujo', estado: 'planeado' },
           { n: 4, titulo: 'Programación en Python y depuración', estado: 'planeado' },
@@ -25,7 +25,7 @@ export const LINEAS = [
         titulo: 'Matemáticas Fundamentales',
         publico: 'Para jóvenes y adultos que quieren dominar por fin las operaciones básicas, sin tono infantil. De 15 años en adelante.',
         niveles: [
-          { n: 1, titulo: 'Cálculo mental y tablas', estado: 'proximamente' },
+          { n: 1, titulo: 'Cálculo mental y tablas', estado: 'proximamente', avance: { conVideo: 4, total: 6 } },
           { n: 2, titulo: 'Fracciones, decimales y porcentajes', estado: 'planeado' },
           { n: 3, titulo: 'Proporciones, regla de tres y gráficas', estado: 'planeado' },
           { n: 4, titulo: 'Álgebra básica', estado: 'planeado' },
@@ -44,6 +44,7 @@ export const LINEAS = [
         lema: 'Deja de copiar: lee, entiende y contesta.',
         publico: 'Para universitarios que lo toman al mismo tiempo que su carrera.',
         lecciones: 6,
+        avance: { conVideo: 2, total: 6 },
         estado: 'proximamente',
       },
       {
@@ -52,6 +53,7 @@ export const LINEAS = [
         lema: 'El corrector sugiere, tú decides.',
         publico: 'Gramática y ortografía para exámenes, trabajos escritos y correos del trabajo.',
         lecciones: 7,
+        avance: { conVideo: 4, total: 7 },
         estado: 'proximamente',
       },
       {
@@ -60,11 +62,16 @@ export const LINEAS = [
         lema: 'Técnicas de estudio en tiempos de IA.',
         publico: 'Para estudiar de verdad y usar la IA para practicar, no para que piense por ti.',
         lecciones: 7,
+        avance: { conVideo: 5, total: 7 },
         estado: 'proximamente',
       },
     ],
   },
 ]
+
+// Avance real de la producción (lecciones con video terminado). Sale de
+// administracion/avances.json: al entregar una lección, actualizar aquí y la fecha.
+export const FECHA_AVANCE = '30 de noviembre de 2026'
 
 export const ESTADOS = {
   disponible: 'Disponible',
