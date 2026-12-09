@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { MARCA } from '../config/marca.js'
 import { LINEAS, ESTADOS, FECHA_AVANCE } from '../config/catalogo.js'
 import { MUESTRAS } from '../config/muestras.js'
@@ -24,6 +24,20 @@ export default function Inicio() {
     setReto(id)
     document.getElementById('pruebalo')?.scrollIntoView({ behavior: 'smooth' })
   }
+
+  // Enlaces desde otras páginas (p. ej. orientación de la biblioteca):
+  // #curso-<id> baja a ese curso y #reto-<id> abre su reto de muestra.
+  // El navegador no puede bajar solo porque la sección aún no existe al cargar.
+  useEffect(() => {
+    const ancla = decodeURIComponent(location.hash.slice(1))
+    if (!ancla) return
+    let destino = ancla
+    if (ancla.startsWith('reto-') && MUESTRAS[ancla.slice(5)]) {
+      setReto(ancla.slice(5))
+      destino = 'pruebalo'
+    }
+    requestAnimationFrame(() => document.getElementById(destino)?.scrollIntoView())
+  }, [])
 
   return (
     <>
