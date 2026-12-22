@@ -415,7 +415,12 @@
     {
      "n": "01",
      "titulo": "Tu letra hoy",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "02",
@@ -465,7 +470,12 @@
     {
      "n": "01",
      "titulo": "La punta plana",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "02",
@@ -515,7 +525,12 @@
     {
      "n": "01",
      "titulo": "El plumón y la presión",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "02",
