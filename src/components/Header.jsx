@@ -13,7 +13,7 @@ export const Header = () => (
         </div>
       </Link>
       <nav className="flex items-center gap-5 text-sm">
-        <a href="/#rutas" className="text-gray-300 hover:text-hall-gold transition-colors">Cursos</a>
+        <Link to="/cursos" className="text-gray-300 hover:text-hall-gold transition-colors">Cursos</Link>
         <a href="/#como-funciona" className="text-gray-300 hover:text-hall-gold transition-colors hidden sm:inline">Cómo funciona</a>
         <a href={MARCA.biblioteca} className="text-gray-300 hover:text-hall-gold transition-colors hidden sm:inline">Biblioteca</a>
         <BotonCuenta />

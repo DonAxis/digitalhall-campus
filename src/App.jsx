@@ -1,7 +1,7 @@
 import { Routes, Route } from 'react-router-dom'
 import { Header } from './components/Header.jsx'
 import { Footer } from './components/Footer.jsx'
-import { SesionProvider, SoloConSesion } from './auth/Sesion.jsx'
+import { SesionProvider, SoloConSesion, SoloAdmin } from './auth/Sesion.jsx'
 import Inicio from './pages/Inicio.jsx'
 import NoEncontrado from './pages/NoEncontrado.jsx'
 import Avances from './pages/Avances.jsx'
@@ -10,6 +10,10 @@ import Registro from './pages/Registro.jsx'
 import Recuperar from './pages/Recuperar.jsx'
 import MiCuenta from './pages/MiCuenta.jsx'
 import Privacidad from './pages/Privacidad.jsx'
+import Cursos from './pages/Cursos.jsx'
+import Curso from './pages/Curso.jsx'
+import Leccion from './pages/Leccion.jsx'
+import Admin from './pages/Admin.jsx'
 import { VitrinaEjemplo } from './components/VitrinaEjemplo.jsx'
 
 // Vista de la vitrina sin iniciar sesión: solo en la página de prueba y en local.
@@ -30,6 +34,10 @@ export default function App() {
             <Route path="/recuperar" element={<Recuperar />} />
             <Route path="/mi-cuenta" element={<SoloConSesion><MiCuenta /></SoloConSesion>} />
             <Route path="/privacidad" element={<Privacidad />} />
+            <Route path="/cursos" element={<Cursos />} />
+            <Route path="/cursos/:id" element={<Curso />} />
+            <Route path="/cursos/:id/:n" element={<SoloConSesion><Leccion /></SoloConSesion>} />
+            <Route path="/admin" element={<SoloConSesion><SoloAdmin><Admin /></SoloAdmin></SoloConSesion>} />
             {verEjemplos && <Route path="/ejemplo-vitrina" element={<div className="pt-14"><VitrinaEjemplo /></div>} />}
             <Route path="*" element={<NoEncontrado />} />
           </Routes>

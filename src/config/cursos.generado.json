@@ -1,0 +1,999 @@
+{
+ "generado": "2026-12-22",
+ "cursos": [
+  {
+   "id": "logica-1-razonamiento",
+   "ruta": "logica",
+   "rutaTitulo": "Lógica para pensar mejor",
+   "nivel": 1,
+   "titulo": "Lógica y razonamiento",
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "Pensar paso a paso",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "Patrones y secuencias",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "Verdadero o falso",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "Si… entonces… si no",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "Deducir y descartar",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "06",
+     "titulo": "Seguir un proceso: cajas, contadores y repeticiones",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "logica-2-algoritmos",
+   "ruta": "logica",
+   "rutaTitulo": "Lógica para pensar mejor",
+   "nivel": 2,
+   "titulo": "Algoritmos y resolución de problemas",
+   "borrador": true,
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "¿Qué es un algoritmo?",
+     "archivos": []
+    }
+   ]
+  },
+  {
+   "id": "matematicas-1-calculo-mental",
+   "ruta": "matematicas",
+   "rutaTitulo": "Matemáticas Fundamentales",
+   "nivel": 1,
+   "titulo": "Cálculo mental y tablas",
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "Sumar y restar mentalmente",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "Las tablas no son 100 datos",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "Las tablas difíciles: 3, 4, 6, 7 y 8",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "Multiplicar números grandes mentalmente",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "Dividir es multiplicar al revés",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "06",
+     "titulo": "¿El resultado tiene sentido?",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dibujo-1-fundamentos",
+   "ruta": "dibujo",
+   "rutaTitulo": "Dibujo",
+   "nivel": 1,
+   "titulo": "Fundamentos",
+   "borrador": true,
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "Empieza con lo que tienes",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "Control del trazo",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "Ver en formas",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "Medir lo que ves",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "Valor: del blanco al negro",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "06",
+     "titulo": "Luz y sombra",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "07",
+     "titulo": "Perspectiva",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "08",
+     "titulo": "Composición y proyecto final",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dibujo-2-paisaje",
+   "ruta": "dibujo",
+   "rutaTitulo": "Dibujo",
+   "nivel": 2,
+   "titulo": "Paisaje",
+   "borrador": true,
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "Planos y profundidad",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "Árboles y vegetación",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "Rocas y montañas",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "Agua y reflejos",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "Cielo y nubes",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "06",
+     "titulo": "Construcciones en el paisaje",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "07",
+     "titulo": "Proyecto final de paisaje",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dibujo-3-rostros",
+   "ruta": "dibujo",
+   "rutaTitulo": "Dibujo",
+   "nivel": 3,
+   "titulo": "Rostros",
+   "borrador": true,
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "Proporciones de la cabeza",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "La cabeza en el espacio",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "Ojos y cejas",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "Nariz y boca",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "Orejas y cabello",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "06",
+     "titulo": "Luz en el rostro",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "07",
+     "titulo": "Expresiones y retrato final",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "caligrafia-1-cursiva",
+   "ruta": "caligrafia",
+   "rutaTitulo": "Caligrafía",
+   "nivel": 1,
+   "titulo": "Letra cursiva",
+   "borrador": true,
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "Tu letra hoy",
+     "archivos": []
+    },
+    {
+     "n": "02",
+     "titulo": "Inclinación y movimiento",
+     "archivos": []
+    },
+    {
+     "n": "03",
+     "titulo": "Las letras del óvalo",
+     "archivos": []
+    },
+    {
+     "n": "04",
+     "titulo": "Puentes y subidas",
+     "archivos": []
+    },
+    {
+     "n": "05",
+     "titulo": "Altas y colas",
+     "archivos": []
+    },
+    {
+     "n": "06",
+     "titulo": "Uniones y espaciado",
+     "archivos": []
+    },
+    {
+     "n": "07",
+     "titulo": "Mayúsculas y números",
+     "archivos": []
+    },
+    {
+     "n": "08",
+     "titulo": "Rápida y legible: proyecto final",
+     "archivos": []
+    }
+   ]
+  },
+  {
+   "id": "caligrafia-2-gotica",
+   "ruta": "caligrafia",
+   "rutaTitulo": "Caligrafía",
+   "nivel": 2,
+   "titulo": "Letra gótica",
+   "borrador": true,
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "La punta plana",
+     "archivos": []
+    },
+    {
+     "n": "02",
+     "titulo": "El asta y el ritmo",
+     "archivos": []
+    },
+    {
+     "n": "03",
+     "titulo": "Minúsculas rectas",
+     "archivos": []
+    },
+    {
+     "n": "04",
+     "titulo": "Minúsculas con curva quebrada",
+     "archivos": []
+    },
+    {
+     "n": "05",
+     "titulo": "Versales",
+     "archivos": []
+    },
+    {
+     "n": "06",
+     "titulo": "Números y signos del español",
+     "archivos": []
+    },
+    {
+     "n": "07",
+     "titulo": "Espaciado y texto",
+     "archivos": []
+    },
+    {
+     "n": "08",
+     "titulo": "Proyecto final: una pieza útil",
+     "archivos": []
+    }
+   ]
+  },
+  {
+   "id": "caligrafia-3-lettering",
+   "ruta": "caligrafia",
+   "rutaTitulo": "Caligrafía",
+   "nivel": 3,
+   "titulo": "Lettering con plumón de pincel",
+   "borrador": true,
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "El plumón y la presión",
+     "archivos": []
+    },
+    {
+     "n": "02",
+     "titulo": "Los trazos básicos",
+     "archivos": []
+    },
+    {
+     "n": "03",
+     "titulo": "Minúsculas, trazo por trazo",
+     "archivos": []
+    },
+    {
+     "n": "04",
+     "titulo": "Palabras",
+     "archivos": []
+    },
+    {
+     "n": "05",
+     "titulo": "Mayúsculas y variaciones",
+     "archivos": []
+    },
+    {
+     "n": "06",
+     "titulo": "Falsa caligrafía",
+     "archivos": []
+    },
+    {
+     "n": "07",
+     "titulo": "Composición",
+     "archivos": []
+    },
+    {
+     "n": "08",
+     "titulo": "Proyecto final",
+     "archivos": []
+    }
+   ]
+  },
+  {
+   "id": "comprension-lectora",
+   "titulo": "Comprensión lectora",
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "Comprender instrucciones",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf",
+      "hoja-practica.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "La idea principal",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf",
+      "hoja-practica.pdf"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "Interpretar, leer entre líneas",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf",
+      "hoja-practica.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "Datos, tablas y gráficas",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf",
+      "hoja-practica.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "Argumentos y conclusiones",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf",
+      "hoja-practica.pdf"
+     ]
+    },
+    {
+     "n": "06",
+     "titulo": "Lectura crítica",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf",
+      "hoja-practica.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gramatica-y-ortografia",
+   "titulo": "Escribe sin errores",
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "Los errores que más se notan",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "Los acentos sin dudar",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "La coma y el punto",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "Los verbos que todos fallan",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "Oraciones que concuerdan",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "06",
+     "titulo": "Párrafos claros",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "07",
+     "titulo": "El corrector sugiere, tú decides",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-de-estudio",
+   "titulo": "Primero tú, luego la IA",
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "Por qué copiar y pegar no te enseña",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "Apuntes que sí sirven",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf",
+      "mini-clase.mp4"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "Mapas conceptuales y mentales",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "Recordar lo que estudias",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "Métodos de estudio",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "06",
+     "titulo": "Organizar el tiempo de estudio",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "07",
+     "titulo": "Preparar el examen",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "guia",
+     "titulo": "Guía para maestros y papás: acompañar sin hacer la tarea",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hidroponia",
+   "titulo": "Huerto sin tierra",
+   "borrador": true,
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "Cultivar sin tierra",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "De la semilla a la plántula",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "Tu primer sistema, sin bomba ni electricidad",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "La solución nutritiva",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "Raíz flotante, aire para las raíces",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "06",
+     "titulo": "Tubos con agua corriendo",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "07",
+     "titulo": "Plantas grandes: jitomate, chile y pepino",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "08",
+     "titulo": "Cuando algo sale mal",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "09",
+     "titulo": "Cosecha y huerto continuo",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "microverdes",
+   "titulo": "Microverdes en tu ventana",
+   "borrador": true,
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "Qué son los microverdes",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "Tu kit y tu primera charola",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "Oscuridad, luz y riego",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "Cosecha y problemas",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "Las variedades",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ponle-precio",
+   "titulo": "Ponle precio a lo que haces",
+   "borrador": true,
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "¿Cuánto te cuesta una pieza?",
+     "archivos": []
+    },
+    {
+     "n": "02",
+     "titulo": "Lo que se tira también se paga",
+     "archivos": []
+    },
+    {
+     "n": "03",
+     "titulo": "Tu hora también cuesta",
+     "archivos": []
+    },
+    {
+     "n": "04",
+     "titulo": "Los gastos que no se ven",
+     "archivos": []
+    },
+    {
+     "n": "05",
+     "titulo": "Margen no es lo mismo que sobreprecio",
+     "archivos": []
+    },
+    {
+     "n": "06",
+     "titulo": "¿Cuántas tienes que vender?",
+     "archivos": []
+    },
+    {
+     "n": "07",
+     "titulo": "Mirar a la competencia sin copiarla",
+     "archivos": []
+    },
+    {
+     "n": "08",
+     "titulo": "Descuentos, mayoreo y paquetes",
+     "archivos": []
+    },
+    {
+     "n": "09",
+     "titulo": "Cotizar trabajos a la medida",
+     "archivos": []
+    }
+   ]
+  }
+ ]
+}
