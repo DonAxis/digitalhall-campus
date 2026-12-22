@@ -4,6 +4,12 @@ import { useState } from 'react'
 
 const ELENCO = [
   {
+    nombre: 'Sofía',
+    papel: 'Alumna de 20 años. Comete los errores en Primero tú, luego la IA, para que tú no.',
+    img: '/elenco/sofia.webp',
+    frase: 'Antes copiaba todo. Ahora lo explico sola.',
+  },
+  {
     nombre: 'Profesor Levi',
     papel: 'Presenta los cursos. Con levita explica; con mandil se pone a construir.',
     img: '/elenco/levi.webp',
@@ -18,24 +24,18 @@ const ELENCO = [
     brillo: true,
   },
   {
-    nombre: 'Big Man',
+    nombre: 'Copérnico Actual',
     papel: 'Científico invitado. Da las mini clases de Primero tú, luego la IA.',
     img: '/elenco/bigman.webp',
     img2: '/elenco/bigman-globo.webp',
     frase: '¡Primero lo intentas tú!',
   },
   {
-    nombre: 'Renglón',
-    papel: 'Lee rápido y a veces se salta líneas. Acompaña en Comprensión lectora.',
-    img: '/elenco/renglon.webp',
-    img2: '/elenco/renglon-prisa.webp',
-    frase: '¡Ya lo leí! …¿o me salté algo?',
-  },
-  {
-    nombre: 'Sofía',
-    papel: 'Alumna de 20 años. Comete los errores en Primero tú, luego la IA, para que tú no.',
-    img: '/elenco/sofia.webp',
-    frase: 'Antes copiaba todo. Ahora lo explico sola.',
+    nombre: 'Diana',
+    papel: 'Inventora y colega del Profesor Levi. Presenta los cursos nuevos; su brazo mecánico hace la tarea contigo.',
+    img: '/elenco/diana.webp',
+    img2: '/elenco/diana-libreta.webp',
+    frase: '¡Empieza con lo que tienes!',
   },
 ]
 
