@@ -24,7 +24,7 @@ const ELENCO = [
     brillo: true,
   },
   {
-    nombre: 'Copérnico Actual',
+    nombre: 'Copérnico Green',
     papel: 'Científico invitado. Da las mini clases de Primero tú, luego la IA.',
     img: '/elenco/bigman.webp',
     img2: '/elenco/bigman-globo.webp',
