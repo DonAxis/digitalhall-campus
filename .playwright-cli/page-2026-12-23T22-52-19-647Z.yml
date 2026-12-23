@@ -1,0 +1,47 @@
+- generic [ref=f6e3]:
+  - banner [ref=f6e4]:
+    - generic [ref=f6e5]:
+      - link [ref=f6e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f6e7]
+        - generic [ref=f6e8]:
+          - paragraph [ref=f6e9]: HALL
+          - paragraph [ref=f6e10]: Campus
+      - navigation [ref=f6e11]:
+        - link "Cursos" [ref=f6e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f6e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f6e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f6e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f6e16]:
+    - generic [ref=f6e17]:
+      - paragraph [ref=f6e18]: Prueba del motor · hidroponia · lección 06
+      - region "Ejercicios" [ref=f6e19]:
+        - heading "Ejercicios" [level=2] [ref=f6e21]
+        - generic [ref=f6e22]:
+          - generic [ref=f6e23]: Modo profe
+          - generic [ref=f6e24]: Semilla 664672
+          - button "Ver respuestas" [ref=f6e25] [cursor=pointer]
+          - button "Otra semilla" [ref=f6e26] [cursor=pointer]
+        - generic [ref=f6e27]:
+          - list [ref=f6e28]:
+            - listitem [ref=f6e29]: 10 preguntas, una a la vez. No puedes regresar.
+            - listitem [ref=f6e30]: "Cada pregunta tiene su tiempo: de 35 a 90 segundos. Si se acaba, pasa a la siguiente."
+            - listitem [ref=f6e31]:
+              - text: Para aprobar necesitas
+              - generic [ref=f6e32]: 9 de 10
+              - text: (90 %).
+            - listitem [ref=f6e33]: En las preguntas con números, escribe solo la cifra (puedes usar punto o coma).
+          - button "Empezar" [ref=f6e34] [cursor=pointer]
+        - paragraph [ref=f6e35]: "Tu mejor calificación se guarda en tu cuenta. Estos ejercicios son práctica: todavía no cuentan para el certificado."
+  - contentinfo [ref=f6e36]:
+    - generic [ref=f6e37]:
+      - paragraph [ref=f6e38]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f6e39]:
+        - link "Aviso de privacidad" [ref=f6e40] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f6e41] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

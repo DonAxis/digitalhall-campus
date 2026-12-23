@@ -1,0 +1,30 @@
+- generic [ref=f108e3]:
+  - banner [ref=f108e4]:
+    - generic [ref=f108e5]:
+      - link [ref=f108e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f108e7]
+        - generic [ref=f108e8]:
+          - paragraph [ref=f108e9]: HALL
+          - paragraph [ref=f108e10]: Campus
+      - navigation [ref=f108e11]:
+        - link "Cursos" [ref=f108e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f108e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f108e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f108e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f108e16]:
+    - generic [ref=f108e17]:
+      - paragraph [ref=f108e18]: Prueba del motor · matematicas-3-proporciones-y-graficas · lección 05
+      - paragraph [ref=f108e19]: Cargando los ejercicios…
+  - contentinfo [ref=f108e20]:
+    - generic [ref=f108e21]:
+      - paragraph [ref=f108e22]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f108e23]:
+        - link "Aviso de privacidad" [ref=f108e24] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f108e25] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

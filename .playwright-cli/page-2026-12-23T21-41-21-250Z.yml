@@ -1,0 +1,127 @@
+- generic [ref=f44e3]:
+  - banner [ref=f44e4]:
+    - generic [ref=f44e5]:
+      - link [ref=f44e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f44e7]
+        - generic [ref=f44e8]:
+          - paragraph [ref=f44e9]: HALL
+          - paragraph [ref=f44e10]: Campus
+      - navigation [ref=f44e11]:
+        - link "Cursos" [ref=f44e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f44e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f44e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f44e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f44e16]:
+    - generic [ref=f44e17]:
+      - paragraph [ref=f44e18]: Prueba del motor · ponle-precio · lección 02
+      - region "Ejercicios" [ref=f44e19]:
+        - heading "Ejercicios" [level=2] [ref=f44e21]
+        - paragraph [ref=f44e22]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f44e23]:
+          - generic [ref=f44e24]: Modo profe
+          - generic [ref=f44e25]: Semilla 495116
+          - button "Ver respuestas" [ref=f44e26] [cursor=pointer]
+          - button "Otra semilla" [ref=f44e27] [cursor=pointer]
+        - generic [ref=f44e28]: Puedes usar calculadora, pero estima antes cuánto debe dar. Escribe las cantidades con punto decimal (por ejemplo, 12.50); el signo $ es opcional.
+        - list [ref=f44e29]:
+          - listitem [ref=f44e30]:
+            - paragraph [ref=f44e31]: 1. Rendimiento
+            - paragraph [ref=f44e33]: Compras 5 kg de cebolla. Ya pelada, quedan 4.5 kg que sí sirven. ¿Cuál es el rendimiento, en por ciento?
+            - generic [ref=f44e35]:
+              - textbox "Respuesta del ejercicio 1" [ref=f44e36]:
+                - /placeholder: ""
+              - generic [ref=f44e37]: "%"
+          - listitem [ref=f44e38]:
+            - paragraph [ref=f44e39]: 2. Costo útil
+            - paragraph [ref=f44e41]: Pagaste $90 por 3 kg de cebolla. Ya pelada, quedan 1.8 kg. ¿Cuánto cuesta cada kilo que sí sirve?
+            - generic [ref=f44e43]:
+              - generic [ref=f44e44]: $
+              - textbox "Respuesta del ejercicio 2" [ref=f44e45]:
+                - /placeholder: ""
+          - listitem [ref=f44e46]:
+            - paragraph [ref=f44e47]: 3. Costo útil
+            - paragraph [ref=f44e49]: Pagaste $78 por 2 kg de piña. Ya sin cáscara ni centro, quedan 1.2 kg. ¿Cuánto cuesta cada kilo que sí sirve?
+            - generic [ref=f44e51]:
+              - generic [ref=f44e52]: $
+              - textbox "Respuesta del ejercicio 3" [ref=f44e53]:
+                - /placeholder: ""
+          - listitem [ref=f44e54]:
+            - paragraph [ref=f44e55]: 4. Lo que sobra también se paga
+            - paragraph [ref=f44e57]: De un rollo de papel kraft de 1000 cm, que cuesta $100, cortas pliegos de 120 cm. Lo que sobra no sirve.
+            - generic [ref=f44e58]:
+              - generic [ref=f44e59]:
+                - generic [ref=f44e60]: ¿Cuántas pliegos salen?
+                - textbox "¿Cuántas pliegos salen?, ejercicio 4" [ref=f44e61]:
+                  - /placeholder: ""
+                - generic [ref=f44e62]: piezas
+              - generic [ref=f44e63]:
+                - generic [ref=f44e64]: ¿Cuánto cuesta cada una?
+                - generic [ref=f44e65]: $
+                - textbox "¿Cuánto cuesta cada una?, ejercicio 4" [ref=f44e66]:
+                  - /placeholder: ""
+          - listitem [ref=f44e67]:
+            - paragraph [ref=f44e68]: 5. Las que salen mal
+            - paragraph [ref=f44e70]: Un lote de 28 jabones lleva $24 de material por pieza. 3 salen mal y no se venden. ¿Cuánto cuesta el material de cada pieza buena?
+            - generic [ref=f44e72]:
+              - generic [ref=f44e73]: $
+              - textbox "Respuesta del ejercicio 5" [ref=f44e74]:
+                - /placeholder: ""
+          - listitem [ref=f44e75]:
+            - paragraph [ref=f44e76]: 6. Mide tu merma
+            - paragraph [ref=f44e78]: "Mediste el rendimiento de tres lotes: 72 %, 75 % y 66 %. ¿Cuál es el promedio?"
+            - generic [ref=f44e80]:
+              - textbox "Respuesta del ejercicio 6" [ref=f44e81]:
+                - /placeholder: ""
+              - generic [ref=f44e82]: "%"
+          - listitem [ref=f44e83]:
+            - paragraph [ref=f44e84]: 7. ¿Cuál cuenta está bien?
+            - paragraph [ref=f44e86]: Compraste 5 kg en $100 y sirvió 3.25 kg. ¿Cómo sacas el costo del kilo que sí sirve?
+            - radiogroup "Opciones del ejercicio 7" [ref=f44e87]:
+              - radio "$100 ÷ 5 × 3.25" [ref=f44e88] [cursor=pointer]
+              - radio "$100 × 3.25" [ref=f44e89] [cursor=pointer]
+              - radio "$100 ÷ 3.25" [ref=f44e90] [cursor=pointer]
+              - radio "$100 ÷ 5" [ref=f44e91] [cursor=pointer]
+          - listitem [ref=f44e92]:
+            - paragraph [ref=f44e93]: 8. Divide entre lo que salió · repaso de la lección 1
+            - paragraph [ref=f44e95]: El material de un lote de macetas pintadas cuesta $320. Esperabas 19, pero salieron bien 14. ¿Cuánto cuesta el material de cada pieza?
+            - generic [ref=f44e97]:
+              - generic [ref=f44e98]: $
+              - textbox "Respuesta del ejercicio 8" [ref=f44e99]:
+                - /placeholder: ""
+          - listitem [ref=f44e100]:
+            - paragraph [ref=f44e101]: 9. Lo que usaste · repaso de la lección 1
+            - paragraph [ref=f44e103]: Compras un litro de pintura acrílica en $244. Un lote usa 200 ml. ¿Cuánto cuesta el pintura acrílica del lote?
+            - generic [ref=f44e105]:
+              - generic [ref=f44e106]: $
+              - textbox "Respuesta del ejercicio 9" [ref=f44e107]:
+                - /placeholder: ""
+          - listitem [ref=f44e108]:
+            - paragraph [ref=f44e109]: "10. Caso: los tamales de Lupita"
+            - paragraph [ref=f44e111]: Lupita (caso inventado) compra un paquete de 100 hojas de maíz en $65. 10 vienen rotas y no sirven.
+            - generic [ref=f44e112]:
+              - generic [ref=f44e113]:
+                - generic [ref=f44e114]: Rendimiento (%)
+                - textbox "Rendimiento (%), ejercicio 10" [ref=f44e115]:
+                  - /placeholder: ""
+                - generic [ref=f44e116]: "%"
+              - generic [ref=f44e117]:
+                - generic [ref=f44e118]: Costo de cada hoja útil
+                - generic [ref=f44e119]: $
+                - textbox "Costo de cada hoja útil, ejercicio 10" [ref=f44e120]:
+                  - /placeholder: ""
+        - generic [ref=f44e121]:
+          - button "Enviar" [ref=f44e123] [cursor=pointer]
+          - paragraph [ref=f44e124]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f44e125]:
+    - generic [ref=f44e126]:
+      - paragraph [ref=f44e127]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f44e128]:
+        - link "Aviso de privacidad" [ref=f44e129] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f44e130] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

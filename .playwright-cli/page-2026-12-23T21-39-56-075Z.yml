@@ -1,0 +1,30 @@
+- generic [ref=f19e3]:
+  - banner [ref=f19e4]:
+    - generic [ref=f19e5]:
+      - link [ref=f19e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f19e7]
+        - generic [ref=f19e8]:
+          - paragraph [ref=f19e9]: HALL
+          - paragraph [ref=f19e10]: Campus
+      - navigation [ref=f19e11]:
+        - link "Cursos" [ref=f19e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f19e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f19e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f19e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f19e16]:
+    - generic [ref=f19e17]:
+      - paragraph [ref=f19e18]: Prueba del motor · matematicas-1-calculo-mental · lección 01
+      - paragraph [ref=f19e19]: Cargando los ejercicios…
+  - contentinfo [ref=f19e20]:
+    - generic [ref=f19e21]:
+      - paragraph [ref=f19e22]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f19e23]:
+        - link "Aviso de privacidad" [ref=f19e24] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f19e25] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

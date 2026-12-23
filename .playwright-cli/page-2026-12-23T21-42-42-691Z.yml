@@ -1,0 +1,237 @@
+- generic [ref=f55e3]:
+  - banner [ref=f55e4]:
+    - generic [ref=f55e5]:
+      - link [ref=f55e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f55e7]
+        - generic [ref=f55e8]:
+          - paragraph [ref=f55e9]: HALL
+          - paragraph [ref=f55e10]: Campus
+      - navigation [ref=f55e11]:
+        - link "Cursos" [ref=f55e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f55e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f55e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f55e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f55e16]:
+    - generic [ref=f55e17]:
+      - paragraph [ref=f55e18]: Prueba del motor · logica-2-algoritmos · lección 02
+      - region "Ejercicios" [ref=f55e19]:
+        - generic [ref=f55e20]:
+          - heading "Ejercicios" [level=2] [ref=f55e21]
+          - paragraph [ref=f55e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f55e23]: 10 de 10
+        - paragraph [ref=f55e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f55e25]:
+          - generic [ref=f55e26]: Modo profe
+          - generic [ref=f55e27]: Semilla 891603
+          - button "Ver respuestas" [ref=f55e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f55e29] [cursor=pointer]
+        - list [ref=f55e30]:
+          - listitem [ref=f55e31]:
+            - paragraph [ref=f55e32]: 1. Ordena las partes
+            - generic [ref=f55e33]:
+              - paragraph [ref=f55e34]: "Problema: Saber cuánto pone cada amigo. Las partes están revueltas. ¿En qué orden van?"
+              - list [ref=f55e36]:
+                - listitem [ref=f55e37]: A. Divide esa suma entre el número de amigos.
+                - listitem [ref=f55e38]: B. Suma los precios anotados.
+                - listitem [ref=f55e39]: C. Anota el precio de cada cosa.
+            - radiogroup "Opciones del ejercicio 1" [ref=f55e40]:
+              - radio "A → C → B" [ref=f55e41] [cursor=pointer]
+              - radio "B → C → A" [ref=f55e42] [cursor=pointer]
+              - radio "A → B → C" [ref=f55e43] [cursor=pointer]
+              - radio "C → B → A" [ref=f55e44] [cursor=pointer]
+          - listitem [ref=f55e45]:
+            - paragraph [ref=f55e46]: 2. Parte con nombre
+            - generic [ref=f55e47]:
+              - paragraph [ref=f55e48]: Cuadri empieza en una casilla de la cuadrícula. “Avanza” mueve a la derecha y “sube” mueve hacia arriba. ¿Cuántas casillas a la derecha del inicio termina?
+              - generic [ref=f55e49]:
+                - generic [ref=f55e50]:
+                  - generic [ref=f55e51]: Parte con nombre
+                  - list [ref=f55e52]:
+                    - listitem [ref=f55e53]:
+                      - generic [ref=f55e54]: SUBIDA
+                      - text: ": avanza 2, sube 1."
+                - generic [ref=f55e55]:
+                  - generic [ref=f55e56]: Camino de Cuadri
+                  - list [ref=f55e57]:
+                    - listitem [ref=f55e58]:
+                      - text: "Repite 2 veces:"
+                      - generic [ref=f55e59]: SUBIDA
+                      - text: .
+                    - listitem [ref=f55e60]: Avanza 1.
+            - textbox "Respuesta del ejercicio 2" [ref=f55e63]:
+              - /placeholder: ""
+          - listitem [ref=f55e64]:
+            - paragraph [ref=f55e65]: 3. Ordena las partes
+            - generic [ref=f55e66]:
+              - paragraph [ref=f55e67]: "Problema: Poner la foto en una credencial. Las partes están revueltas. ¿En qué orden van?"
+              - list [ref=f55e69]:
+                - listitem [ref=f55e70]: A. Pega la foto recortada en la credencial.
+                - listitem [ref=f55e71]: B. Recorta la foto al tamaño de la credencial.
+                - listitem [ref=f55e72]: C. Toma la foto.
+            - radiogroup "Opciones del ejercicio 3" [ref=f55e73]:
+              - radio "A → B → C" [ref=f55e74] [cursor=pointer]
+              - radio "C → B → A" [ref=f55e75] [cursor=pointer]
+              - radio "A → C → B" [ref=f55e76] [cursor=pointer]
+              - radio "B → A → C" [ref=f55e77] [cursor=pointer]
+          - listitem [ref=f55e78]:
+            - paragraph [ref=f55e79]: 4. Parte dentro de otra
+            - generic [ref=f55e80]:
+              - paragraph [ref=f55e81]: ¿Cuánto da MÁS_10( DOBLE( 6 ) )?
+              - generic [ref=f55e82]:
+                - generic [ref=f55e83]: Partes con nombre
+                - list [ref=f55e84]:
+                  - listitem [ref=f55e85]:
+                    - generic [ref=f55e86]: DOBLE
+                    - text: ": recibe un número y lo multiplica por 2."
+                  - listitem [ref=f55e87]:
+                    - generic [ref=f55e88]: MÁS_10
+                    - text: ": recibe un número y le suma 10."
+            - textbox "Respuesta del ejercicio 4" [ref=f55e91]:
+              - /placeholder: ""
+          - listitem [ref=f55e92]:
+            - paragraph [ref=f55e93]: 5. Ordena las partes
+            - generic [ref=f55e94]:
+              - paragraph [ref=f55e95]: "Problema: Hacer un licuado. Las partes están revueltas. ¿En qué orden van?"
+              - list [ref=f55e97]:
+                - listitem [ref=f55e98]: A. Licúa la mezcla 1 minuto.
+                - listitem [ref=f55e99]: B. Pon la fruta cortada en la licuadora con leche.
+                - listitem [ref=f55e100]: C. Lava y corta la fruta.
+                - listitem [ref=f55e101]: D. Sirve el licuado.
+            - radiogroup "Opciones del ejercicio 5" [ref=f55e102]:
+              - radio "A → B → D → C" [ref=f55e103] [cursor=pointer]
+              - radio "C → B → A → D" [ref=f55e104] [cursor=pointer]
+              - radio "A → C → D → B" [ref=f55e105] [cursor=pointer]
+              - radio "C → A → D → B" [ref=f55e106] [cursor=pointer]
+          - listitem [ref=f55e107]:
+            - paragraph [ref=f55e108]: 6. ¿Qué parte falla?
+            - generic [ref=f55e109]:
+              - paragraph [ref=f55e110]: Un proceso tiene tres partes. Se probó cada una por separado con un ejemplo. ¿Cuál tiene un error?
+              - table [ref=f55e111]:
+                - rowgroup [ref=f55e112]:
+                  - row [ref=f55e113]:
+                    - columnheader "Parte" [ref=f55e114]
+                    - columnheader "Qué debe hacer" [ref=f55e115]
+                    - columnheader "Le dimos" [ref=f55e116]
+                    - columnheader "Dio" [ref=f55e117]
+                  - row [ref=f55e118]:
+                    - cell "A" [ref=f55e119]
+                    - cell "suma 8" [ref=f55e121]
+                    - cell "14" [ref=f55e122]
+                    - cell "22" [ref=f55e123]
+                  - row [ref=f55e124]:
+                    - cell "B" [ref=f55e125]
+                    - cell "suma 4" [ref=f55e127]
+                    - cell "11" [ref=f55e128]
+                    - cell "16" [ref=f55e129]
+                  - row [ref=f55e130]:
+                    - cell "C" [ref=f55e131]
+                    - cell "multiplica por 3" [ref=f55e133]
+                    - cell "15" [ref=f55e134]
+                    - cell "45" [ref=f55e135]
+            - radiogroup "Opciones del ejercicio 6" [ref=f55e136]:
+              - radio "Parte A" [ref=f55e137] [cursor=pointer]
+              - radio "Parte B" [ref=f55e138] [cursor=pointer]
+              - radio "Parte C" [ref=f55e139] [cursor=pointer]
+              - 'radio "Ninguna: todas dan bien" [ref=f55e140] [cursor=pointer]'
+          - listitem [ref=f55e141]:
+            - paragraph [ref=f55e142]: 7. ¿Qué parte falla?
+            - generic [ref=f55e143]:
+              - paragraph [ref=f55e144]: Un proceso tiene tres partes. Se probó cada una por separado con un ejemplo. ¿Cuál tiene un error?
+              - table [ref=f55e145]:
+                - rowgroup [ref=f55e146]:
+                  - row [ref=f55e147]:
+                    - columnheader "Parte" [ref=f55e148]
+                    - columnheader "Qué debe hacer" [ref=f55e149]
+                    - columnheader "Le dimos" [ref=f55e150]
+                    - columnheader "Dio" [ref=f55e151]
+                  - row [ref=f55e152]:
+                    - cell "A" [ref=f55e153]
+                    - cell "suma 2" [ref=f55e155]
+                    - cell "10" [ref=f55e156]
+                    - cell "12" [ref=f55e157]
+                  - row [ref=f55e158]:
+                    - cell "B" [ref=f55e159]
+                    - cell "multiplica por 4" [ref=f55e161]
+                    - cell "14" [ref=f55e162]
+                    - cell "56" [ref=f55e163]
+                  - row [ref=f55e164]:
+                    - cell "C" [ref=f55e165]
+                    - cell "resta 8" [ref=f55e167]
+                    - cell "12" [ref=f55e168]
+                    - cell "4" [ref=f55e169]
+            - radiogroup "Opciones del ejercicio 7" [ref=f55e170]:
+              - radio "Parte A" [ref=f55e171] [cursor=pointer]
+              - radio "Parte B" [ref=f55e172] [cursor=pointer]
+              - radio "Parte C" [ref=f55e173] [cursor=pointer]
+              - 'radio "Ninguna: todas dan bien" [ref=f55e174] [cursor=pointer]'
+          - listitem [ref=f55e175]:
+            - paragraph [ref=f55e176]: 8. Parte dentro de otra
+            - generic [ref=f55e177]:
+              - paragraph [ref=f55e178]: ¿Cuánto da TRIPLE( MENOS_3( MÁS_10( 4 ) ) )?
+              - generic [ref=f55e179]:
+                - generic [ref=f55e180]: Partes con nombre
+                - list [ref=f55e181]:
+                  - listitem [ref=f55e182]:
+                    - generic [ref=f55e183]: MÁS_10
+                    - text: ": recibe un número y le suma 10."
+                  - listitem [ref=f55e184]:
+                    - generic [ref=f55e185]: MENOS_3
+                    - text: ": recibe un número y le resta 3."
+                  - listitem [ref=f55e186]:
+                    - generic [ref=f55e187]: TRIPLE
+                    - text: ": recibe un número y lo multiplica por 3."
+            - textbox "Respuesta del ejercicio 8" [ref=f55e190]:
+              - /placeholder: ""
+          - listitem [ref=f55e191]:
+            - paragraph [ref=f55e192]: 9. Parte con nombre
+            - generic [ref=f55e193]:
+              - paragraph [ref=f55e194]: Cuadri empieza en una casilla de la cuadrícula. “Avanza” mueve a la derecha y “sube” mueve hacia arriba. ¿Cuántas casillas arriba del inicio termina?
+              - generic [ref=f55e195]:
+                - generic [ref=f55e196]:
+                  - generic [ref=f55e197]: Parte con nombre
+                  - list [ref=f55e198]:
+                    - listitem [ref=f55e199]:
+                      - generic [ref=f55e200]: SUBIDA
+                      - text: ": avanza 1, sube 1."
+                - generic [ref=f55e201]:
+                  - generic [ref=f55e202]: Camino de Cuadri
+                  - list [ref=f55e203]:
+                    - listitem [ref=f55e204]:
+                      - text: "Repite 4 veces:"
+                      - generic [ref=f55e205]: SUBIDA
+                      - text: .
+                    - listitem [ref=f55e206]: Avanza 3.
+            - textbox "Respuesta del ejercicio 9" [ref=f55e209]:
+              - /placeholder: ""
+          - listitem [ref=f55e210]:
+            - paragraph [ref=f55e211]: 10. Parte dentro de otra
+            - generic [ref=f55e212]:
+              - paragraph [ref=f55e213]: ¿Cuánto da MÁS_5( MÁS_10( 8 ) )?
+              - generic [ref=f55e214]:
+                - generic [ref=f55e215]: Partes con nombre
+                - list [ref=f55e216]:
+                  - listitem [ref=f55e217]:
+                    - generic [ref=f55e218]: MÁS_10
+                    - text: ": recibe un número y le suma 10."
+                  - listitem [ref=f55e219]:
+                    - generic [ref=f55e220]: MÁS_5
+                    - text: ": recibe un número y le suma 5."
+            - textbox "Respuesta del ejercicio 10" [ref=f55e223]:
+              - /placeholder: ""
+        - generic [ref=f55e224]:
+          - button "Enviar" [ref=f55e226] [cursor=pointer]
+          - paragraph [ref=f55e227]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f55e228]:
+    - generic [ref=f55e229]:
+      - paragraph [ref=f55e230]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f55e231]:
+        - link "Aviso de privacidad" [ref=f55e232] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f55e233] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

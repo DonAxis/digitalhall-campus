@@ -1,0 +1,93 @@
+- generic [ref=f22e3]:
+  - banner [ref=f22e4]:
+    - generic [ref=f22e5]:
+      - link [ref=f22e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f22e7]
+        - generic [ref=f22e8]:
+          - paragraph [ref=f22e9]: HALL
+          - paragraph [ref=f22e10]: Campus
+      - navigation [ref=f22e11]:
+        - link "Cursos" [ref=f22e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f22e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f22e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f22e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f22e16]:
+    - generic [ref=f22e17]:
+      - paragraph [ref=f22e18]: Prueba del motor · matematicas-1-calculo-mental · lección 04
+      - region "Ejercicios" [ref=f22e19]:
+        - heading "Ejercicios" [level=2] [ref=f22e21]
+        - paragraph [ref=f22e22]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f22e23]:
+          - generic [ref=f22e24]: Modo profe
+          - generic [ref=f22e25]: Semilla 923551
+          - button "Ver respuestas" [ref=f22e26] [cursor=pointer]
+          - button "Otra semilla" [ref=f22e27] [cursor=pointer]
+        - list [ref=f22e28]:
+          - listitem [ref=f22e29]:
+            - paragraph [ref=f22e30]: 1. Por 10 y por 100
+            - paragraph [ref=f22e32]: 10 × 75 =
+            - textbox "Respuesta del ejercicio 1" [ref=f22e35]:
+              - /placeholder: ""
+          - listitem [ref=f22e36]:
+            - paragraph [ref=f22e37]: 2. Tapa los ceros
+            - paragraph [ref=f22e39]: 4 × 400 =
+            - textbox "Respuesta del ejercicio 2" [ref=f22e42]:
+              - /placeholder: ""
+          - listitem [ref=f22e43]:
+            - paragraph [ref=f22e44]: 3. Parte el número
+            - paragraph [ref=f22e46]: 5 × 47 =
+            - textbox "Respuesta del ejercicio 3" [ref=f22e49]:
+              - /placeholder: ""
+          - listitem [ref=f22e50]:
+            - paragraph [ref=f22e51]: 4. Parte el número
+            - paragraph [ref=f22e53]: 43 × 9 =
+            - textbox "Respuesta del ejercicio 4" [ref=f22e56]:
+              - /placeholder: ""
+          - listitem [ref=f22e57]:
+            - paragraph [ref=f22e58]: 5. Parte el número
+            - paragraph [ref=f22e60]: 4 × 22 =
+            - textbox "Respuesta del ejercicio 5" [ref=f22e63]:
+              - /placeholder: ""
+          - listitem [ref=f22e64]:
+            - paragraph [ref=f22e65]: 6. Redondea y ajusta
+            - paragraph [ref=f22e67]: 4 × 19 =
+            - textbox "Respuesta del ejercicio 6" [ref=f22e70]:
+              - /placeholder: ""
+          - listitem [ref=f22e71]:
+            - paragraph [ref=f22e72]: 7. Redondea y ajusta
+            - paragraph [ref=f22e74]: 39 × 9 =
+            - textbox "Respuesta del ejercicio 7" [ref=f22e77]:
+              - /placeholder: ""
+          - listitem [ref=f22e78]:
+            - paragraph [ref=f22e79]: 8. Problema de la vida real
+            - paragraph [ref=f22e81]: Compras 6 pasajes de $43 cada uno. ¿Cuánto pagas?
+            - generic [ref=f22e83]:
+              - generic [ref=f22e84]: $
+              - textbox "Respuesta del ejercicio 8" [ref=f22e85]:
+                - /placeholder: ""
+          - listitem [ref=f22e86]:
+            - paragraph [ref=f22e87]: "9. Repaso: lección 3"
+            - paragraph [ref=f22e89]: 3 × 7 =
+            - textbox "Respuesta del ejercicio 9" [ref=f22e92]:
+              - /placeholder: ""
+          - listitem [ref=f22e93]:
+            - paragraph [ref=f22e94]: "10. Repaso: sumar por partes"
+            - paragraph [ref=f22e96]: 61 + 24 =
+            - textbox "Respuesta del ejercicio 10" [ref=f22e99]:
+              - /placeholder: ""
+        - generic [ref=f22e100]:
+          - button "Enviar" [ref=f22e102] [cursor=pointer]
+          - paragraph [ref=f22e103]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f22e104]:
+    - generic [ref=f22e105]:
+      - paragraph [ref=f22e106]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f22e107]:
+        - link "Aviso de privacidad" [ref=f22e108] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f22e109] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

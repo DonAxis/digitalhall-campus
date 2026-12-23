@@ -1,0 +1,30 @@
+- generic [ref=f18e3]:
+  - banner [ref=f18e4]:
+    - generic [ref=f18e5]:
+      - link [ref=f18e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f18e7]
+        - generic [ref=f18e8]:
+          - paragraph [ref=f18e9]: HALL
+          - paragraph [ref=f18e10]: Campus
+      - navigation [ref=f18e11]:
+        - link "Cursos" [ref=f18e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f18e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f18e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f18e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f18e16]:
+    - generic [ref=f18e17]:
+      - paragraph [ref=f18e18]: Prueba del motor · logica-4-python · lección 06
+      - paragraph [ref=f18e19]: Cargando Python… (la primera vez tarda unos segundos)
+  - contentinfo [ref=f18e20]:
+    - generic [ref=f18e21]:
+      - paragraph [ref=f18e22]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f18e23]:
+        - link "Aviso de privacidad" [ref=f18e24] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f18e25] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

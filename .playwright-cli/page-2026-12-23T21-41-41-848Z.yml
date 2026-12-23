@@ -1,0 +1,120 @@
+- generic [ref=f50e3]:
+  - banner [ref=f50e4]:
+    - generic [ref=f50e5]:
+      - link [ref=f50e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f50e7]
+        - generic [ref=f50e8]:
+          - paragraph [ref=f50e9]: HALL
+          - paragraph [ref=f50e10]: Campus
+      - navigation [ref=f50e11]:
+        - link "Cursos" [ref=f50e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f50e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f50e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f50e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f50e16]:
+    - generic [ref=f50e17]:
+      - paragraph [ref=f50e18]: Prueba del motor · ponle-precio · lección 08
+      - region "Ejercicios" [ref=f50e19]:
+        - heading "Ejercicios" [level=2] [ref=f50e21]
+        - paragraph [ref=f50e22]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f50e23]:
+          - generic [ref=f50e24]: Modo profe
+          - generic [ref=f50e25]: Semilla 297920
+          - button "Ver respuestas" [ref=f50e26] [cursor=pointer]
+          - button "Otra semilla" [ref=f50e27] [cursor=pointer]
+        - generic [ref=f50e28]: Puedes usar calculadora, pero estima antes cuánto debe dar. Escribe las cantidades con punto decimal (por ejemplo, 12.50); el signo $ es opcional.
+        - list [ref=f50e29]:
+          - listitem [ref=f50e30]:
+            - paragraph [ref=f50e31]: 1. El descuento sale de tu ganancia
+            - paragraph [ref=f50e33]: Precio $270, costo $135. Con 10 % de descuento, ¿cuánto ganas por pieza?
+            - generic [ref=f50e35]:
+              - generic [ref=f50e36]: $
+              - textbox "Respuesta del ejercicio 1" [ref=f50e37]:
+                - /placeholder: ""
+          - listitem [ref=f50e38]:
+            - paragraph [ref=f50e39]: 2. El descuento sale de tu ganancia
+            - paragraph [ref=f50e41]: Precio $590, costo $295. Con 5 % de descuento, ¿cuánto ganas por pieza?
+            - generic [ref=f50e43]:
+              - generic [ref=f50e44]: $
+              - textbox "Respuesta del ejercicio 2" [ref=f50e45]:
+                - /placeholder: ""
+          - listitem [ref=f50e46]:
+            - paragraph [ref=f50e47]: 3. Cuántas más vender
+            - paragraph [ref=f50e49]: Vendías 20 piezas ganando $35 en cada una. Con descuento ganas $20. ¿Cuántas necesitas vender para ganar lo mismo?
+            - generic [ref=f50e51]:
+              - textbox "Respuesta del ejercicio 3" [ref=f50e52]:
+                - /placeholder: ""
+              - generic [ref=f50e53]: piezas
+          - listitem [ref=f50e54]:
+            - paragraph [ref=f50e55]: 4. El piso del mayoreo
+            - paragraph [ref=f50e57]: Tu costo es $111 y tu margen mínimo es 10 %. ¿Cuál es tu precio piso? (redondea hacia arriba al peso)
+            - generic [ref=f50e59]:
+              - generic [ref=f50e60]: $
+              - textbox "Respuesta del ejercicio 4" [ref=f50e61]:
+                - /placeholder: ""
+          - listitem [ref=f50e62]:
+            - paragraph [ref=f50e63]: 5. Promociones
+            - paragraph [ref=f50e65]: Precio $280, costo $112. Con un 2 × 1, ¿cuánto ganas (o pierdes) por cada promoción? Si pierdes, escribe el número con signo menos.
+            - generic [ref=f50e67]:
+              - generic [ref=f50e68]: $
+              - textbox "Respuesta del ejercicio 5" [ref=f50e69]:
+                - /placeholder: ""
+          - listitem [ref=f50e70]:
+            - paragraph [ref=f50e71]: 6. Paquetes
+            - paragraph [ref=f50e73]: Tres productos sueltos valen $90, $90, $100 y cuestan $54, $58.50, $50. Los vendes juntos en un paquete de $260. ¿Cuánto ganas con el paquete?
+            - generic [ref=f50e75]:
+              - generic [ref=f50e76]: $
+              - textbox "Respuesta del ejercicio 6" [ref=f50e77]:
+                - /placeholder: ""
+          - listitem [ref=f50e78]:
+            - paragraph [ref=f50e79]: 7. Mayoreo
+            - paragraph [ref=f50e81]: Tu precio de mayoreo es desde 12 piezas. Un cliente compra 2 y pide precio de mayoreo «porque es cliente frecuente». ¿Qué conviene?
+            - radiogroup "Opciones del ejercicio 7" [ref=f50e82]:
+              - radio "Darle el precio de mayoreo para no perderlo" [ref=f50e83] [cursor=pointer]
+              - radio "Bajarle más que el mayoreo" [ref=f50e84] [cursor=pointer]
+              - radio "Explicar que el precio baja por volumen y ofrecerlo desde 12 piezas" [ref=f50e85] [cursor=pointer]
+              - radio "Subirle el precio" [ref=f50e86] [cursor=pointer]
+          - listitem [ref=f50e87]:
+            - paragraph [ref=f50e88]: 8. Las que salen mal · repaso de la lección 2
+            - paragraph [ref=f50e90]: Un lote de 38 playeras estampadas lleva $9 de material por pieza. 2 salen mal y no se venden. ¿Cuánto cuesta el material de cada pieza buena?
+            - generic [ref=f50e92]:
+              - generic [ref=f50e93]: $
+              - textbox "Respuesta del ejercicio 8" [ref=f50e94]:
+                - /placeholder: ""
+          - listitem [ref=f50e95]:
+            - paragraph [ref=f50e96]: 9. Lo que usaste · repaso de la lección 1
+            - paragraph [ref=f50e98]: Compras un rollo de 20 m de listón en $50. Un lote usa 100 cm. ¿Cuánto cuesta el listón del lote?
+            - generic [ref=f50e100]:
+              - generic [ref=f50e101]: $
+              - textbox "Respuesta del ejercicio 9" [ref=f50e102]:
+                - /placeholder: ""
+          - listitem [ref=f50e103]:
+            - paragraph [ref=f50e104]: "10. Caso: los tamales de Lupita"
+            - paragraph [ref=f50e106]: Lupita (caso inventado) vende el tamal en $21 (costo $13) y quiere dar 15 % de descuento por docena.
+            - generic [ref=f50e107]:
+              - generic [ref=f50e108]:
+                - generic [ref=f50e109]: Precio de la docena con descuento
+                - generic [ref=f50e110]: $
+                - textbox "Precio de la docena con descuento, ejercicio 10" [ref=f50e111]:
+                  - /placeholder: ""
+              - generic [ref=f50e112]:
+                - generic [ref=f50e113]: Ganancia por docena
+                - generic [ref=f50e114]: $
+                - textbox "Ganancia por docena, ejercicio 10" [ref=f50e115]:
+                  - /placeholder: ""
+        - generic [ref=f50e116]:
+          - button "Enviar" [ref=f50e118] [cursor=pointer]
+          - paragraph [ref=f50e119]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f50e120]:
+    - generic [ref=f50e121]:
+      - paragraph [ref=f50e122]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f50e123]:
+        - link "Aviso de privacidad" [ref=f50e124] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f50e125] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

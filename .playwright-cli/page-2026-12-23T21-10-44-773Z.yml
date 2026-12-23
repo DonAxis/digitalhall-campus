@@ -1,0 +1,83 @@
+- generic [ref=f1e3]:
+  - banner [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - link [ref=f1e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f1e7]
+        - generic [ref=f1e8]:
+          - paragraph [ref=f1e9]: HALL
+          - paragraph [ref=f1e10]: Campus
+      - navigation [ref=f1e11]:
+        - link "Cursos" [ref=f1e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f1e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f1e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f1e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f1e16]:
+    - generic [ref=f1e17]:
+      - paragraph [ref=f1e18]: Prueba del motor · matematicas-1-calculo-mental · lección 02
+      - region "Ejercicios" [ref=f1e19]:
+        - heading "Ejercicios" [level=2] [ref=f1e21]
+        - paragraph [ref=f1e22]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f1e23]:
+          - generic [ref=f1e24]: Modo profe
+          - generic [ref=f1e25]: Semilla 754591
+          - button "Ver respuestas" [ref=f1e26] [cursor=pointer]
+          - button "Otra semilla" [ref=f1e27] [cursor=pointer]
+        - list [ref=f1e28]:
+          - listitem [ref=f1e29]:
+            - paragraph [ref=f1e30]: 1. Por 1 y por 10
+            - paragraph [ref=f1e32]: 2 × 1 =
+            - textbox "Respuesta del ejercicio 1" [ref=f1e34]
+          - listitem [ref=f1e35]:
+            - paragraph [ref=f1e36]: "2. Por 2: el doble"
+            - paragraph [ref=f1e38]: 2 × 6 =
+            - textbox "Respuesta del ejercicio 2" [ref=f1e40]
+          - listitem [ref=f1e41]:
+            - paragraph [ref=f1e42]: "3. Por 5: la mitad de por 10"
+            - paragraph [ref=f1e44]: 9 × 5 =
+            - textbox "Respuesta del ejercicio 3" [ref=f1e46]
+          - listitem [ref=f1e47]:
+            - paragraph [ref=f1e48]: "4. Por 5: la mitad de por 10"
+            - paragraph [ref=f1e50]: 5 × 3 =
+            - textbox "Respuesta del ejercicio 4" [ref=f1e52]
+          - listitem [ref=f1e53]:
+            - paragraph [ref=f1e54]: "5. Por 9: resta 1 y completa el 9"
+            - paragraph [ref=f1e56]: 9 × 6 =
+            - textbox "Respuesta del ejercicio 5" [ref=f1e58]
+          - listitem [ref=f1e59]:
+            - paragraph [ref=f1e60]: "6. Por 9: resta 1 y completa el 9"
+            - paragraph [ref=f1e62]: 9 × 7 =
+            - textbox "Respuesta del ejercicio 6" [ref=f1e64]
+          - listitem [ref=f1e65]:
+            - paragraph [ref=f1e66]: 7. El orden no importa
+            - paragraph [ref=f1e68]: "? × 5 = 20"
+            - textbox "Respuesta del ejercicio 7" [ref=f1e70]
+          - listitem [ref=f1e71]:
+            - paragraph [ref=f1e72]: 8. Problema de la vida real
+            - paragraph [ref=f1e74]: Compras 9 limones de $5 cada uno. ¿Cuánto pagas?
+            - generic [ref=f1e75]:
+              - generic [ref=f1e76]: $
+              - textbox "Respuesta del ejercicio 8" [ref=f1e77]
+          - listitem [ref=f1e78]:
+            - paragraph [ref=f1e79]: "9. Repaso: sumar por partes"
+            - paragraph [ref=f1e81]: 48 + 85 =
+            - textbox "Respuesta del ejercicio 9" [ref=f1e83]
+          - listitem [ref=f1e84]:
+            - paragraph [ref=f1e85]: "10. Repaso: contar hacia arriba"
+            - paragraph [ref=f1e87]: 300 − 209 =
+            - textbox "Respuesta del ejercicio 10" [ref=f1e89]
+        - generic [ref=f1e90]:
+          - button "Enviar" [ref=f1e92] [cursor=pointer]
+          - paragraph [ref=f1e93]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f1e94]:
+    - generic [ref=f1e95]:
+      - paragraph [ref=f1e96]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f1e97]:
+        - link "Aviso de privacidad" [ref=f1e98] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f1e99] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

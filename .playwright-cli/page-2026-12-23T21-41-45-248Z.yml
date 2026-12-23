@@ -1,0 +1,125 @@
+- generic [ref=f51e3]:
+  - banner [ref=f51e4]:
+    - generic [ref=f51e5]:
+      - link [ref=f51e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f51e7]
+        - generic [ref=f51e8]:
+          - paragraph [ref=f51e9]: HALL
+          - paragraph [ref=f51e10]: Campus
+      - navigation [ref=f51e11]:
+        - link "Cursos" [ref=f51e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f51e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f51e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f51e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f51e16]:
+    - generic [ref=f51e17]:
+      - paragraph [ref=f51e18]: Prueba del motor · ponle-precio · lección 09
+      - region "Ejercicios" [ref=f51e19]:
+        - heading "Ejercicios" [level=2] [ref=f51e21]
+        - paragraph [ref=f51e22]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f51e23]:
+          - generic [ref=f51e24]: Modo profe
+          - generic [ref=f51e25]: Semilla 761713
+          - button "Ver respuestas" [ref=f51e26] [cursor=pointer]
+          - button "Otra semilla" [ref=f51e27] [cursor=pointer]
+        - generic [ref=f51e28]: Puedes usar calculadora, pero estima antes cuánto debe dar. Escribe las cantidades con punto decimal (por ejemplo, 12.50); el signo $ es opcional.
+        - list [ref=f51e29]:
+          - listitem [ref=f51e30]:
+            - paragraph [ref=f51e31]: 1. Material con desperdicio
+            - paragraph [ref=f51e33]: El material de un trabajo a la medida suma $3,700. Le agregas 5 % de desperdicio. ¿Cuánto cotizas de material?
+            - generic [ref=f51e35]:
+              - generic [ref=f51e36]: $
+              - textbox "Respuesta del ejercicio 1" [ref=f51e37]:
+                - /placeholder: ""
+          - listitem [ref=f51e38]:
+            - paragraph [ref=f51e39]: 2. Horas e imprevistos
+            - paragraph [ref=f51e41]: Material $2,900, 26 h de trabajo a $100 la hora e imprevistos de 15 %. ¿Cuál es el costo?
+            - generic [ref=f51e43]:
+              - generic [ref=f51e44]: $
+              - textbox "Respuesta del ejercicio 2" [ref=f51e45]:
+                - /placeholder: ""
+          - listitem [ref=f51e46]:
+            - paragraph [ref=f51e47]: 3. Precio de la cotización
+            - paragraph [ref=f51e49]: El costo de un trabajo es $2,050 y quieres 25 % de margen. ¿Cuánto cotizas? Redondea hacia arriba al siguiente múltiplo de 10.
+            - generic [ref=f51e51]:
+              - generic [ref=f51e52]: $
+              - textbox "Respuesta del ejercicio 3" [ref=f51e53]:
+                - /placeholder: ""
+          - listitem [ref=f51e54]:
+            - paragraph [ref=f51e55]: 4. Precio de la cotización
+            - paragraph [ref=f51e57]: El costo de un trabajo es $5,050 y quieres 30 % de margen. ¿Cuánto cotizas? Redondea hacia arriba al siguiente múltiplo de 10.
+            - generic [ref=f51e59]:
+              - generic [ref=f51e60]: $
+              - textbox "Respuesta del ejercicio 4" [ref=f51e61]:
+                - /placeholder: ""
+          - listitem [ref=f51e62]:
+            - paragraph [ref=f51e63]: 5. Anticipo
+            - paragraph [ref=f51e65]: Cotizaste $4,350 y pides 30 % de anticipo. ¿De cuánto es el anticipo?
+            - generic [ref=f51e67]:
+              - generic [ref=f51e68]: $
+              - textbox "Respuesta del ejercicio 5" [ref=f51e69]:
+                - /placeholder: ""
+          - listitem [ref=f51e70]:
+            - paragraph [ref=f51e71]: 6. Fecha de entrega
+            - paragraph [ref=f51e73]: Un trabajo lleva 14 h y le puedes dedicar 5 h al día. ¿Cuántos días de trabajo necesitas, redondeando hacia arriba?
+            - generic [ref=f51e75]:
+              - textbox "Respuesta del ejercicio 6" [ref=f51e76]:
+                - /placeholder: ""
+              - generic [ref=f51e77]: días
+          - listitem [ref=f51e78]:
+            - paragraph [ref=f51e79]: 7. ¿Qué le falta?
+            - paragraph [ref=f51e81]: "Una cotización de un librero a la medida dice: «Precio, anticipo, vigencia y fecha». ¿Qué le falta?"
+            - radiogroup "Opciones del ejercicio 7" [ref=f51e82]:
+              - 'radio "Nada: está completa" [ref=f51e83] [cursor=pointer]'
+              - radio "Una foto de otro librero" [ref=f51e84] [cursor=pointer]
+              - radio "El nombre de la competencia" [ref=f51e85] [cursor=pointer]
+              - radio "Las medidas" [ref=f51e86] [cursor=pointer]
+          - listitem [ref=f51e87]:
+            - paragraph [ref=f51e88]: 8. Divide entre lo que salió · repaso de la lección 1
+            - paragraph [ref=f51e90]: El material de un lote de pares de aretes cuesta $790. Esperabas 37, pero salieron bien 35. ¿Cuánto cuesta el material de cada pieza?
+            - generic [ref=f51e92]:
+              - generic [ref=f51e93]: $
+              - textbox "Respuesta del ejercicio 8" [ref=f51e94]:
+                - /placeholder: ""
+          - listitem [ref=f51e95]:
+            - paragraph [ref=f51e96]: 9. El descuento sale de tu ganancia · repaso de la lección 8
+            - paragraph [ref=f51e98]: Precio $540, costo $297. Con 10 % de descuento, ¿cuánto ganas por pieza?
+            - generic [ref=f51e100]:
+              - generic [ref=f51e101]: $
+              - textbox "Respuesta del ejercicio 9" [ref=f51e102]:
+                - /placeholder: ""
+          - listitem [ref=f51e103]:
+            - paragraph [ref=f51e104]: "10. Caso: los tamales de Lupita"
+            - paragraph [ref=f51e106]: Le piden a Lupita (caso inventado) 200 tamales para una fiesta. Cada uno le cuesta $15; suma 5 % de imprevistos y quiere 30 % de margen. Pide 50 % de anticipo.
+            - generic [ref=f51e107]:
+              - generic [ref=f51e108]:
+                - generic [ref=f51e109]: Costo con imprevistos
+                - generic [ref=f51e110]: $
+                - textbox "Costo con imprevistos, ejercicio 10" [ref=f51e111]:
+                  - /placeholder: ""
+              - generic [ref=f51e112]:
+                - generic [ref=f51e113]: Precio (al siguiente múltiplo de 10)
+                - generic [ref=f51e114]: $
+                - textbox "Precio (al siguiente múltiplo de 10), ejercicio 10" [ref=f51e115]:
+                  - /placeholder: ""
+              - generic [ref=f51e116]:
+                - generic [ref=f51e117]: Anticipo
+                - generic [ref=f51e118]: $
+                - textbox "Anticipo, ejercicio 10" [ref=f51e119]:
+                  - /placeholder: ""
+        - generic [ref=f51e120]:
+          - button "Enviar" [ref=f51e122] [cursor=pointer]
+          - paragraph [ref=f51e123]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f51e124]:
+    - generic [ref=f51e125]:
+      - paragraph [ref=f51e126]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f51e127]:
+        - link "Aviso de privacidad" [ref=f51e128] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f51e129] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

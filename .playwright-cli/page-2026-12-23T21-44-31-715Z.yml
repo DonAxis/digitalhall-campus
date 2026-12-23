@@ -1,0 +1,165 @@
+- generic [ref=f80e3]:
+  - banner [ref=f80e4]:
+    - generic [ref=f80e5]:
+      - link [ref=f80e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f80e7]
+        - generic [ref=f80e8]:
+          - paragraph [ref=f80e9]: HALL
+          - paragraph [ref=f80e10]: Campus
+      - navigation [ref=f80e11]:
+        - link "Cursos" [ref=f80e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f80e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f80e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f80e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f80e16]:
+    - generic [ref=f80e17]:
+      - paragraph [ref=f80e18]: Prueba del motor · matematicas-2-fracciones-decimales-porcentajes · lección 03
+      - region "Ejercicios" [ref=f80e19]:
+        - generic [ref=f80e20]:
+          - heading "Ejercicios" [level=2] [ref=f80e21]
+          - paragraph [ref=f80e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f80e23]: 10 de 10
+        - paragraph [ref=f80e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f80e25]:
+          - generic [ref=f80e26]: Modo profe
+          - generic [ref=f80e27]: Semilla 190759
+          - button "Ver respuestas" [ref=f80e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f80e29] [cursor=pointer]
+        - list [ref=f80e30]:
+          - listitem [ref=f80e31]:
+            - paragraph [ref=f80e32]: 1. Suma con el mismo abajo
+            - paragraph [ref=f80e34]:
+              - generic [ref=f80e35]:
+                - generic [ref=f80e36]: "5"
+                - generic [ref=f80e37]: "8"
+              - text: +
+              - generic [ref=f80e38]:
+                - generic [ref=f80e39]: "2"
+                - generic [ref=f80e40]: "8"
+              - text: =
+            - textbox "Respuesta del ejercicio 1" [ref=f80e43]:
+              - /placeholder: ""
+          - listitem [ref=f80e44]:
+            - paragraph [ref=f80e45]: 2. Suma con el mismo abajo
+            - paragraph [ref=f80e47]:
+              - generic [ref=f80e48]:
+                - generic [ref=f80e49]: "1"
+                - generic [ref=f80e50]: "5"
+              - text: +
+              - generic [ref=f80e51]:
+                - generic [ref=f80e52]: "2"
+                - generic [ref=f80e53]: "5"
+              - text: =
+            - textbox "Respuesta del ejercicio 2" [ref=f80e56]:
+              - /placeholder: ""
+          - listitem [ref=f80e57]:
+            - paragraph [ref=f80e58]: 3. Resta con el mismo abajo
+            - paragraph [ref=f80e60]:
+              - generic [ref=f80e61]:
+                - generic [ref=f80e62]: "3"
+                - generic [ref=f80e63]: "9"
+              - text: −
+              - generic [ref=f80e64]:
+                - generic [ref=f80e65]: "2"
+                - generic [ref=f80e66]: "9"
+              - text: =
+            - textbox "Respuesta del ejercicio 3" [ref=f80e69]:
+              - /placeholder: ""
+          - listitem [ref=f80e70]:
+            - paragraph [ref=f80e71]: 4. Uno es múltiplo del otro
+            - paragraph [ref=f80e73]:
+              - generic [ref=f80e74]:
+                - generic [ref=f80e75]: "1"
+                - generic [ref=f80e76]: "3"
+              - text: +
+              - generic [ref=f80e77]:
+                - generic [ref=f80e78]: "7"
+                - generic [ref=f80e79]: "12"
+              - text: =
+            - textbox "Respuesta del ejercicio 4" [ref=f80e82]:
+              - /placeholder: ""
+          - listitem [ref=f80e83]:
+            - paragraph [ref=f80e84]: 5. Uno es múltiplo del otro
+            - paragraph [ref=f80e86]:
+              - generic [ref=f80e87]:
+                - generic [ref=f80e88]: "1"
+                - generic [ref=f80e89]: "2"
+              - text: +
+              - generic [ref=f80e90]:
+                - generic [ref=f80e91]: "3"
+                - generic [ref=f80e92]: "6"
+              - text: =
+            - textbox "Respuesta del ejercicio 5" [ref=f80e95]:
+              - /placeholder: ""
+          - listitem [ref=f80e96]:
+            - paragraph [ref=f80e97]: 6. Multiplica los de abajo
+            - paragraph [ref=f80e99]:
+              - generic [ref=f80e100]:
+                - generic [ref=f80e101]: "2"
+                - generic [ref=f80e102]: "3"
+              - text: +
+              - generic [ref=f80e103]:
+                - generic [ref=f80e104]: "1"
+                - generic [ref=f80e105]: "8"
+              - text: =
+            - textbox "Respuesta del ejercicio 6" [ref=f80e108]:
+              - /placeholder: ""
+          - listitem [ref=f80e109]:
+            - paragraph [ref=f80e110]: 7. Resta de 1
+            - paragraph [ref=f80e112]:
+              - text: 1 −
+              - generic [ref=f80e113]:
+                - generic [ref=f80e114]: "2"
+                - generic [ref=f80e115]: "5"
+              - text: =
+            - textbox "Respuesta del ejercicio 7" [ref=f80e118]:
+              - /placeholder: ""
+          - listitem [ref=f80e119]:
+            - paragraph [ref=f80e120]: 8. Problema de la vida real
+            - paragraph [ref=f80e122]:
+              - text: Una receta pide
+              - generic [ref=f80e123]:
+                - generic [ref=f80e124]: "1"
+                - generic [ref=f80e125]: "2"
+              - text: de metro de tela y otra
+              - generic [ref=f80e126]:
+                - generic [ref=f80e127]: "1"
+                - generic [ref=f80e128]: "3"
+              - text: . ¿Cuánto necesitas en total?
+            - textbox "Respuesta del ejercicio 8" [ref=f80e131]:
+              - /placeholder: fracción o entero y fracción
+          - listitem [ref=f80e132]:
+            - paragraph [ref=f80e133]: "9. Repaso: simplificar (lección 2)"
+            - paragraph [ref=f80e135]:
+              - text: Simplifica
+              - generic [ref=f80e136]:
+                - generic [ref=f80e137]: "12"
+                - generic [ref=f80e138]: "20"
+            - textbox "Respuesta del ejercicio 9" [ref=f80e141]:
+              - /placeholder: a/b
+          - listitem [ref=f80e142]:
+            - paragraph [ref=f80e143]: "10. Repaso: fracción de una cantidad (lección 1)"
+            - paragraph [ref=f80e145]:
+              - generic [ref=f80e146]:
+                - generic [ref=f80e147]: "4"
+                - generic [ref=f80e148]: "5"
+              - text: de 45 =
+            - textbox "Respuesta del ejercicio 10" [ref=f80e151]:
+              - /placeholder: ""
+        - generic [ref=f80e152]:
+          - button "Enviar" [ref=f80e154] [cursor=pointer]
+          - paragraph [ref=f80e155]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f80e156]:
+    - generic [ref=f80e157]:
+      - paragraph [ref=f80e158]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f80e159]:
+        - link "Aviso de privacidad" [ref=f80e160] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f80e161] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

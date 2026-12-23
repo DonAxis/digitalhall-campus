@@ -1,0 +1,93 @@
+- generic [ref=f21e3]:
+  - banner [ref=f21e4]:
+    - generic [ref=f21e5]:
+      - link [ref=f21e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f21e7]
+        - generic [ref=f21e8]:
+          - paragraph [ref=f21e9]: HALL
+          - paragraph [ref=f21e10]: Campus
+      - navigation [ref=f21e11]:
+        - link "Cursos" [ref=f21e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f21e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f21e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f21e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f21e16]:
+    - generic [ref=f21e17]:
+      - paragraph [ref=f21e18]: Prueba del motor · matematicas-1-calculo-mental · lección 03
+      - region "Ejercicios" [ref=f21e19]:
+        - heading "Ejercicios" [level=2] [ref=f21e21]
+        - paragraph [ref=f21e22]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f21e23]:
+          - generic [ref=f21e24]: Modo profe
+          - generic [ref=f21e25]: Semilla 336080
+          - button "Ver respuestas" [ref=f21e26] [cursor=pointer]
+          - button "Otra semilla" [ref=f21e27] [cursor=pointer]
+        - list [ref=f21e28]:
+          - listitem [ref=f21e29]:
+            - paragraph [ref=f21e30]: "1. Por 3: el doble y una vez más"
+            - paragraph [ref=f21e32]: 3 × 6 =
+            - textbox "Respuesta del ejercicio 1" [ref=f21e35]:
+              - /placeholder: ""
+          - listitem [ref=f21e36]:
+            - paragraph [ref=f21e37]: "2. Por 4: el doble del doble"
+            - paragraph [ref=f21e39]: 4 × 8 =
+            - textbox "Respuesta del ejercicio 2" [ref=f21e42]:
+              - /placeholder: ""
+          - listitem [ref=f21e43]:
+            - paragraph [ref=f21e44]: "3. Por 4: el doble del doble"
+            - paragraph [ref=f21e46]: 4 × 3 =
+            - textbox "Respuesta del ejercicio 3" [ref=f21e49]:
+              - /placeholder: ""
+          - listitem [ref=f21e50]:
+            - paragraph [ref=f21e51]: "4. Por 6: por 5 y una vez más"
+            - paragraph [ref=f21e53]: 7 × 6 =
+            - textbox "Respuesta del ejercicio 4" [ref=f21e56]:
+              - /placeholder: ""
+          - listitem [ref=f21e57]:
+            - paragraph [ref=f21e58]: "5. Por 6: por 5 y una vez más"
+            - paragraph [ref=f21e60]: 6 × 6 =
+            - textbox "Respuesta del ejercicio 5" [ref=f21e63]:
+              - /placeholder: ""
+          - listitem [ref=f21e64]:
+            - paragraph [ref=f21e65]: "6. Por 8: doble, doble y doble"
+            - paragraph [ref=f21e67]: 8 × 8 =
+            - textbox "Respuesta del ejercicio 6" [ref=f21e70]:
+              - /placeholder: ""
+          - listitem [ref=f21e71]:
+            - paragraph [ref=f21e72]: "7. Los 15 datos: elige tu truco"
+            - paragraph [ref=f21e74]: 8 × 3 =
+            - textbox "Respuesta del ejercicio 7" [ref=f21e77]:
+              - /placeholder: ""
+          - listitem [ref=f21e78]:
+            - paragraph [ref=f21e79]: 8. Problema de la vida real
+            - paragraph [ref=f21e81]: Compras 6 kilos de naranja de $8 cada uno. ¿Cuánto pagas?
+            - generic [ref=f21e83]:
+              - generic [ref=f21e84]: $
+              - textbox "Respuesta del ejercicio 8" [ref=f21e85]:
+                - /placeholder: ""
+          - listitem [ref=f21e86]:
+            - paragraph [ref=f21e87]: "9. Repaso: lección 2"
+            - paragraph [ref=f21e89]: 5 × 4 =
+            - textbox "Respuesta del ejercicio 9" [ref=f21e92]:
+              - /placeholder: ""
+          - listitem [ref=f21e93]:
+            - paragraph [ref=f21e94]: "10. Repaso: sumar por partes"
+            - paragraph [ref=f21e96]: 66 + 52 =
+            - textbox "Respuesta del ejercicio 10" [ref=f21e99]:
+              - /placeholder: ""
+        - generic [ref=f21e100]:
+          - button "Enviar" [ref=f21e102] [cursor=pointer]
+          - paragraph [ref=f21e103]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f21e104]:
+    - generic [ref=f21e105]:
+      - paragraph [ref=f21e106]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f21e107]:
+        - link "Aviso de privacidad" [ref=f21e108] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f21e109] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

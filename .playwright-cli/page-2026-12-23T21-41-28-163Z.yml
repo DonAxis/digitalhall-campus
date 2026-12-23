@@ -1,0 +1,120 @@
+- generic [ref=f46e3]:
+  - banner [ref=f46e4]:
+    - generic [ref=f46e5]:
+      - link [ref=f46e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f46e7]
+        - generic [ref=f46e8]:
+          - paragraph [ref=f46e9]: HALL
+          - paragraph [ref=f46e10]: Campus
+      - navigation [ref=f46e11]:
+        - link "Cursos" [ref=f46e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f46e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f46e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f46e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f46e16]:
+    - generic [ref=f46e17]:
+      - paragraph [ref=f46e18]: Prueba del motor · ponle-precio · lección 04
+      - region "Ejercicios" [ref=f46e19]:
+        - heading "Ejercicios" [level=2] [ref=f46e21]
+        - paragraph [ref=f46e22]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f46e23]:
+          - generic [ref=f46e24]: Modo profe
+          - generic [ref=f46e25]: Semilla 924348
+          - button "Ver respuestas" [ref=f46e26] [cursor=pointer]
+          - button "Otra semilla" [ref=f46e27] [cursor=pointer]
+        - generic [ref=f46e28]: Puedes usar calculadora, pero estima antes cuánto debe dar. Escribe las cantidades con punto decimal (por ejemplo, 12.50); el signo $ es opcional.
+        - list [ref=f46e29]:
+          - listitem [ref=f46e30]:
+            - paragraph [ref=f46e31]: 1. Reparte los fijos
+            - paragraph [ref=f46e33]: "Tus gastos fijos del mes: desgaste de herramientas $300, renta del local $2,000. Vendes 340 piezas al mes. ¿Cuánto le toca a cada pieza?"
+            - generic [ref=f46e35]:
+              - generic [ref=f46e36]: $
+              - textbox "Respuesta del ejercicio 1" [ref=f46e37]:
+                - /placeholder: ""
+          - listitem [ref=f46e38]:
+            - paragraph [ref=f46e39]: 2. Reparte los fijos
+            - paragraph [ref=f46e41]: "Tus gastos fijos del mes: desgaste de herramientas $100, publicidad en redes $350, internet y celular $550. Vendes 160 piezas al mes. ¿Cuánto le toca a cada pieza?"
+            - generic [ref=f46e43]:
+              - generic [ref=f46e44]: $
+              - textbox "Respuesta del ejercicio 2" [ref=f46e45]:
+                - /placeholder: ""
+          - listitem [ref=f46e46]:
+            - paragraph [ref=f46e47]: 3. Lo que se desgasta
+            - paragraph [ref=f46e49]: Compraste un horno eléctrico en $3,000 y calculas que te dura 5 años. ¿Cuánto debes apartar al mes?
+            - generic [ref=f46e51]:
+              - generic [ref=f46e52]: $
+              - textbox "Respuesta del ejercicio 3" [ref=f46e53]:
+                - /placeholder: ""
+          - listitem [ref=f46e54]:
+            - paragraph [ref=f46e55]: 4. Comisiones
+            - paragraph [ref=f46e57]: Supongamos que cobrar con tarjeta te cuesta 3 % de cada venta. ¿Cuánto se va de una venta de $270?
+            - generic [ref=f46e59]:
+              - generic [ref=f46e60]: $
+              - textbox "Respuesta del ejercicio 4" [ref=f46e61]:
+                - /placeholder: ""
+          - listitem [ref=f46e62]:
+            - paragraph [ref=f46e63]: 5. Costo total
+            - paragraph [ref=f46e65]: Una pieza lleva $7.50 de material, $53.50 de mano de obra y $7.50 de gastos fijos; además, la entrega le toca $3. ¿Cuál es su costo total?
+            - generic [ref=f46e67]:
+              - generic [ref=f46e68]: $
+              - textbox "Respuesta del ejercicio 5" [ref=f46e69]:
+                - /placeholder: ""
+          - listitem [ref=f46e70]:
+            - paragraph [ref=f46e71]: 6. Entregas
+            - paragraph [ref=f46e73]: Entregar un pedido de 13 piezas te cuesta $100 de transporte. ¿Cuánto le toca a cada pieza?
+            - generic [ref=f46e75]:
+              - generic [ref=f46e76]: $
+              - textbox "Respuesta del ejercicio 6" [ref=f46e77]:
+                - /placeholder: ""
+          - listitem [ref=f46e78]:
+            - paragraph [ref=f46e79]: 7. ¿Fijo o variable?
+            - paragraph [ref=f46e81]: ¿Cuál de estos es un gasto fijo (se paga igual aunque ese mes vendas poco)?
+            - radiogroup "Opciones del ejercicio 7" [ref=f46e82]:
+              - radio "La bolsa de cada pieza" [ref=f46e83] [cursor=pointer]
+              - radio "La comisión de cada venta con tarjeta" [ref=f46e84] [cursor=pointer]
+              - radio "La tela de cada cojín" [ref=f46e85] [cursor=pointer]
+              - radio "El internet del mes" [ref=f46e86] [cursor=pointer]
+          - listitem [ref=f46e87]:
+            - paragraph [ref=f46e88]: 8. Divide entre lo que salió · repaso de la lección 1
+            - paragraph [ref=f46e90]: El material de un lote de playeras estampadas cuesta $790. Esperabas 37, pero salieron bien 32. ¿Cuánto cuesta el material de cada pieza?
+            - generic [ref=f46e92]:
+              - generic [ref=f46e93]: $
+              - textbox "Respuesta del ejercicio 8" [ref=f46e94]:
+                - /placeholder: ""
+          - listitem [ref=f46e95]:
+            - paragraph [ref=f46e96]: 9. Mano de obra por pieza · repaso de la lección 3
+            - paragraph [ref=f46e98]: Un lote de 39 galletas te toma 6 h 45 min, y tu hora vale $120. ¿Cuánta mano de obra lleva cada pieza?
+            - generic [ref=f46e100]:
+              - generic [ref=f46e101]: $
+              - textbox "Respuesta del ejercicio 9" [ref=f46e102]:
+                - /placeholder: ""
+          - listitem [ref=f46e103]:
+            - paragraph [ref=f46e104]: "10. Caso: los tamales de Lupita"
+            - paragraph [ref=f46e106]: Lupita (caso inventado) paga $300 al mes por su lugar en el tianguis y $200 de su celular e internet. Vende 550 tamales al mes. Cada tamal lleva $5 de material y $5 de mano de obra.
+            - generic [ref=f46e107]:
+              - generic [ref=f46e108]:
+                - generic [ref=f46e109]: Fijos por tamal
+                - generic [ref=f46e110]: $
+                - textbox "Fijos por tamal, ejercicio 10" [ref=f46e111]:
+                  - /placeholder: ""
+              - generic [ref=f46e112]:
+                - generic [ref=f46e113]: Costo total por tamal
+                - generic [ref=f46e114]: $
+                - textbox "Costo total por tamal, ejercicio 10" [ref=f46e115]:
+                  - /placeholder: ""
+        - generic [ref=f46e116]:
+          - button "Enviar" [ref=f46e118] [cursor=pointer]
+          - paragraph [ref=f46e119]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f46e120]:
+    - generic [ref=f46e121]:
+      - paragraph [ref=f46e122]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f46e123]:
+        - link "Aviso de privacidad" [ref=f46e124] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f46e125] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

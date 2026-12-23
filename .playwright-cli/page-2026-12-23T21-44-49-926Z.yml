@@ -1,0 +1,113 @@
+- generic [ref=f85e3]:
+  - banner [ref=f85e4]:
+    - generic [ref=f85e5]:
+      - link [ref=f85e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f85e7]
+        - generic [ref=f85e8]:
+          - paragraph [ref=f85e9]: HALL
+          - paragraph [ref=f85e10]: Campus
+      - navigation [ref=f85e11]:
+        - link "Cursos" [ref=f85e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f85e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f85e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f85e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f85e16]:
+    - generic [ref=f85e17]:
+      - paragraph [ref=f85e18]: Prueba del motor · matematicas-3-proporciones-y-graficas · lección 02
+      - region "Ejercicios" [ref=f85e19]:
+        - generic [ref=f85e20]:
+          - heading "Ejercicios" [level=2] [ref=f85e21]
+          - paragraph [ref=f85e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f85e23]: 7 de 10
+        - paragraph [ref=f85e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f85e25]:
+          - generic [ref=f85e26]: Modo profe
+          - generic [ref=f85e27]: Semilla 845539
+          - button "Ver respuestas" [ref=f85e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f85e29] [cursor=pointer]
+        - list [ref=f85e30]:
+          - listitem [ref=f85e31]:
+            - paragraph [ref=f85e32]: 1. Cuánto cuestan
+            - paragraph [ref=f85e34]: 3 kg de manzana cuestan $240. ¿Cuánto cuestan 9 kg?
+            - generic [ref=f85e36]:
+              - generic [ref=f85e37]: $
+              - textbox "Respuesta del ejercicio 1" [ref=f85e38]:
+                - /placeholder: ""
+          - listitem [ref=f85e39]:
+            - paragraph [ref=f85e40]: 2. Cuánto cuestan
+            - paragraph [ref=f85e42]: 2 kg de queso cuestan $20. ¿Cuánto cuestan 5 kg?
+            - generic [ref=f85e44]:
+              - generic [ref=f85e45]: $
+              - textbox "Respuesta del ejercicio 2" [ref=f85e46]:
+                - /placeholder: ""
+          - listitem [ref=f85e47]:
+            - paragraph [ref=f85e48]: 3. Cuánto por uno
+            - paragraph [ref=f85e50]: 3 cuadernos cuestan $51. ¿Cuánto cuesta uno?
+            - generic [ref=f85e52]:
+              - generic [ref=f85e53]: $
+              - textbox "Respuesta del ejercicio 3" [ref=f85e54]:
+                - /placeholder: ""
+          - listitem [ref=f85e55]:
+            - paragraph [ref=f85e56]: 4. Simplifica primero
+            - paragraph [ref=f85e58]: 9 piezas cuestan $180. ¿Cuánto cuestan 12 piezas?
+            - generic [ref=f85e60]:
+              - generic [ref=f85e61]: $
+              - textbox "Respuesta del ejercicio 4" [ref=f85e62]:
+                - /placeholder: ""
+          - listitem [ref=f85e63]:
+            - paragraph [ref=f85e64]: 5. Simplifica primero
+            - paragraph [ref=f85e66]: 12 piezas cuestan $100. ¿Cuánto cuestan 6 piezas?
+            - generic [ref=f85e68]:
+              - generic [ref=f85e69]: $
+              - textbox "Respuesta del ejercicio 5" [ref=f85e70]:
+                - /placeholder: ""
+          - listitem [ref=f85e71]:
+            - paragraph [ref=f85e72]: 6. Rendimiento
+            - paragraph [ref=f85e74]: Un coche hace 13 km por litro. ¿Cuántos km recorre con 10 litros?
+            - generic [ref=f85e76]:
+              - textbox "Respuesta del ejercicio 6" [ref=f85e77]:
+                - /placeholder: ""
+              - generic [ref=f85e78]: km
+          - listitem [ref=f85e79]:
+            - paragraph [ref=f85e80]: 7. ¿Cuántos alcanza?
+            - paragraph [ref=f85e82]: El kilo cuesta $80. ¿Cuántos kilos compras con $640?
+            - generic [ref=f85e84]:
+              - textbox "Respuesta del ejercicio 7" [ref=f85e85]:
+                - /placeholder: ""
+              - generic [ref=f85e86]: kg
+          - listitem [ref=f85e87]:
+            - paragraph [ref=f85e88]: 8. Problema de la vida real
+            - paragraph [ref=f85e90]: En 3 horas una máquina hace 90 piezas. Si sigue al mismo ritmo, ¿cuántas hace en 8 horas?
+            - generic [ref=f85e92]:
+              - textbox "Respuesta del ejercicio 8" [ref=f85e93]:
+                - /placeholder: ""
+              - generic [ref=f85e94]: piezas
+          - listitem [ref=f85e95]:
+            - paragraph [ref=f85e96]: "9. Repaso: repartir (lección 1)"
+            - paragraph [ref=f85e98]: "Reparte $1,520 en razón 4 : 4. ¿Cuánto le toca al primero?"
+            - generic [ref=f85e100]:
+              - generic [ref=f85e101]: $
+              - textbox "Respuesta del ejercicio 9" [ref=f85e102]:
+                - /placeholder: ""
+          - listitem [ref=f85e103]:
+            - paragraph [ref=f85e104]: "10. Repaso: porcentajes (Nivel 2)"
+            - paragraph [ref=f85e106]: 15 % de 40 =
+            - textbox "Respuesta del ejercicio 10" [ref=f85e109]:
+              - /placeholder: ""
+        - generic [ref=f85e110]:
+          - button "Enviar" [ref=f85e112] [cursor=pointer]
+          - paragraph [ref=f85e113]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f85e114]:
+    - generic [ref=f85e115]:
+      - paragraph [ref=f85e116]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f85e117]:
+        - link "Aviso de privacidad" [ref=f85e118] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f85e119] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

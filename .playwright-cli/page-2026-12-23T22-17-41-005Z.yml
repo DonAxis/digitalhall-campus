@@ -1,0 +1,30 @@
+- generic [ref=f2e3]:
+  - banner [ref=f2e4]:
+    - generic [ref=f2e5]:
+      - link [ref=f2e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f2e7]
+        - generic [ref=f2e8]:
+          - paragraph [ref=f2e9]: HALL
+          - paragraph [ref=f2e10]: Campus
+      - navigation [ref=f2e11]:
+        - link "Cursos" [ref=f2e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f2e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f2e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f2e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f2e16]:
+    - generic [ref=f2e17]:
+      - paragraph [ref=f2e18]: Prueba del motor · logica-1-razonamiento · lección 02
+      - paragraph [ref=f2e19]: Cargando los ejercicios…
+  - contentinfo [ref=f2e20]:
+    - generic [ref=f2e21]:
+      - paragraph [ref=f2e22]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f2e23]:
+        - link "Aviso de privacidad" [ref=f2e24] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f2e25] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

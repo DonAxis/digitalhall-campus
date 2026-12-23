@@ -1,0 +1,311 @@
+- generic [ref=f64e3]:
+  - banner [ref=f64e4]:
+    - generic [ref=f64e5]:
+      - link [ref=f64e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f64e7]
+        - generic [ref=f64e8]:
+          - paragraph [ref=f64e9]: HALL
+          - paragraph [ref=f64e10]: Campus
+      - navigation [ref=f64e11]:
+        - link "Cursos" [ref=f64e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f64e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f64e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f64e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f64e16]:
+    - generic [ref=f64e17]:
+      - paragraph [ref=f64e18]: Prueba del motor · logica-3-pseudocodigo · lección 05
+      - region "Ejercicios" [ref=f64e19]:
+        - generic [ref=f64e20]:
+          - heading "Ejercicios" [level=2] [ref=f64e21]
+          - paragraph [ref=f64e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f64e23]: 10 de 10
+        - paragraph [ref=f64e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f64e25]:
+          - generic [ref=f64e26]: Modo profe
+          - generic [ref=f64e27]: Semilla 779605
+          - button "Ver respuestas" [ref=f64e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f64e29] [cursor=pointer]
+        - list [ref=f64e30]:
+          - listitem [ref=f64e31]:
+            - paragraph [ref=f64e32]: 1. Completa la condición
+            - generic [ref=f64e33]:
+              - paragraph [ref=f64e34]: "Con estos datos, el algoritmo debe escribir Posición: 1. ¿Qué condición va en el hueco?"
+              - generic [ref=f64e35]:
+                - generic [ref=f64e36]: Algoritmo Buscar
+                - generic [ref=f64e38]: Dimension edades[4]
+                - generic [ref=f64e40]: Para i <- 1 Hasta 4 Hacer
+                - generic [ref=f64e42]: Leer edades[i]
+                - generic [ref=f64e44]: FinPara
+                - generic [ref=f64e46]: pos <- 0
+                - generic [ref=f64e47]: Para i <- 1 Hasta 4 Hacer
+                - generic [ref=f64e49]: Si ? Entonces
+                - generic [ref=f64e51]: pos <- i
+                - generic [ref=f64e52]: FinSi
+                - generic [ref=f64e54]: FinPara
+                - generic [ref=f64e56]: "Escribir \"Posición: \", pos"
+                - generic [ref=f64e58]: FinAlgoritmo
+              - paragraph [ref=f64e60]:
+                - text: "La persona escribe, en orden:"
+                - generic [ref=f64e61]:
+                  - generic [ref=f64e62]: "25"
+                  - generic [ref=f64e63]: "24"
+                  - generic [ref=f64e64]: "13"
+                  - generic [ref=f64e65]: "32"
+            - radiogroup "Opciones del ejercicio 1" [ref=f64e66]:
+              - radio "edades[i] <= 25" [ref=f64e67] [cursor=pointer]
+              - radio "edades[i] < 25" [ref=f64e68] [cursor=pointer]
+              - radio "edades[i] > 25" [ref=f64e69] [cursor=pointer]
+              - radio "edades[i] = 25" [ref=f64e70] [cursor=pointer]
+          - listitem [ref=f64e71]:
+            - paragraph [ref=f64e72]: 2. ¿Qué escribe?
+            - generic [ref=f64e73]:
+              - paragraph [ref=f64e74]: ¿Qué aparece en la pantalla?
+              - generic [ref=f64e75]:
+                - generic [ref=f64e76]: Algoritmo Mayor
+                - generic [ref=f64e78]: Dimension edades[5]
+                - generic [ref=f64e80]: Para i <- 1 Hasta 5 Hacer
+                - generic [ref=f64e82]: Leer edades[i]
+                - generic [ref=f64e84]: FinPara
+                - generic [ref=f64e86]: mayor <- edades[1]
+                - generic [ref=f64e87]: Para i <- 2 Hasta 5 Hacer
+                - generic [ref=f64e89]: Si edades[i] > mayor Entonces
+                - generic [ref=f64e91]: mayor <- edades[i]
+                - generic [ref=f64e92]: FinSi
+                - generic [ref=f64e94]: FinPara
+                - generic [ref=f64e96]: "Escribir \"Mayor: \", mayor"
+                - generic [ref=f64e98]: FinAlgoritmo
+              - paragraph [ref=f64e100]:
+                - text: "La persona escribe, en orden:"
+                - generic [ref=f64e101]:
+                  - generic [ref=f64e102]: "20"
+                  - generic [ref=f64e103]: "50"
+                  - generic [ref=f64e104]: "10"
+                  - generic [ref=f64e105]: "59"
+                  - generic [ref=f64e106]: "14"
+            - radiogroup "Opciones del ejercicio 2" [ref=f64e107]:
+              - 'radio "Mayor: 59" [ref=f64e108] [cursor=pointer]'
+              - 'radio "Mayor: 14" [ref=f64e109] [cursor=pointer]'
+              - 'radio "Mayor: 20" [ref=f64e110] [cursor=pointer]'
+              - 'radio "Mayor: 10" [ref=f64e111] [cursor=pointer]'
+          - listitem [ref=f64e112]:
+            - paragraph [ref=f64e113]: 3. Valor inicial
+            - generic [ref=f64e114]:
+              - paragraph [ref=f64e115]:
+                - text: ¿Con qué valor debe empezar
+                - generic [ref=f64e116]: total
+                - text: para que funcione con cualquier lista?
+              - generic [ref=f64e117]:
+                - generic [ref=f64e118]: Algoritmo Total
+                - generic [ref=f64e120]: Dimension notas[5]
+                - generic [ref=f64e122]: Para i <- 1 Hasta 5 Hacer
+                - generic [ref=f64e124]: Leer notas[i]
+                - generic [ref=f64e126]: FinPara
+                - generic [ref=f64e128]: total <- ?
+                - generic [ref=f64e130]: Para i <- 1 Hasta 5 Hacer
+                - generic [ref=f64e132]: total <- total + notas[i]
+                - generic [ref=f64e133]: FinPara
+                - generic [ref=f64e135]: "Escribir \"Total: \", total"
+                - generic [ref=f64e137]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 3" [ref=f64e139]:
+              - radio "100" [ref=f64e140] [cursor=pointer]
+              - radio "1" [ref=f64e141] [cursor=pointer]
+              - radio "0" [ref=f64e142] [cursor=pointer]
+              - radio "notas[1]" [ref=f64e143] [cursor=pointer]
+          - listitem [ref=f64e144]:
+            - paragraph [ref=f64e145]: 4. ¿Qué escribe?
+            - generic [ref=f64e146]:
+              - paragraph [ref=f64e147]: ¿Qué aparece en la pantalla?
+              - generic [ref=f64e148]:
+                - generic [ref=f64e149]: Algoritmo Buscar
+                - generic [ref=f64e151]: Dimension edades[6]
+                - generic [ref=f64e153]: Para i <- 1 Hasta 6 Hacer
+                - generic [ref=f64e155]: Leer edades[i]
+                - generic [ref=f64e157]: FinPara
+                - generic [ref=f64e159]: pos <- 0
+                - generic [ref=f64e160]: Para i <- 1 Hasta 6 Hacer
+                - generic [ref=f64e162]: Si edades[i] = 20 Entonces
+                - generic [ref=f64e164]: pos <- i
+                - generic [ref=f64e165]: FinSi
+                - generic [ref=f64e167]: FinPara
+                - generic [ref=f64e169]: "Escribir \"Posición: \", pos"
+                - generic [ref=f64e171]: FinAlgoritmo
+              - paragraph [ref=f64e173]:
+                - text: "La persona escribe, en orden:"
+                - generic [ref=f64e174]:
+                  - generic [ref=f64e175]: "40"
+                  - generic [ref=f64e176]: "22"
+                  - generic [ref=f64e177]: "37"
+                  - generic [ref=f64e178]: "28"
+                  - generic [ref=f64e179]: "25"
+                  - generic [ref=f64e180]: "20"
+            - radiogroup "Opciones del ejercicio 4" [ref=f64e181]:
+              - 'radio "Posición: 5" [ref=f64e182] [cursor=pointer]'
+              - 'radio "Posición: 20" [ref=f64e183] [cursor=pointer]'
+              - 'radio "Posición: 6" [ref=f64e184] [cursor=pointer]'
+          - listitem [ref=f64e185]:
+            - paragraph [ref=f64e186]: 5. Completa la condición
+            - generic [ref=f64e187]:
+              - paragraph [ref=f64e188]: "Con estos datos, el algoritmo debe escribir Mayor: 76. ¿Qué condición va en el hueco?"
+              - generic [ref=f64e189]:
+                - generic [ref=f64e190]: Algoritmo Mayor
+                - generic [ref=f64e192]: Dimension precios[6]
+                - generic [ref=f64e194]: Para i <- 1 Hasta 6 Hacer
+                - generic [ref=f64e196]: Leer precios[i]
+                - generic [ref=f64e198]: FinPara
+                - generic [ref=f64e200]: mayor <- precios[1]
+                - generic [ref=f64e201]: Para i <- 2 Hasta 6 Hacer
+                - generic [ref=f64e203]: Si ? Entonces
+                - generic [ref=f64e205]: mayor <- precios[i]
+                - generic [ref=f64e206]: FinSi
+                - generic [ref=f64e208]: FinPara
+                - generic [ref=f64e210]: "Escribir \"Mayor: \", mayor"
+                - generic [ref=f64e212]: FinAlgoritmo
+              - paragraph [ref=f64e214]:
+                - text: "La persona escribe, en orden:"
+                - generic [ref=f64e215]:
+                  - generic [ref=f64e216]: "49"
+                  - generic [ref=f64e217]: "24"
+                  - generic [ref=f64e218]: "38"
+                  - generic [ref=f64e219]: "42"
+                  - generic [ref=f64e220]: "61"
+                  - generic [ref=f64e221]: "76"
+            - radiogroup "Opciones del ejercicio 5" [ref=f64e222]:
+              - radio "precios[i] = mayor" [ref=f64e223] [cursor=pointer]
+              - radio "precios[i] < mayor" [ref=f64e224] [cursor=pointer]
+              - radio "precios[i] <= mayor" [ref=f64e225] [cursor=pointer]
+              - radio "precios[i] > mayor" [ref=f64e226] [cursor=pointer]
+          - listitem [ref=f64e227]:
+            - paragraph [ref=f64e228]: 6. Valor inicial
+            - generic [ref=f64e229]:
+              - paragraph [ref=f64e230]:
+                - text: ¿Con qué valor debe empezar
+                - generic [ref=f64e231]: cuenta
+                - text: para que funcione con cualquier lista?
+              - generic [ref=f64e232]:
+                - generic [ref=f64e233]: Algoritmo Contar
+                - generic [ref=f64e235]: Dimension temps[5]
+                - generic [ref=f64e237]: Para i <- 1 Hasta 5 Hacer
+                - generic [ref=f64e239]: Leer temps[i]
+                - generic [ref=f64e241]: FinPara
+                - generic [ref=f64e243]: cuenta <- ?
+                - generic [ref=f64e245]: Para i <- 1 Hasta 5 Hacer
+                - generic [ref=f64e247]: Si temps[i] >= 12 Entonces
+                - generic [ref=f64e249]: cuenta <- cuenta + 1
+                - generic [ref=f64e250]: FinSi
+                - generic [ref=f64e252]: FinPara
+                - generic [ref=f64e254]: "Escribir \"Son 12 o más: \", cuenta"
+                - generic [ref=f64e256]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 6" [ref=f64e258]:
+              - radio "-1" [ref=f64e259] [cursor=pointer]
+              - radio "0" [ref=f64e260] [cursor=pointer]
+              - radio "1" [ref=f64e261] [cursor=pointer]
+              - radio "temps[1]" [ref=f64e262] [cursor=pointer]
+          - listitem [ref=f64e263]:
+            - paragraph [ref=f64e264]: 7. ¿Qué escribe?
+            - generic [ref=f64e265]:
+              - paragraph [ref=f64e266]: ¿Qué aparece en la pantalla?
+              - generic [ref=f64e267]:
+                - generic [ref=f64e268]: Algoritmo Menor
+                - generic [ref=f64e270]: Dimension edades[5]
+                - generic [ref=f64e272]: Para i <- 1 Hasta 5 Hacer
+                - generic [ref=f64e274]: Leer edades[i]
+                - generic [ref=f64e276]: FinPara
+                - generic [ref=f64e278]: menor <- edades[1]
+                - generic [ref=f64e279]: Para i <- 2 Hasta 5 Hacer
+                - generic [ref=f64e281]: Si edades[i] < menor Entonces
+                - generic [ref=f64e283]: menor <- edades[i]
+                - generic [ref=f64e284]: FinSi
+                - generic [ref=f64e286]: FinPara
+                - generic [ref=f64e288]: "Escribir \"Menor: \", menor"
+                - generic [ref=f64e290]: FinAlgoritmo
+              - paragraph [ref=f64e292]:
+                - text: "La persona escribe, en orden:"
+                - generic [ref=f64e293]:
+                  - generic [ref=f64e294]: "26"
+                  - generic [ref=f64e295]: "41"
+                  - generic [ref=f64e296]: "45"
+                  - generic [ref=f64e297]: "12"
+                  - generic [ref=f64e298]: "57"
+            - radiogroup "Opciones del ejercicio 7" [ref=f64e299]:
+              - 'radio "Menor: 26" [ref=f64e300] [cursor=pointer]'
+              - 'radio "Menor: 12" [ref=f64e301] [cursor=pointer]'
+              - 'radio "Menor: 57" [ref=f64e302] [cursor=pointer]'
+          - listitem [ref=f64e303]:
+            - paragraph [ref=f64e304]: 8. ¿Qué escribe?
+            - generic [ref=f64e305]:
+              - paragraph [ref=f64e306]: ¿Qué aparece en la pantalla?
+              - generic [ref=f64e307]:
+                - generic [ref=f64e308]: Algoritmo Contar
+                - generic [ref=f64e310]: Dimension precios[5]
+                - generic [ref=f64e312]: Para i <- 1 Hasta 5 Hacer
+                - generic [ref=f64e314]: Leer precios[i]
+                - generic [ref=f64e316]: FinPara
+                - generic [ref=f64e318]: cuenta <- 0
+                - generic [ref=f64e319]: Para i <- 1 Hasta 5 Hacer
+                - generic [ref=f64e321]: Si precios[i] >= 68 Entonces
+                - generic [ref=f64e323]: cuenta <- cuenta + 1
+                - generic [ref=f64e324]: FinSi
+                - generic [ref=f64e326]: FinPara
+                - generic [ref=f64e328]: "Escribir \"Son 68 o más: \", cuenta"
+                - generic [ref=f64e330]: FinAlgoritmo
+              - paragraph [ref=f64e332]:
+                - text: "La persona escribe, en orden:"
+                - generic [ref=f64e333]:
+                  - generic [ref=f64e334]: "52"
+                  - generic [ref=f64e335]: "68"
+                  - generic [ref=f64e336]: "33"
+                  - generic [ref=f64e337]: "63"
+                  - generic [ref=f64e338]: "23"
+            - radiogroup "Opciones del ejercicio 8" [ref=f64e339]:
+              - 'radio "Son 68 o más: 5" [ref=f64e340] [cursor=pointer]'
+              - 'radio "Son 68 o más: 0" [ref=f64e341] [cursor=pointer]'
+              - 'radio "Son 68 o más: 1" [ref=f64e342] [cursor=pointer]'
+          - listitem [ref=f64e343]:
+            - paragraph [ref=f64e344]: 9. ¿Cuánto vale la casilla?
+            - generic [ref=f64e345]:
+              - paragraph [ref=f64e346]:
+                - text: Al terminar, ¿cuánto vale
+                - code [ref=f64e347]: temps[4]
+                - text: "?"
+              - generic [ref=f64e348]:
+                - generic [ref=f64e349]: Algoritmo Llenar
+                - generic [ref=f64e351]: Dimension temps[6]
+                - generic [ref=f64e353]: Para i <- 1 Hasta 6 Hacer
+                - generic [ref=f64e355]: temps[i] <- 30 - i
+                - generic [ref=f64e356]: FinPara
+                - generic [ref=f64e358]: FinAlgoritmo
+            - textbox "Respuesta del ejercicio 9" [ref=f64e362]:
+              - /placeholder: ""
+          - listitem [ref=f64e363]:
+            - paragraph [ref=f64e364]: 10. ¿Cuánto vale la casilla?
+            - generic [ref=f64e365]:
+              - paragraph [ref=f64e366]:
+                - text: Al terminar, ¿cuánto vale
+                - code [ref=f64e367]: temps[4]
+                - text: "?"
+              - generic [ref=f64e368]:
+                - generic [ref=f64e369]: Algoritmo Llenar
+                - generic [ref=f64e371]: Dimension temps[6]
+                - generic [ref=f64e373]: Para i <- 1 Hasta 6 Hacer
+                - generic [ref=f64e375]: temps[i] <- i * i
+                - generic [ref=f64e376]: FinPara
+                - generic [ref=f64e378]: FinAlgoritmo
+            - textbox "Respuesta del ejercicio 10" [ref=f64e382]:
+              - /placeholder: ""
+        - generic [ref=f64e383]:
+          - button "Enviar" [ref=f64e385] [cursor=pointer]
+          - paragraph [ref=f64e386]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f64e387]:
+    - generic [ref=f64e388]:
+      - paragraph [ref=f64e389]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f64e390]:
+        - link "Aviso de privacidad" [ref=f64e391] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f64e392] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

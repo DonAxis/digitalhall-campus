@@ -1,0 +1,516 @@
+- generic [ref=f61e3]:
+  - banner [ref=f61e4]:
+    - generic [ref=f61e5]:
+      - link [ref=f61e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f61e7]
+        - generic [ref=f61e8]:
+          - paragraph [ref=f61e9]: HALL
+          - paragraph [ref=f61e10]: Campus
+      - navigation [ref=f61e11]:
+        - link "Cursos" [ref=f61e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f61e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f61e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f61e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f61e16]:
+    - generic [ref=f61e17]:
+      - paragraph [ref=f61e18]: Prueba del motor · logica-3-pseudocodigo · lección 02
+      - region "Ejercicios" [ref=f61e19]:
+        - generic [ref=f61e20]:
+          - heading "Ejercicios" [level=2] [ref=f61e21]
+          - paragraph [ref=f61e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f61e23]: 10 de 10
+        - paragraph [ref=f61e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f61e25]:
+          - generic [ref=f61e26]: Modo profe
+          - generic [ref=f61e27]: Semilla 559314
+          - button "Ver respuestas" [ref=f61e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f61e29] [cursor=pointer]
+        - list [ref=f61e30]:
+          - listitem [ref=f61e31]:
+            - paragraph [ref=f61e32]: 1. Prueba de escritorio
+            - generic [ref=f61e33]:
+              - paragraph [ref=f61e34]:
+                - text: Justo después de la línea 4, ¿cuánto vale
+                - generic [ref=f61e35]: m
+                - text: "?"
+              - generic [ref=f61e36]:
+                - generic [ref=f61e37]:
+                  - generic [ref=f61e38]:
+                    - generic [ref=f61e39]: "1"
+                    - generic [ref=f61e40]: Algoritmo Cuentas
+                  - generic [ref=f61e41]:
+                    - generic [ref=f61e42]: "2"
+                    - text: n <- 4
+                  - generic [ref=f61e43]:
+                    - generic [ref=f61e44]: "3"
+                    - text: m <- 11
+                  - generic [ref=f61e45]:
+                    - generic [ref=f61e46]: "4"
+                    - text: m <- n + 3
+                  - generic [ref=f61e47]:
+                    - generic [ref=f61e48]: "5"
+                    - text: m <- n * 5
+                  - generic [ref=f61e49]:
+                    - generic [ref=f61e50]: "6"
+                    - text: n <- n * 2
+                  - generic [ref=f61e51]:
+                    - generic [ref=f61e52]: "7"
+                    - generic [ref=f61e53]: FinAlgoritmo
+                - group [ref=f61e54]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f61e55] [cursor=pointer]
+                  - table [ref=f61e56]:
+                    - rowgroup [ref=f61e57]:
+                      - row [ref=f61e58]:
+                        - columnheader [ref=f61e59]
+                        - columnheader "n" [ref=f61e60]
+                        - columnheader "m" [ref=f61e61]
+                      - row [ref=f61e62]:
+                        - cell "Línea 2" [ref=f61e63]
+                        - cell [ref=f61e64]:
+                          - textbox "borrador" [ref=f61e65]
+                        - cell [ref=f61e66]:
+                          - textbox "borrador" [ref=f61e67]
+                      - row [ref=f61e68]:
+                        - cell "Línea 3" [ref=f61e69]
+                        - cell [ref=f61e70]:
+                          - textbox "borrador" [ref=f61e71]
+                        - cell [ref=f61e72]:
+                          - textbox "borrador" [ref=f61e73]
+                      - row [ref=f61e74]:
+                        - cell "Línea 4" [ref=f61e75]
+                        - cell [ref=f61e76]:
+                          - textbox "borrador" [ref=f61e77]
+                        - cell [ref=f61e78]:
+                          - textbox "borrador" [ref=f61e79]
+                      - row [ref=f61e80]:
+                        - cell "Línea 5" [ref=f61e81]
+                        - cell [ref=f61e82]:
+                          - textbox "borrador" [ref=f61e83]
+                        - cell [ref=f61e84]:
+                          - textbox "borrador" [ref=f61e85]
+                      - row [ref=f61e86]:
+                        - cell "Línea 6" [ref=f61e87]
+                        - cell [ref=f61e88]:
+                          - textbox "borrador" [ref=f61e89]
+                        - cell [ref=f61e90]:
+                          - textbox "borrador" [ref=f61e91]
+            - textbox "Respuesta del ejercicio 1" [ref=f61e94]:
+              - /placeholder: ""
+          - listitem [ref=f61e95]:
+            - paragraph [ref=f61e96]: 2. Intercambiar
+            - paragraph [ref=f61e98]:
+              - generic [ref=f61e99]: izq
+              - text: vale 6 y
+              - generic [ref=f61e100]: der
+              - text: vale 19. ¿Cuál de estos pedazos los intercambia (que izq quede en 19 y der en 6)?
+            - radiogroup "Opciones del ejercicio 2" [ref=f61e101]:
+              - radio "aux <- izq izq <- der der <- aux" [ref=f61e102] [cursor=pointer]:
+                - generic [ref=f61e104]:
+                  - generic [ref=f61e105]: aux <- izq
+                  - generic [ref=f61e106]: izq <- der
+                  - generic [ref=f61e107]: der <- aux
+              - radio "aux <- der izq <- der der <- aux" [ref=f61e108] [cursor=pointer]:
+                - generic [ref=f61e110]:
+                  - generic [ref=f61e111]: aux <- der
+                  - generic [ref=f61e112]: izq <- der
+                  - generic [ref=f61e113]: der <- aux
+              - radio "aux <- izq der <- aux izq <- der" [ref=f61e114] [cursor=pointer]:
+                - generic [ref=f61e116]:
+                  - generic [ref=f61e117]: aux <- izq
+                  - generic [ref=f61e118]: der <- aux
+                  - generic [ref=f61e119]: izq <- der
+              - radio "izq <- der der <- izq" [ref=f61e120] [cursor=pointer]:
+                - generic [ref=f61e122]:
+                  - generic [ref=f61e123]: izq <- der
+                  - generic [ref=f61e124]: der <- izq
+          - listitem [ref=f61e125]:
+            - paragraph [ref=f61e126]: 3. ¿Cuánto vale al final?
+            - generic [ref=f61e127]:
+              - paragraph [ref=f61e128]:
+                - text: Al terminar, ¿cuánto vale
+                - generic [ref=f61e129]: precio
+                - text: "?"
+              - generic [ref=f61e130]:
+                - generic [ref=f61e131]:
+                  - generic [ref=f61e132]:
+                    - generic [ref=f61e133]: "1"
+                    - generic [ref=f61e134]: Algoritmo Cuentas
+                  - generic [ref=f61e135]:
+                    - generic [ref=f61e136]: "2"
+                    - text: precio <- 11
+                  - generic [ref=f61e137]:
+                    - generic [ref=f61e138]: "3"
+                    - text: cantidad <- 9
+                  - generic [ref=f61e139]:
+                    - generic [ref=f61e140]: "4"
+                    - text: precio <- precio - 4
+                  - generic [ref=f61e141]:
+                    - generic [ref=f61e142]: "5"
+                    - text: precio <- precio - 3
+                  - generic [ref=f61e143]:
+                    - generic [ref=f61e144]: "6"
+                    - generic [ref=f61e145]: FinAlgoritmo
+                - group [ref=f61e146]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f61e147] [cursor=pointer]
+                  - table [ref=f61e148]:
+                    - rowgroup [ref=f61e149]:
+                      - row [ref=f61e150]:
+                        - columnheader [ref=f61e151]
+                        - columnheader "precio" [ref=f61e152]
+                        - columnheader "cantidad" [ref=f61e153]
+                      - row [ref=f61e154]:
+                        - cell "Línea 2" [ref=f61e155]
+                        - cell [ref=f61e156]:
+                          - textbox "borrador" [ref=f61e157]
+                        - cell [ref=f61e158]:
+                          - textbox "borrador" [ref=f61e159]
+                      - row [ref=f61e160]:
+                        - cell "Línea 3" [ref=f61e161]
+                        - cell [ref=f61e162]:
+                          - textbox "borrador" [ref=f61e163]
+                        - cell [ref=f61e164]:
+                          - textbox "borrador" [ref=f61e165]
+                      - row [ref=f61e166]:
+                        - cell "Línea 4" [ref=f61e167]
+                        - cell [ref=f61e168]:
+                          - textbox "borrador" [ref=f61e169]
+                        - cell [ref=f61e170]:
+                          - textbox "borrador" [ref=f61e171]
+                      - row [ref=f61e172]:
+                        - cell "Línea 5" [ref=f61e173]
+                        - cell [ref=f61e174]:
+                          - textbox "borrador" [ref=f61e175]
+                        - cell [ref=f61e176]:
+                          - textbox "borrador" [ref=f61e177]
+            - textbox "Respuesta del ejercicio 3" [ref=f61e180]:
+              - /placeholder: ""
+          - listitem [ref=f61e181]:
+            - paragraph [ref=f61e182]: 4. Sin valor
+            - generic [ref=f61e183]:
+              - paragraph [ref=f61e184]: Al seguir este algoritmo, ¿qué variable se usa antes de que se le guarde un valor?
+              - generic [ref=f61e185]:
+                - generic [ref=f61e186]:
+                  - generic [ref=f61e187]: "1"
+                  - generic [ref=f61e188]: Algoritmo Cuentas
+                - generic [ref=f61e189]:
+                  - generic [ref=f61e190]: "2"
+                  - text: n <- 4
+                - generic [ref=f61e191]:
+                  - generic [ref=f61e192]: "3"
+                  - text: m <- m - 5
+                - generic [ref=f61e193]:
+                  - generic [ref=f61e194]: "4"
+                  - text: k <- m - 4
+                - generic [ref=f61e195]:
+                  - generic [ref=f61e196]: "5"
+                  - text: m <- 7
+                - generic [ref=f61e197]:
+                  - generic [ref=f61e198]: "6"
+                  - generic [ref=f61e199]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 4" [ref=f61e200]:
+              - radio "Ninguna" [ref=f61e201] [cursor=pointer]
+              - radio "n" [ref=f61e202] [cursor=pointer]
+              - radio "m" [ref=f61e203] [cursor=pointer]
+              - radio "k" [ref=f61e204] [cursor=pointer]
+          - listitem [ref=f61e205]:
+            - paragraph [ref=f61e206]: 5. Prueba de escritorio
+            - generic [ref=f61e207]:
+              - paragraph [ref=f61e208]:
+                - text: Justo después de la línea 4, ¿cuánto vale
+                - generic [ref=f61e209]: m
+                - text: "?"
+              - generic [ref=f61e210]:
+                - generic [ref=f61e211]:
+                  - generic [ref=f61e212]:
+                    - generic [ref=f61e213]: "1"
+                    - generic [ref=f61e214]: Algoritmo Cuentas
+                  - generic [ref=f61e215]:
+                    - generic [ref=f61e216]: "2"
+                    - text: n <- 1
+                  - generic [ref=f61e217]:
+                    - generic [ref=f61e218]: "3"
+                    - text: m <- 4
+                  - generic [ref=f61e219]:
+                    - generic [ref=f61e220]: "4"
+                    - text: n <- 12
+                  - generic [ref=f61e221]:
+                    - generic [ref=f61e222]: "5"
+                    - text: m <- 14
+                  - generic [ref=f61e223]:
+                    - generic [ref=f61e224]: "6"
+                    - text: m <- m * 2
+                  - generic [ref=f61e225]:
+                    - generic [ref=f61e226]: "7"
+                    - generic [ref=f61e227]: FinAlgoritmo
+                - group [ref=f61e228]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f61e229] [cursor=pointer]
+                  - table [ref=f61e230]:
+                    - rowgroup [ref=f61e231]:
+                      - row [ref=f61e232]:
+                        - columnheader [ref=f61e233]
+                        - columnheader "n" [ref=f61e234]
+                        - columnheader "m" [ref=f61e235]
+                      - row [ref=f61e236]:
+                        - cell "Línea 2" [ref=f61e237]
+                        - cell [ref=f61e238]:
+                          - textbox "borrador" [ref=f61e239]
+                        - cell [ref=f61e240]:
+                          - textbox "borrador" [ref=f61e241]
+                      - row [ref=f61e242]:
+                        - cell "Línea 3" [ref=f61e243]
+                        - cell [ref=f61e244]:
+                          - textbox "borrador" [ref=f61e245]
+                        - cell [ref=f61e246]:
+                          - textbox "borrador" [ref=f61e247]
+                      - row [ref=f61e248]:
+                        - cell "Línea 4" [ref=f61e249]
+                        - cell [ref=f61e250]:
+                          - textbox "borrador" [ref=f61e251]
+                        - cell [ref=f61e252]:
+                          - textbox "borrador" [ref=f61e253]
+                      - row [ref=f61e254]:
+                        - cell "Línea 5" [ref=f61e255]
+                        - cell [ref=f61e256]:
+                          - textbox "borrador" [ref=f61e257]
+                        - cell [ref=f61e258]:
+                          - textbox "borrador" [ref=f61e259]
+                      - row [ref=f61e260]:
+                        - cell "Línea 6" [ref=f61e261]
+                        - cell [ref=f61e262]:
+                          - textbox "borrador" [ref=f61e263]
+                        - cell [ref=f61e264]:
+                          - textbox "borrador" [ref=f61e265]
+            - textbox "Respuesta del ejercicio 5" [ref=f61e268]:
+              - /placeholder: ""
+          - listitem [ref=f61e269]:
+            - paragraph [ref=f61e270]: 6. ¿Qué escribe?
+            - generic [ref=f61e271]:
+              - paragraph [ref=f61e272]: ¿Qué aparece en la pantalla?
+              - generic [ref=f61e273]:
+                - generic [ref=f61e274]: Algoritmo Ahorro
+                - generic [ref=f61e276]: Leer semanal
+                - generic [ref=f61e278]: Leer semanas
+                - generic [ref=f61e280]: ahorro <- semanal * semanas
+                - generic [ref=f61e281]: Escribir "Ahorrarás ", ahorro
+                - generic [ref=f61e283]: FinAlgoritmo
+              - paragraph [ref=f61e285]:
+                - text: "Datos:"
+                - generic [ref=f61e286]: semanal
+                - text: = 30,
+                - generic [ref=f61e287]: semanas
+                - text: = 6
+            - radiogroup "Opciones del ejercicio 6" [ref=f61e288]:
+              - radio "Ahorrarás 181" [ref=f61e289] [cursor=pointer]
+              - radio "Ahorrarás 180" [ref=f61e290] [cursor=pointer]
+              - radio "Ahorrarás ahorro" [ref=f61e291] [cursor=pointer]
+              - radio "Ahorrarás semanal * semanas" [ref=f61e292] [cursor=pointer]
+          - listitem [ref=f61e293]:
+            - paragraph [ref=f61e294]: 7. ¿Cuánto vale al final?
+            - generic [ref=f61e295]:
+              - paragraph [ref=f61e296]:
+                - text: Al terminar, ¿cuánto vale
+                - generic [ref=f61e297]: cantidad
+                - text: "?"
+              - generic [ref=f61e298]:
+                - generic [ref=f61e299]:
+                  - generic [ref=f61e300]:
+                    - generic [ref=f61e301]: "1"
+                    - generic [ref=f61e302]: Algoritmo Cuentas
+                  - generic [ref=f61e303]:
+                    - generic [ref=f61e304]: "2"
+                    - text: precio <- 9
+                  - generic [ref=f61e305]:
+                    - generic [ref=f61e306]: "3"
+                    - text: cantidad <- 6
+                  - generic [ref=f61e307]:
+                    - generic [ref=f61e308]: "4"
+                    - text: precio <- precio - 4
+                  - generic [ref=f61e309]:
+                    - generic [ref=f61e310]: "5"
+                    - text: cantidad <- cantidad + cantidad
+                  - generic [ref=f61e311]:
+                    - generic [ref=f61e312]: "6"
+                    - generic [ref=f61e313]: FinAlgoritmo
+                - group [ref=f61e314]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f61e315] [cursor=pointer]
+                  - table [ref=f61e316]:
+                    - rowgroup [ref=f61e317]:
+                      - row [ref=f61e318]:
+                        - columnheader [ref=f61e319]
+                        - columnheader "precio" [ref=f61e320]
+                        - columnheader "cantidad" [ref=f61e321]
+                      - row [ref=f61e322]:
+                        - cell "Línea 2" [ref=f61e323]
+                        - cell [ref=f61e324]:
+                          - textbox "borrador" [ref=f61e325]
+                        - cell [ref=f61e326]:
+                          - textbox "borrador" [ref=f61e327]
+                      - row [ref=f61e328]:
+                        - cell "Línea 3" [ref=f61e329]
+                        - cell [ref=f61e330]:
+                          - textbox "borrador" [ref=f61e331]
+                        - cell [ref=f61e332]:
+                          - textbox "borrador" [ref=f61e333]
+                      - row [ref=f61e334]:
+                        - cell "Línea 4" [ref=f61e335]
+                        - cell [ref=f61e336]:
+                          - textbox "borrador" [ref=f61e337]
+                        - cell [ref=f61e338]:
+                          - textbox "borrador" [ref=f61e339]
+                      - row [ref=f61e340]:
+                        - cell "Línea 5" [ref=f61e341]
+                        - cell [ref=f61e342]:
+                          - textbox "borrador" [ref=f61e343]
+                        - cell [ref=f61e344]:
+                          - textbox "borrador" [ref=f61e345]
+            - textbox "Respuesta del ejercicio 7" [ref=f61e348]:
+              - /placeholder: ""
+          - listitem [ref=f61e349]:
+            - paragraph [ref=f61e350]: 8. ¿Qué escribe?
+            - generic [ref=f61e351]:
+              - paragraph [ref=f61e352]: ¿Qué aparece en la pantalla?
+              - generic [ref=f61e353]:
+                - generic [ref=f61e354]: Algoritmo Puntos
+                - generic [ref=f61e356]: Leer aciertos
+                - generic [ref=f61e358]: Leer errores
+                - generic [ref=f61e360]: puntos <- aciertos * 10
+                - generic [ref=f61e361]: puntos <- puntos - errores * 5
+                - generic [ref=f61e362]: "Escribir \"Puntos: \", puntos"
+                - generic [ref=f61e364]: FinAlgoritmo
+              - paragraph [ref=f61e366]:
+                - text: "Datos:"
+                - generic [ref=f61e367]: aciertos
+                - text: = 9,
+                - generic [ref=f61e368]: errores
+                - text: = 2
+            - radiogroup "Opciones del ejercicio 8" [ref=f61e369]:
+              - 'radio "Puntos: puntos" [ref=f61e370] [cursor=pointer]'
+              - 'radio "Puntos: 80" [ref=f61e371] [cursor=pointer]'
+              - 'radio "Puntos: 90" [ref=f61e372] [cursor=pointer]'
+              - 'radio "Puntos: aciertos * 10" [ref=f61e373] [cursor=pointer]'
+          - listitem [ref=f61e374]:
+            - paragraph [ref=f61e375]: 9. Sin valor
+            - generic [ref=f61e376]:
+              - paragraph [ref=f61e377]: Al seguir este algoritmo, ¿qué variable se usa antes de que se le guarde un valor?
+              - generic [ref=f61e378]:
+                - generic [ref=f61e379]:
+                  - generic [ref=f61e380]: "1"
+                  - generic [ref=f61e381]: Algoritmo Cuentas
+                - generic [ref=f61e382]:
+                  - generic [ref=f61e383]: "2"
+                  - text: n <- 6
+                - generic [ref=f61e384]:
+                  - generic [ref=f61e385]: "3"
+                  - text: m <- 5
+                - generic [ref=f61e386]:
+                  - generic [ref=f61e387]: "4"
+                  - text: m <- k + 4
+                - generic [ref=f61e388]:
+                  - generic [ref=f61e389]: "5"
+                  - text: m <- n + 6
+                - generic [ref=f61e390]:
+                  - generic [ref=f61e391]: "6"
+                  - generic [ref=f61e392]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 9" [ref=f61e393]:
+              - radio "k" [ref=f61e394] [cursor=pointer]
+              - radio "n" [ref=f61e395] [cursor=pointer]
+              - radio "Ninguna" [ref=f61e396] [cursor=pointer]
+              - radio "m" [ref=f61e397] [cursor=pointer]
+          - listitem [ref=f61e398]:
+            - paragraph [ref=f61e399]: 10. ¿Cuánto vale al final?
+            - generic [ref=f61e400]:
+              - paragraph [ref=f61e401]:
+                - text: Al terminar, ¿cuánto vale
+                - generic [ref=f61e402]: total
+                - text: "?"
+              - generic [ref=f61e403]:
+                - generic [ref=f61e404]:
+                  - generic [ref=f61e405]:
+                    - generic [ref=f61e406]: "1"
+                    - generic [ref=f61e407]: Algoritmo Cuentas
+                  - generic [ref=f61e408]:
+                    - generic [ref=f61e409]: "2"
+                    - text: precio <- 10
+                  - generic [ref=f61e410]:
+                    - generic [ref=f61e411]: "3"
+                    - text: cantidad <- 10
+                  - generic [ref=f61e412]:
+                    - generic [ref=f61e413]: "4"
+                    - text: total <- cantidad + 2
+                  - generic [ref=f61e414]:
+                    - generic [ref=f61e415]: "5"
+                    - text: total <- precio * 2
+                  - generic [ref=f61e416]:
+                    - generic [ref=f61e417]: "6"
+                    - text: precio <- 19
+                  - generic [ref=f61e418]:
+                    - generic [ref=f61e419]: "7"
+                    - generic [ref=f61e420]: FinAlgoritmo
+                - group [ref=f61e421]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f61e422] [cursor=pointer]
+                  - table [ref=f61e423]:
+                    - rowgroup [ref=f61e424]:
+                      - row [ref=f61e425]:
+                        - columnheader [ref=f61e426]
+                        - columnheader "precio" [ref=f61e427]
+                        - columnheader "cantidad" [ref=f61e428]
+                        - columnheader "total" [ref=f61e429]
+                      - row [ref=f61e430]:
+                        - cell "Línea 2" [ref=f61e431]
+                        - cell [ref=f61e432]:
+                          - textbox "borrador" [ref=f61e433]
+                        - cell [ref=f61e434]:
+                          - textbox "borrador" [ref=f61e435]
+                        - cell [ref=f61e436]:
+                          - textbox "borrador" [ref=f61e437]
+                      - row [ref=f61e438]:
+                        - cell "Línea 3" [ref=f61e439]
+                        - cell [ref=f61e440]:
+                          - textbox "borrador" [ref=f61e441]
+                        - cell [ref=f61e442]:
+                          - textbox "borrador" [ref=f61e443]
+                        - cell [ref=f61e444]:
+                          - textbox "borrador" [ref=f61e445]
+                      - row [ref=f61e446]:
+                        - cell "Línea 4" [ref=f61e447]
+                        - cell [ref=f61e448]:
+                          - textbox "borrador" [ref=f61e449]
+                        - cell [ref=f61e450]:
+                          - textbox "borrador" [ref=f61e451]
+                        - cell [ref=f61e452]:
+                          - textbox "borrador" [ref=f61e453]
+                      - row [ref=f61e454]:
+                        - cell "Línea 5" [ref=f61e455]
+                        - cell [ref=f61e456]:
+                          - textbox "borrador" [ref=f61e457]
+                        - cell [ref=f61e458]:
+                          - textbox "borrador" [ref=f61e459]
+                        - cell [ref=f61e460]:
+                          - textbox "borrador" [ref=f61e461]
+                      - row [ref=f61e462]:
+                        - cell "Línea 6" [ref=f61e463]
+                        - cell [ref=f61e464]:
+                          - textbox "borrador" [ref=f61e465]
+                        - cell [ref=f61e466]:
+                          - textbox "borrador" [ref=f61e467]
+                        - cell [ref=f61e468]:
+                          - textbox "borrador" [ref=f61e469]
+            - textbox "Respuesta del ejercicio 10" [ref=f61e472]:
+              - /placeholder: ""
+        - generic [ref=f61e473]:
+          - button "Enviar" [ref=f61e475] [cursor=pointer]
+          - paragraph [ref=f61e476]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f61e477]:
+    - generic [ref=f61e478]:
+      - paragraph [ref=f61e479]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f61e480]:
+        - link "Aviso de privacidad" [ref=f61e481] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f61e482] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

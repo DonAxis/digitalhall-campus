@@ -1,0 +1,780 @@
+- generic [ref=f15e3]:
+  - banner [ref=f15e4]:
+    - generic [ref=f15e5]:
+      - link [ref=f15e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f15e7]
+        - generic [ref=f15e8]:
+          - paragraph [ref=f15e9]: HALL
+          - paragraph [ref=f15e10]: Campus
+      - navigation [ref=f15e11]:
+        - link "Cursos" [ref=f15e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f15e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f15e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f15e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f15e16]:
+    - generic [ref=f15e17]:
+      - paragraph [ref=f15e18]: Prueba del motor · logica-1-razonamiento · lección 06
+      - region "Ejercicios" [ref=f15e19]:
+        - generic [ref=f15e20]:
+          - heading "Ejercicios" [level=2] [ref=f15e21]
+          - paragraph [ref=f15e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f15e23]: 10 de 10
+        - paragraph [ref=f15e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f15e25]:
+          - generic [ref=f15e26]: Modo profe
+          - generic [ref=f15e27]: Semilla 380707
+          - button "Ver respuestas" [ref=f15e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f15e29] [cursor=pointer]
+        - list [ref=f15e30]:
+          - listitem [ref=f15e31]:
+            - paragraph [ref=f15e32]: 1. ¿Cuánto vale la caja al final?
+            - generic [ref=f15e33]:
+              - paragraph [ref=f15e34]:
+                - text: Sigue el proceso. ¿Cuánto vale
+                - generic [ref=f15e35]: B
+                - text: al final?
+              - generic [ref=f15e36]:
+                - list [ref=f15e38]:
+                  - listitem [ref=f15e39]:
+                    - text: Guarda 4 en
+                    - generic [ref=f15e40]: B
+                    - text: .
+                  - listitem [ref=f15e41]:
+                    - text: Guarda 4 en
+                    - generic [ref=f15e42]: A
+                    - text: .
+                  - listitem [ref=f15e43]:
+                    - text: Guarda
+                    - generic [ref=f15e44]: A
+                    - text: en
+                    - generic [ref=f15e45]: B
+                    - text: .
+                  - listitem [ref=f15e46]:
+                    - text: Guarda
+                    - generic [ref=f15e47]: B
+                    - text: en
+                    - generic [ref=f15e48]: A
+                    - text: .
+                  - listitem [ref=f15e49]:
+                    - text: Suma 7 a
+                    - generic [ref=f15e50]: B
+                    - text: .
+                - group [ref=f15e51]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f15e52] [cursor=pointer]
+                  - table [ref=f15e53]:
+                    - rowgroup [ref=f15e54]:
+                      - row [ref=f15e55]:
+                        - columnheader "Paso" [ref=f15e56]
+                        - columnheader "A" [ref=f15e57]
+                        - columnheader "B" [ref=f15e58]
+                      - row [ref=f15e59]:
+                        - cell "Paso 1" [ref=f15e60]
+                        - cell [ref=f15e61]:
+                          - textbox "borrador" [ref=f15e62]
+                        - cell [ref=f15e63]:
+                          - textbox "borrador" [ref=f15e64]
+                      - row [ref=f15e65]:
+                        - cell "Paso 2" [ref=f15e66]
+                        - cell [ref=f15e67]:
+                          - textbox "borrador" [ref=f15e68]
+                        - cell [ref=f15e69]:
+                          - textbox "borrador" [ref=f15e70]
+                      - row [ref=f15e71]:
+                        - cell "Paso 3" [ref=f15e72]
+                        - cell [ref=f15e73]:
+                          - textbox "borrador" [ref=f15e74]
+                        - cell [ref=f15e75]:
+                          - textbox "borrador" [ref=f15e76]
+                      - row [ref=f15e77]:
+                        - cell "Paso 4" [ref=f15e78]
+                        - cell [ref=f15e79]:
+                          - textbox "borrador" [ref=f15e80]
+                        - cell [ref=f15e81]:
+                          - textbox "borrador" [ref=f15e82]
+                      - row [ref=f15e83]:
+                        - cell "Paso 5" [ref=f15e84]
+                        - cell [ref=f15e85]:
+                          - textbox "borrador" [ref=f15e86]
+                        - cell [ref=f15e87]:
+                          - textbox "borrador" [ref=f15e88]
+            - textbox "Respuesta del ejercicio 1" [ref=f15e91]:
+              - /placeholder: ""
+          - listitem [ref=f15e92]:
+            - paragraph [ref=f15e93]: 2. ¿Cuántas vueltas?
+            - generic [ref=f15e94]:
+              - paragraph [ref=f15e95]: Sigue el proceso. ¿Cuántas vueltas da la repetición?
+              - generic [ref=f15e96]:
+                - list [ref=f15e98]:
+                  - listitem [ref=f15e99]:
+                    - text: Guarda 8 en
+                    - generic [ref=f15e100]: cuenta
+                    - text: .
+                  - listitem [ref=f15e101]:
+                    - text: Mientras
+                    - generic [ref=f15e102]: cuenta
+                    - text: "sea menor que 27: suma 4 a"
+                    - generic [ref=f15e103]: cuenta
+                    - text: .
+                - group [ref=f15e104]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f15e105] [cursor=pointer]
+                  - table [ref=f15e106]:
+                    - rowgroup [ref=f15e107]:
+                      - row [ref=f15e108]:
+                        - columnheader [ref=f15e109]
+                        - columnheader "¿Menor?" [ref=f15e110]
+                        - columnheader "cuenta" [ref=f15e111]
+                      - row [ref=f15e112]:
+                        - cell "Inicio" [ref=f15e113]
+                        - cell [ref=f15e114]:
+                          - textbox "borrador" [ref=f15e115]
+                        - cell [ref=f15e116]:
+                          - textbox "borrador" [ref=f15e117]
+                      - row [ref=f15e118]:
+                        - cell "Vuelta 1" [ref=f15e119]
+                        - cell [ref=f15e120]:
+                          - textbox "borrador" [ref=f15e121]
+                        - cell [ref=f15e122]:
+                          - textbox "borrador" [ref=f15e123]
+                      - row [ref=f15e124]:
+                        - cell "Vuelta 2" [ref=f15e125]
+                        - cell [ref=f15e126]:
+                          - textbox "borrador" [ref=f15e127]
+                        - cell [ref=f15e128]:
+                          - textbox "borrador" [ref=f15e129]
+                      - row [ref=f15e130]:
+                        - cell "Vuelta 3" [ref=f15e131]
+                        - cell [ref=f15e132]:
+                          - textbox "borrador" [ref=f15e133]
+                        - cell [ref=f15e134]:
+                          - textbox "borrador" [ref=f15e135]
+                      - row [ref=f15e136]:
+                        - cell "Vuelta 4" [ref=f15e137]
+                        - cell [ref=f15e138]:
+                          - textbox "borrador" [ref=f15e139]
+                        - cell [ref=f15e140]:
+                          - textbox "borrador" [ref=f15e141]
+                      - row [ref=f15e142]:
+                        - cell "Vuelta 5" [ref=f15e143]
+                        - cell [ref=f15e144]:
+                          - textbox "borrador" [ref=f15e145]
+                        - cell [ref=f15e146]:
+                          - textbox "borrador" [ref=f15e147]
+                      - row [ref=f15e148]:
+                        - cell "Vuelta 6" [ref=f15e149]
+                        - cell [ref=f15e150]:
+                          - textbox "borrador" [ref=f15e151]
+                        - cell [ref=f15e152]:
+                          - textbox "borrador" [ref=f15e153]
+            - textbox "Respuesta del ejercicio 2" [ref=f15e156]:
+              - /placeholder: ""
+          - listitem [ref=f15e157]:
+            - paragraph [ref=f15e158]: 3. El paso equivocado
+            - generic [ref=f15e159]:
+              - paragraph [ref=f15e160]: Este proceso tiene un paso equivocado. ¿Cuál es?
+              - paragraph [ref=f15e161]:
+                - text: "Objetivo: Dani ya había tomado 5 vasos de agua y toma 5 vasos cada hora durante 4 horas. El proceso debía calcular cuánto lleva al final en"
+                - generic [ref=f15e162]: vasos
+                - text: y contar en
+                - generic [ref=f15e163]: horas
+                - text: cuántas horas pasaron.
+              - generic [ref=f15e164]:
+                - list [ref=f15e166]:
+                  - listitem [ref=f15e167]:
+                    - text: Guarda 5 en
+                    - generic [ref=f15e168]: vasos
+                    - text: .
+                  - listitem [ref=f15e169]:
+                    - text: Guarda 1 en
+                    - generic [ref=f15e170]: horas
+                    - text: .
+                  - listitem [ref=f15e171]: "Repite 4 veces los pasos 4 y 5:"
+                  - listitem [ref=f15e172]:
+                    - text: Suma 5 a
+                    - generic [ref=f15e173]: vasos
+                    - text: .
+                  - listitem [ref=f15e174]:
+                    - text: Suma 1 a
+                    - generic [ref=f15e175]: horas
+                    - text: .
+                - group [ref=f15e176]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f15e177] [cursor=pointer]
+                  - table [ref=f15e178]:
+                    - rowgroup [ref=f15e179]:
+                      - row [ref=f15e180]:
+                        - columnheader [ref=f15e181]
+                        - columnheader "vasos" [ref=f15e182]
+                        - columnheader "horas" [ref=f15e183]
+                      - row [ref=f15e184]:
+                        - cell "Inicio" [ref=f15e185]
+                        - cell [ref=f15e186]:
+                          - textbox "borrador" [ref=f15e187]
+                        - cell [ref=f15e188]:
+                          - textbox "borrador" [ref=f15e189]
+                      - row [ref=f15e190]:
+                        - cell "Vuelta 1" [ref=f15e191]
+                        - cell [ref=f15e192]:
+                          - textbox "borrador" [ref=f15e193]
+                        - cell [ref=f15e194]:
+                          - textbox "borrador" [ref=f15e195]
+                      - row [ref=f15e196]:
+                        - cell "Vuelta 2" [ref=f15e197]
+                        - cell [ref=f15e198]:
+                          - textbox "borrador" [ref=f15e199]
+                        - cell [ref=f15e200]:
+                          - textbox "borrador" [ref=f15e201]
+                      - row [ref=f15e202]:
+                        - cell "Vuelta 3" [ref=f15e203]
+                        - cell [ref=f15e204]:
+                          - textbox "borrador" [ref=f15e205]
+                        - cell [ref=f15e206]:
+                          - textbox "borrador" [ref=f15e207]
+                      - row [ref=f15e208]:
+                        - cell "Vuelta 4" [ref=f15e209]
+                        - cell [ref=f15e210]:
+                          - textbox "borrador" [ref=f15e211]
+                        - cell [ref=f15e212]:
+                          - textbox "borrador" [ref=f15e213]
+              - generic [ref=f15e214]:
+                - generic [ref=f15e215]:
+                  - text: "Al final quedó:"
+                  - generic [ref=f15e216]: vasos
+                  - text: = 25,
+                  - generic [ref=f15e217]: horas
+                  - text: = 5
+                - generic [ref=f15e218]:
+                  - text: "Debía quedar:"
+                  - generic [ref=f15e219]: vasos
+                  - text: = 25,
+                  - generic [ref=f15e220]: horas
+                  - text: = 4
+            - radiogroup "Opciones del ejercicio 3" [ref=f15e221]:
+              - radio "Paso 1" [ref=f15e222] [cursor=pointer]
+              - radio "Paso 2" [ref=f15e223] [cursor=pointer]
+              - radio "Paso 3" [ref=f15e224] [cursor=pointer]
+              - radio "Paso 4" [ref=f15e225] [cursor=pointer]
+              - radio "Paso 5" [ref=f15e226] [cursor=pointer]
+          - listitem [ref=f15e227]:
+            - paragraph [ref=f15e228]: 4. ¿Cuánto vale la caja al final?
+            - generic [ref=f15e229]:
+              - paragraph [ref=f15e230]:
+                - text: Sigue el proceso. ¿Cuánto vale
+                - generic [ref=f15e231]: B
+                - text: al final?
+              - generic [ref=f15e232]:
+                - list [ref=f15e234]:
+                  - listitem [ref=f15e235]:
+                    - text: Guarda 2 en
+                    - generic [ref=f15e236]: B
+                    - text: .
+                  - listitem [ref=f15e237]:
+                    - text: Guarda 3 en
+                    - generic [ref=f15e238]: A
+                    - text: .
+                  - listitem [ref=f15e239]:
+                    - text: Suma 4 a
+                    - generic [ref=f15e240]: B
+                    - text: .
+                  - listitem [ref=f15e241]:
+                    - text: Guarda
+                    - generic [ref=f15e242]: B
+                    - text: en
+                    - generic [ref=f15e243]: A
+                    - text: .
+                  - listitem [ref=f15e244]:
+                    - text: Guarda
+                    - generic [ref=f15e245]: B
+                    - text: en
+                    - generic [ref=f15e246]: A
+                    - text: .
+                - group [ref=f15e247]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f15e248] [cursor=pointer]
+                  - table [ref=f15e249]:
+                    - rowgroup [ref=f15e250]:
+                      - row [ref=f15e251]:
+                        - columnheader "Paso" [ref=f15e252]
+                        - columnheader "A" [ref=f15e253]
+                        - columnheader "B" [ref=f15e254]
+                      - row [ref=f15e255]:
+                        - cell "Paso 1" [ref=f15e256]
+                        - cell [ref=f15e257]:
+                          - textbox "borrador" [ref=f15e258]
+                        - cell [ref=f15e259]:
+                          - textbox "borrador" [ref=f15e260]
+                      - row [ref=f15e261]:
+                        - cell "Paso 2" [ref=f15e262]
+                        - cell [ref=f15e263]:
+                          - textbox "borrador" [ref=f15e264]
+                        - cell [ref=f15e265]:
+                          - textbox "borrador" [ref=f15e266]
+                      - row [ref=f15e267]:
+                        - cell "Paso 3" [ref=f15e268]
+                        - cell [ref=f15e269]:
+                          - textbox "borrador" [ref=f15e270]
+                        - cell [ref=f15e271]:
+                          - textbox "borrador" [ref=f15e272]
+                      - row [ref=f15e273]:
+                        - cell "Paso 4" [ref=f15e274]
+                        - cell [ref=f15e275]:
+                          - textbox "borrador" [ref=f15e276]
+                        - cell [ref=f15e277]:
+                          - textbox "borrador" [ref=f15e278]
+                      - row [ref=f15e279]:
+                        - cell "Paso 5" [ref=f15e280]
+                        - cell [ref=f15e281]:
+                          - textbox "borrador" [ref=f15e282]
+                        - cell [ref=f15e283]:
+                          - textbox "borrador" [ref=f15e284]
+            - textbox "Respuesta del ejercicio 4" [ref=f15e287]:
+              - /placeholder: ""
+          - listitem [ref=f15e288]:
+            - paragraph [ref=f15e289]: 5. Repetir
+            - generic [ref=f15e290]:
+              - paragraph [ref=f15e291]:
+                - text: Sigue el proceso. ¿Cuánto vale
+                - generic [ref=f15e292]: vueltas
+                - text: al final?
+              - generic [ref=f15e293]:
+                - list [ref=f15e295]:
+                  - listitem [ref=f15e296]:
+                    - text: Guarda 1 en
+                    - generic [ref=f15e297]: vueltas
+                    - text: .
+                  - listitem [ref=f15e298]:
+                    - text: Guarda 4 en
+                    - generic [ref=f15e299]: vasos
+                    - text: .
+                  - listitem [ref=f15e300]:
+                    - text: "Repite 4 veces: suma 8 a"
+                    - generic [ref=f15e301]: vasos
+                    - text: y suma 1 a
+                    - generic [ref=f15e302]: vueltas
+                    - text: .
+                - group [ref=f15e303]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f15e304] [cursor=pointer]
+                  - table [ref=f15e305]:
+                    - rowgroup [ref=f15e306]:
+                      - row [ref=f15e307]:
+                        - columnheader [ref=f15e308]
+                        - columnheader "vueltas" [ref=f15e309]
+                        - columnheader "vasos" [ref=f15e310]
+                      - row [ref=f15e311]:
+                        - cell "Inicio" [ref=f15e312]
+                        - cell [ref=f15e313]:
+                          - textbox "borrador" [ref=f15e314]
+                        - cell [ref=f15e315]:
+                          - textbox "borrador" [ref=f15e316]
+                      - row [ref=f15e317]:
+                        - cell "Vuelta 1" [ref=f15e318]
+                        - cell [ref=f15e319]:
+                          - textbox "borrador" [ref=f15e320]
+                        - cell [ref=f15e321]:
+                          - textbox "borrador" [ref=f15e322]
+                      - row [ref=f15e323]:
+                        - cell "Vuelta 2" [ref=f15e324]
+                        - cell [ref=f15e325]:
+                          - textbox "borrador" [ref=f15e326]
+                        - cell [ref=f15e327]:
+                          - textbox "borrador" [ref=f15e328]
+                      - row [ref=f15e329]:
+                        - cell "Vuelta 3" [ref=f15e330]
+                        - cell [ref=f15e331]:
+                          - textbox "borrador" [ref=f15e332]
+                        - cell [ref=f15e333]:
+                          - textbox "borrador" [ref=f15e334]
+                      - row [ref=f15e335]:
+                        - cell "Vuelta 4" [ref=f15e336]
+                        - cell [ref=f15e337]:
+                          - textbox "borrador" [ref=f15e338]
+                        - cell [ref=f15e339]:
+                          - textbox "borrador" [ref=f15e340]
+            - textbox "Respuesta del ejercicio 5" [ref=f15e343]:
+              - /placeholder: ""
+          - listitem [ref=f15e344]:
+            - paragraph [ref=f15e345]: 6. ¿Cuántas vueltas?
+            - generic [ref=f15e346]:
+              - paragraph [ref=f15e347]:
+                - text: Sigue el proceso. ¿Cuánto vale
+                - generic [ref=f15e348]: cuenta
+                - text: al final?
+              - generic [ref=f15e349]:
+                - list [ref=f15e351]:
+                  - listitem [ref=f15e352]:
+                    - text: Guarda 4 en
+                    - generic [ref=f15e353]: cuenta
+                    - text: .
+                  - listitem [ref=f15e354]:
+                    - text: Mientras
+                    - generic [ref=f15e355]: cuenta
+                    - text: "sea menor que 13: suma 2 a"
+                    - generic [ref=f15e356]: cuenta
+                    - text: .
+                - group [ref=f15e357]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f15e358] [cursor=pointer]
+                  - table [ref=f15e359]:
+                    - rowgroup [ref=f15e360]:
+                      - row [ref=f15e361]:
+                        - columnheader [ref=f15e362]
+                        - columnheader "¿Menor?" [ref=f15e363]
+                        - columnheader "cuenta" [ref=f15e364]
+                      - row [ref=f15e365]:
+                        - cell "Inicio" [ref=f15e366]
+                        - cell [ref=f15e367]:
+                          - textbox "borrador" [ref=f15e368]
+                        - cell [ref=f15e369]:
+                          - textbox "borrador" [ref=f15e370]
+                      - row [ref=f15e371]:
+                        - cell "Vuelta 1" [ref=f15e372]
+                        - cell [ref=f15e373]:
+                          - textbox "borrador" [ref=f15e374]
+                        - cell [ref=f15e375]:
+                          - textbox "borrador" [ref=f15e376]
+                      - row [ref=f15e377]:
+                        - cell "Vuelta 2" [ref=f15e378]
+                        - cell [ref=f15e379]:
+                          - textbox "borrador" [ref=f15e380]
+                        - cell [ref=f15e381]:
+                          - textbox "borrador" [ref=f15e382]
+                      - row [ref=f15e383]:
+                        - cell "Vuelta 3" [ref=f15e384]
+                        - cell [ref=f15e385]:
+                          - textbox "borrador" [ref=f15e386]
+                        - cell [ref=f15e387]:
+                          - textbox "borrador" [ref=f15e388]
+                      - row [ref=f15e389]:
+                        - cell "Vuelta 4" [ref=f15e390]
+                        - cell [ref=f15e391]:
+                          - textbox "borrador" [ref=f15e392]
+                        - cell [ref=f15e393]:
+                          - textbox "borrador" [ref=f15e394]
+                      - row [ref=f15e395]:
+                        - cell "Vuelta 5" [ref=f15e396]
+                        - cell [ref=f15e397]:
+                          - textbox "borrador" [ref=f15e398]
+                        - cell [ref=f15e399]:
+                          - textbox "borrador" [ref=f15e400]
+                      - row [ref=f15e401]:
+                        - cell "Vuelta 6" [ref=f15e402]
+                        - cell [ref=f15e403]:
+                          - textbox "borrador" [ref=f15e404]
+                        - cell [ref=f15e405]:
+                          - textbox "borrador" [ref=f15e406]
+            - textbox "Respuesta del ejercicio 6" [ref=f15e409]:
+              - /placeholder: ""
+          - listitem [ref=f15e410]:
+            - paragraph [ref=f15e411]: 7. Repetir
+            - generic [ref=f15e412]:
+              - paragraph [ref=f15e413]:
+                - text: Sigue el proceso. ¿Cuánto vale
+                - generic [ref=f15e414]: monedas
+                - text: al final?
+              - generic [ref=f15e415]:
+                - list [ref=f15e417]:
+                  - listitem [ref=f15e418]:
+                    - text: Guarda 18 en
+                    - generic [ref=f15e419]: monedas
+                    - text: .
+                  - listitem [ref=f15e420]:
+                    - text: "Repite 2 veces: resta 3 a"
+                    - generic [ref=f15e421]: monedas
+                    - text: .
+                - group [ref=f15e422]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f15e423] [cursor=pointer]
+                  - table [ref=f15e424]:
+                    - rowgroup [ref=f15e425]:
+                      - row [ref=f15e426]:
+                        - columnheader [ref=f15e427]
+                        - columnheader "monedas" [ref=f15e428]
+                      - row [ref=f15e429]:
+                        - cell "Inicio" [ref=f15e430]
+                        - cell [ref=f15e431]:
+                          - textbox "borrador" [ref=f15e432]
+                      - row [ref=f15e433]:
+                        - cell "Vuelta 1" [ref=f15e434]
+                        - cell [ref=f15e435]:
+                          - textbox "borrador" [ref=f15e436]
+                      - row [ref=f15e437]:
+                        - cell "Vuelta 2" [ref=f15e438]
+                        - cell [ref=f15e439]:
+                          - textbox "borrador" [ref=f15e440]
+            - textbox "Respuesta del ejercicio 7" [ref=f15e443]:
+              - /placeholder: ""
+          - listitem [ref=f15e444]:
+            - paragraph [ref=f15e445]: 8. A mitad del proceso
+            - generic [ref=f15e446]:
+              - paragraph [ref=f15e447]:
+                - text: Sigue el proceso. ¿Cuánto vale
+                - generic [ref=f15e448]: C
+                - text: justo después del paso 5?
+              - generic [ref=f15e449]:
+                - list [ref=f15e451]:
+                  - listitem [ref=f15e452]:
+                    - text: Guarda 3 en
+                    - generic [ref=f15e453]: C
+                    - text: .
+                  - listitem [ref=f15e454]:
+                    - text: Guarda 8 en
+                    - generic [ref=f15e455]: A
+                    - text: .
+                  - listitem [ref=f15e456]:
+                    - text: Guarda 12 en
+                    - generic [ref=f15e457]: B
+                    - text: .
+                  - listitem [ref=f15e458]:
+                    - text: Suma 4 a
+                    - generic [ref=f15e459]: A
+                    - text: .
+                  - listitem [ref=f15e460]:
+                    - text: Guarda
+                    - generic [ref=f15e461]: A
+                    - text: en
+                    - generic [ref=f15e462]: C
+                    - text: .
+                  - listitem [ref=f15e463]:
+                    - text: Guarda 9 en
+                    - generic [ref=f15e464]: C
+                    - text: .
+                - group [ref=f15e465]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f15e466] [cursor=pointer]
+                  - table [ref=f15e467]:
+                    - rowgroup [ref=f15e468]:
+                      - row [ref=f15e469]:
+                        - columnheader "Paso" [ref=f15e470]
+                        - columnheader "A" [ref=f15e471]
+                        - columnheader "B" [ref=f15e472]
+                        - columnheader "C" [ref=f15e473]
+                      - row [ref=f15e474]:
+                        - cell "Paso 1" [ref=f15e475]
+                        - cell [ref=f15e476]:
+                          - textbox "borrador" [ref=f15e477]
+                        - cell [ref=f15e478]:
+                          - textbox "borrador" [ref=f15e479]
+                        - cell [ref=f15e480]:
+                          - textbox "borrador" [ref=f15e481]
+                      - row [ref=f15e482]:
+                        - cell "Paso 2" [ref=f15e483]
+                        - cell [ref=f15e484]:
+                          - textbox "borrador" [ref=f15e485]
+                        - cell [ref=f15e486]:
+                          - textbox "borrador" [ref=f15e487]
+                        - cell [ref=f15e488]:
+                          - textbox "borrador" [ref=f15e489]
+                      - row [ref=f15e490]:
+                        - cell "Paso 3" [ref=f15e491]
+                        - cell [ref=f15e492]:
+                          - textbox "borrador" [ref=f15e493]
+                        - cell [ref=f15e494]:
+                          - textbox "borrador" [ref=f15e495]
+                        - cell [ref=f15e496]:
+                          - textbox "borrador" [ref=f15e497]
+                      - row [ref=f15e498]:
+                        - cell "Paso 4" [ref=f15e499]
+                        - cell [ref=f15e500]:
+                          - textbox "borrador" [ref=f15e501]
+                        - cell [ref=f15e502]:
+                          - textbox "borrador" [ref=f15e503]
+                        - cell [ref=f15e504]:
+                          - textbox "borrador" [ref=f15e505]
+                      - row [ref=f15e506]:
+                        - cell "Paso 5" [ref=f15e507]
+                        - cell [ref=f15e508]:
+                          - textbox "borrador" [ref=f15e509]
+                        - cell [ref=f15e510]:
+                          - textbox "borrador" [ref=f15e511]
+                        - cell [ref=f15e512]:
+                          - textbox "borrador" [ref=f15e513]
+                      - row [ref=f15e514]:
+                        - cell "Paso 6" [ref=f15e515]
+                        - cell [ref=f15e516]:
+                          - textbox "borrador" [ref=f15e517]
+                        - cell [ref=f15e518]:
+                          - textbox "borrador" [ref=f15e519]
+                        - cell [ref=f15e520]:
+                          - textbox "borrador" [ref=f15e521]
+            - textbox "Respuesta del ejercicio 8" [ref=f15e524]:
+              - /placeholder: ""
+          - listitem [ref=f15e525]:
+            - paragraph [ref=f15e526]: 9. ¿Cuánto vale la caja al final?
+            - generic [ref=f15e527]:
+              - paragraph [ref=f15e528]:
+                - text: Sigue el proceso. ¿Cuánto vale
+                - generic [ref=f15e529]: B
+                - text: al final?
+              - generic [ref=f15e530]:
+                - list [ref=f15e532]:
+                  - listitem [ref=f15e533]:
+                    - text: Guarda 9 en
+                    - generic [ref=f15e534]: B
+                    - text: .
+                  - listitem [ref=f15e535]:
+                    - text: Guarda 13 en
+                    - generic [ref=f15e536]: A
+                    - text: .
+                  - listitem [ref=f15e537]:
+                    - text: Resta 7 a
+                    - generic [ref=f15e538]: B
+                    - text: .
+                  - listitem [ref=f15e539]:
+                    - text: Suma 6 a
+                    - generic [ref=f15e540]: B
+                    - text: .
+                  - listitem [ref=f15e541]:
+                    - text: Guarda
+                    - generic [ref=f15e542]: A
+                    - text: en
+                    - generic [ref=f15e543]: B
+                    - text: .
+                - group [ref=f15e544]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f15e545] [cursor=pointer]
+                  - table [ref=f15e546]:
+                    - rowgroup [ref=f15e547]:
+                      - row [ref=f15e548]:
+                        - columnheader "Paso" [ref=f15e549]
+                        - columnheader "A" [ref=f15e550]
+                        - columnheader "B" [ref=f15e551]
+                      - row [ref=f15e552]:
+                        - cell "Paso 1" [ref=f15e553]
+                        - cell [ref=f15e554]:
+                          - textbox "borrador" [ref=f15e555]
+                        - cell [ref=f15e556]:
+                          - textbox "borrador" [ref=f15e557]
+                      - row [ref=f15e558]:
+                        - cell "Paso 2" [ref=f15e559]
+                        - cell [ref=f15e560]:
+                          - textbox "borrador" [ref=f15e561]
+                        - cell [ref=f15e562]:
+                          - textbox "borrador" [ref=f15e563]
+                      - row [ref=f15e564]:
+                        - cell "Paso 3" [ref=f15e565]
+                        - cell [ref=f15e566]:
+                          - textbox "borrador" [ref=f15e567]
+                        - cell [ref=f15e568]:
+                          - textbox "borrador" [ref=f15e569]
+                      - row [ref=f15e570]:
+                        - cell "Paso 4" [ref=f15e571]
+                        - cell [ref=f15e572]:
+                          - textbox "borrador" [ref=f15e573]
+                        - cell [ref=f15e574]:
+                          - textbox "borrador" [ref=f15e575]
+                      - row [ref=f15e576]:
+                        - cell "Paso 5" [ref=f15e577]
+                        - cell [ref=f15e578]:
+                          - textbox "borrador" [ref=f15e579]
+                        - cell [ref=f15e580]:
+                          - textbox "borrador" [ref=f15e581]
+            - textbox "Respuesta del ejercicio 9" [ref=f15e584]:
+              - /placeholder: ""
+          - listitem [ref=f15e585]:
+            - paragraph [ref=f15e586]: 10. El paso equivocado
+            - generic [ref=f15e587]:
+              - paragraph [ref=f15e588]: Este proceso tiene un paso equivocado. ¿Cuál es?
+              - paragraph [ref=f15e589]:
+                - text: "Objetivo: Dani ya había tomado 7 vasos de agua y toma 3 vasos cada hora durante 6 horas. El proceso debía calcular cuánto lleva al final en"
+                - generic [ref=f15e590]: vasos
+                - text: y contar en
+                - generic [ref=f15e591]: horas
+                - text: cuántas horas pasaron.
+              - generic [ref=f15e592]:
+                - list [ref=f15e594]:
+                  - listitem [ref=f15e595]:
+                    - text: Guarda 0 en
+                    - generic [ref=f15e596]: vasos
+                    - text: .
+                  - listitem [ref=f15e597]:
+                    - text: Guarda 0 en
+                    - generic [ref=f15e598]: horas
+                    - text: .
+                  - listitem [ref=f15e599]: "Repite 6 veces los pasos 4 y 5:"
+                  - listitem [ref=f15e600]:
+                    - text: Suma 3 a
+                    - generic [ref=f15e601]: vasos
+                    - text: .
+                  - listitem [ref=f15e602]:
+                    - text: Suma 1 a
+                    - generic [ref=f15e603]: horas
+                    - text: .
+                - group [ref=f15e604]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f15e605] [cursor=pointer]
+                  - table [ref=f15e606]:
+                    - rowgroup [ref=f15e607]:
+                      - row [ref=f15e608]:
+                        - columnheader [ref=f15e609]
+                        - columnheader "vasos" [ref=f15e610]
+                        - columnheader "horas" [ref=f15e611]
+                      - row [ref=f15e612]:
+                        - cell "Inicio" [ref=f15e613]
+                        - cell [ref=f15e614]:
+                          - textbox "borrador" [ref=f15e615]
+                        - cell [ref=f15e616]:
+                          - textbox "borrador" [ref=f15e617]
+                      - row [ref=f15e618]:
+                        - cell "Vuelta 1" [ref=f15e619]
+                        - cell [ref=f15e620]:
+                          - textbox "borrador" [ref=f15e621]
+                        - cell [ref=f15e622]:
+                          - textbox "borrador" [ref=f15e623]
+                      - row [ref=f15e624]:
+                        - cell "Vuelta 2" [ref=f15e625]
+                        - cell [ref=f15e626]:
+                          - textbox "borrador" [ref=f15e627]
+                        - cell [ref=f15e628]:
+                          - textbox "borrador" [ref=f15e629]
+                      - row [ref=f15e630]:
+                        - cell "Vuelta 3" [ref=f15e631]
+                        - cell [ref=f15e632]:
+                          - textbox "borrador" [ref=f15e633]
+                        - cell [ref=f15e634]:
+                          - textbox "borrador" [ref=f15e635]
+                      - row [ref=f15e636]:
+                        - cell "Vuelta 4" [ref=f15e637]
+                        - cell [ref=f15e638]:
+                          - textbox "borrador" [ref=f15e639]
+                        - cell [ref=f15e640]:
+                          - textbox "borrador" [ref=f15e641]
+                      - row [ref=f15e642]:
+                        - cell "Vuelta 5" [ref=f15e643]
+                        - cell [ref=f15e644]:
+                          - textbox "borrador" [ref=f15e645]
+                        - cell [ref=f15e646]:
+                          - textbox "borrador" [ref=f15e647]
+                      - row [ref=f15e648]:
+                        - cell "Vuelta 6" [ref=f15e649]
+                        - cell [ref=f15e650]:
+                          - textbox "borrador" [ref=f15e651]
+                        - cell [ref=f15e652]:
+                          - textbox "borrador" [ref=f15e653]
+              - generic [ref=f15e654]:
+                - generic [ref=f15e655]:
+                  - text: "Al final quedó:"
+                  - generic [ref=f15e656]: vasos
+                  - text: = 18,
+                  - generic [ref=f15e657]: horas
+                  - text: = 6
+                - generic [ref=f15e658]:
+                  - text: "Debía quedar:"
+                  - generic [ref=f15e659]: vasos
+                  - text: = 25,
+                  - generic [ref=f15e660]: horas
+                  - text: = 6
+            - radiogroup "Opciones del ejercicio 10" [ref=f15e661]:
+              - radio "Paso 1" [ref=f15e662] [cursor=pointer]
+              - radio "Paso 2" [ref=f15e663] [cursor=pointer]
+              - radio "Paso 3" [ref=f15e664] [cursor=pointer]
+              - radio "Paso 4" [ref=f15e665] [cursor=pointer]
+              - radio "Paso 5" [ref=f15e666] [cursor=pointer]
+        - generic [ref=f15e667]:
+          - button "Enviar" [ref=f15e669] [cursor=pointer]
+          - paragraph [ref=f15e670]: "Tu mejor calificación se guarda en tu cuenta. Estos ejercicios son práctica: todavía no cuentan para el certificado."
+  - contentinfo [ref=f15e671]:
+    - generic [ref=f15e672]:
+      - paragraph [ref=f15e673]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f15e674]:
+        - link "Aviso de privacidad" [ref=f15e675] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f15e676] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

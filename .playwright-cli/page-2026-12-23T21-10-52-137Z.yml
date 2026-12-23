@@ -1,0 +1,83 @@
+- generic [ref=f3e3]:
+  - banner [ref=f3e4]:
+    - generic [ref=f3e5]:
+      - link [ref=f3e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f3e7]
+        - generic [ref=f3e8]:
+          - paragraph [ref=f3e9]: HALL
+          - paragraph [ref=f3e10]: Campus
+      - navigation [ref=f3e11]:
+        - link "Cursos" [ref=f3e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f3e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f3e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f3e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f3e16]:
+    - generic [ref=f3e17]:
+      - paragraph [ref=f3e18]: Prueba del motor · matematicas-1-calculo-mental · lección 04
+      - region "Ejercicios" [ref=f3e19]:
+        - heading "Ejercicios" [level=2] [ref=f3e21]
+        - paragraph [ref=f3e22]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f3e23]:
+          - generic [ref=f3e24]: Modo profe
+          - generic [ref=f3e25]: Semilla 292165
+          - button "Ver respuestas" [ref=f3e26] [cursor=pointer]
+          - button "Otra semilla" [ref=f3e27] [cursor=pointer]
+        - list [ref=f3e28]:
+          - listitem [ref=f3e29]:
+            - paragraph [ref=f3e30]: 1. Por 10 y por 100
+            - paragraph [ref=f3e32]: 10 × 16 =
+            - textbox "Respuesta del ejercicio 1" [ref=f3e34]
+          - listitem [ref=f3e35]:
+            - paragraph [ref=f3e36]: 2. Tapa los ceros
+            - paragraph [ref=f3e38]: 9 × 30 =
+            - textbox "Respuesta del ejercicio 2" [ref=f3e40]
+          - listitem [ref=f3e41]:
+            - paragraph [ref=f3e42]: 3. Parte el número
+            - paragraph [ref=f3e44]: 9 × 72 =
+            - textbox "Respuesta del ejercicio 3" [ref=f3e46]
+          - listitem [ref=f3e47]:
+            - paragraph [ref=f3e48]: 4. Parte el número
+            - paragraph [ref=f3e50]: 75 × 7 =
+            - textbox "Respuesta del ejercicio 4" [ref=f3e52]
+          - listitem [ref=f3e53]:
+            - paragraph [ref=f3e54]: 5. Parte el número
+            - paragraph [ref=f3e56]: 34 × 9 =
+            - textbox "Respuesta del ejercicio 5" [ref=f3e58]
+          - listitem [ref=f3e59]:
+            - paragraph [ref=f3e60]: 6. Redondea y ajusta
+            - paragraph [ref=f3e62]: 9 × 49 =
+            - textbox "Respuesta del ejercicio 6" [ref=f3e64]
+          - listitem [ref=f3e65]:
+            - paragraph [ref=f3e66]: 7. Redondea y ajusta
+            - paragraph [ref=f3e68]: 79 × 7 =
+            - textbox "Respuesta del ejercicio 7" [ref=f3e70]
+          - listitem [ref=f3e71]:
+            - paragraph [ref=f3e72]: 8. Problema de la vida real
+            - paragraph [ref=f3e74]: Compras 2 kilos de carne de $26 cada uno. ¿Cuánto pagas?
+            - generic [ref=f3e75]:
+              - generic [ref=f3e76]: $
+              - textbox "Respuesta del ejercicio 8" [ref=f3e77]
+          - listitem [ref=f3e78]:
+            - paragraph [ref=f3e79]: "9. Repaso: lección 3"
+            - paragraph [ref=f3e81]: 6 × 6 =
+            - textbox "Respuesta del ejercicio 9" [ref=f3e83]
+          - listitem [ref=f3e84]:
+            - paragraph [ref=f3e85]: "10. Repaso: sumar por partes"
+            - paragraph [ref=f3e87]: 52 + 83 =
+            - textbox "Respuesta del ejercicio 10" [ref=f3e89]
+        - generic [ref=f3e90]:
+          - button "Enviar" [ref=f3e92] [cursor=pointer]
+          - paragraph [ref=f3e93]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f3e94]:
+    - generic [ref=f3e95]:
+      - paragraph [ref=f3e96]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f3e97]:
+        - link "Aviso de privacidad" [ref=f3e98] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f3e99] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

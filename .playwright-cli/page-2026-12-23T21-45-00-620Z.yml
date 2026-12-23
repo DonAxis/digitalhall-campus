@@ -1,0 +1,200 @@
+- generic [ref=f88e3]:
+  - banner [ref=f88e4]:
+    - generic [ref=f88e5]:
+      - link [ref=f88e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f88e7]
+        - generic [ref=f88e8]:
+          - paragraph [ref=f88e9]: HALL
+          - paragraph [ref=f88e10]: Campus
+      - navigation [ref=f88e11]:
+        - link "Cursos" [ref=f88e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f88e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f88e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f88e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f88e16]:
+    - generic [ref=f88e17]:
+      - paragraph [ref=f88e18]: Prueba del motor · matematicas-3-proporciones-y-graficas · lección 05
+      - region "Ejercicios" [ref=f88e19]:
+        - generic [ref=f88e20]:
+          - heading "Ejercicios" [level=2] [ref=f88e21]
+          - paragraph [ref=f88e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f88e23]: 8 de 10
+        - paragraph [ref=f88e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f88e25]:
+          - generic [ref=f88e26]: Modo profe
+          - generic [ref=f88e27]: Semilla 294686
+          - button "Ver respuestas" [ref=f88e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f88e29] [cursor=pointer]
+        - list [ref=f88e30]:
+          - listitem [ref=f88e31]:
+            - paragraph [ref=f88e32]: 1. Lee la gráfica
+            - generic [ref=f88e33]:
+              - paragraph [ref=f88e34]: Ventas de una cafetería (tazas por día, promedio de cada mes). ¿Cuántas en ene?
+              - img [ref=f88e35]:
+                - generic [ref=f88e37]: "40"
+                - generic [ref=f88e38]: ene
+                - generic [ref=f88e40]: "20"
+                - generic [ref=f88e41]: feb
+                - generic [ref=f88e43]: "15"
+                - generic [ref=f88e44]: mar
+                - generic [ref=f88e46]: "50"
+                - generic [ref=f88e47]: abr
+                - generic [ref=f88e49]: "45"
+                - generic [ref=f88e50]: may
+            - textbox "Respuesta del ejercicio 1" [ref=f88e53]:
+              - /placeholder: ""
+          - listitem [ref=f88e54]:
+            - paragraph [ref=f88e55]: 2. ¿Cuánto más?
+            - generic [ref=f88e56]:
+              - paragraph [ref=f88e57]: ¿Cuántas personas más hubo en mar que en abr?
+              - img [ref=f88e58]:
+                - generic [ref=f88e60]: "45"
+                - generic [ref=f88e61]: ene
+                - generic [ref=f88e63]: "10"
+                - generic [ref=f88e64]: feb
+                - generic [ref=f88e66]: "40"
+                - generic [ref=f88e67]: mar
+                - generic [ref=f88e69]: "20"
+                - generic [ref=f88e70]: abr
+            - textbox "Respuesta del ejercicio 2" [ref=f88e73]:
+              - /placeholder: ""
+          - listitem [ref=f88e74]:
+            - paragraph [ref=f88e75]: 3. ¿Cuánto más?
+            - generic [ref=f88e76]:
+              - paragraph [ref=f88e77]: ¿Cuántas personas más hubo en mar que en ene?
+              - img [ref=f88e78]:
+                - generic [ref=f88e80]: "25"
+                - generic [ref=f88e81]: ene
+                - generic [ref=f88e83]: "10"
+                - generic [ref=f88e84]: feb
+                - generic [ref=f88e86]: "60"
+                - generic [ref=f88e87]: mar
+                - generic [ref=f88e89]: "25"
+                - generic [ref=f88e90]: abr
+            - textbox "Respuesta del ejercicio 3" [ref=f88e93]:
+              - /placeholder: ""
+          - listitem [ref=f88e94]:
+            - paragraph [ref=f88e95]: 4. El total
+            - generic [ref=f88e96]:
+              - paragraph [ref=f88e97]: Kilos de basura reciclada por mes. ¿Cuántos kilos en total?
+              - img [ref=f88e98]:
+                - generic [ref=f88e100]: 35 kg
+                - generic [ref=f88e101]: ene
+                - generic [ref=f88e103]: 55 kg
+                - generic [ref=f88e104]: feb
+                - generic [ref=f88e106]: 20 kg
+                - generic [ref=f88e107]: mar
+                - generic [ref=f88e109]: 20 kg
+                - generic [ref=f88e110]: abr
+            - textbox "Respuesta del ejercicio 4" [ref=f88e113]:
+              - /placeholder: ""
+          - listitem [ref=f88e114]:
+            - paragraph [ref=f88e115]: 5. ¿Cuántas veces?
+            - generic [ref=f88e116]:
+              - paragraph [ref=f88e117]: ¿Cuántas veces es la barra más alta comparada con la más baja?
+              - img [ref=f88e118]:
+                - generic [ref=f88e120]: "40"
+                - generic [ref=f88e121]: A
+                - generic [ref=f88e123]: "120"
+                - generic [ref=f88e124]: B
+            - generic [ref=f88e126]:
+              - textbox "Respuesta del ejercicio 5" [ref=f88e127]:
+                - /placeholder: ""
+              - generic [ref=f88e128]: veces
+          - listitem [ref=f88e129]:
+            - paragraph [ref=f88e130]: 6. La tendencia
+            - generic [ref=f88e131]:
+              - paragraph [ref=f88e132]: Temperatura máxima promedio (°C) en una ciudad inventada. ¿Cuál fue la mayor subida de un mes al siguiente?
+              - table [ref=f88e133]:
+                - rowgroup [ref=f88e134]:
+                  - row [ref=f88e135]:
+                    - columnheader "ene" [ref=f88e136]
+                    - columnheader "feb" [ref=f88e137]
+                    - columnheader "mar" [ref=f88e138]
+                    - columnheader "abr" [ref=f88e139]
+                    - columnheader "may" [ref=f88e140]
+                    - columnheader "jun" [ref=f88e141]
+                  - row [ref=f88e142]:
+                    - cell "12" [ref=f88e143]
+                    - cell "12" [ref=f88e144]
+                    - cell "15" [ref=f88e145]
+                    - cell "16" [ref=f88e146]
+                    - cell "22" [ref=f88e147]
+                    - cell "21" [ref=f88e148]
+            - textbox "Respuesta del ejercicio 6" [ref=f88e151]:
+              - /placeholder: ""
+          - listitem [ref=f88e152]:
+            - paragraph [ref=f88e153]: 7. La tendencia
+            - generic [ref=f88e154]:
+              - paragraph [ref=f88e155]: Temperatura máxima promedio (°C) en una ciudad inventada. ¿Cuál fue la mayor subida de un mes al siguiente?
+              - table [ref=f88e156]:
+                - rowgroup [ref=f88e157]:
+                  - row [ref=f88e158]:
+                    - columnheader "ene" [ref=f88e159]
+                    - columnheader "feb" [ref=f88e160]
+                    - columnheader "mar" [ref=f88e161]
+                    - columnheader "abr" [ref=f88e162]
+                    - columnheader "may" [ref=f88e163]
+                    - columnheader "jun" [ref=f88e164]
+                  - row [ref=f88e165]:
+                    - cell "14" [ref=f88e166]
+                    - cell "14" [ref=f88e167]
+                    - cell "15" [ref=f88e168]
+                    - cell "18" [ref=f88e169]
+                    - cell "15" [ref=f88e170]
+                    - cell "17" [ref=f88e171]
+            - textbox "Respuesta del ejercicio 7" [ref=f88e174]:
+              - /placeholder: ""
+          - listitem [ref=f88e175]:
+            - paragraph [ref=f88e176]: 8. Problema de la vida real
+            - generic [ref=f88e177]:
+              - paragraph [ref=f88e178]: Ganancias de un puesto (miles de pesos por mes). ¿Cuánto más se ganó en el mejor mes que en el peor?
+              - img [ref=f88e179]:
+                - generic [ref=f88e181]: "60"
+                - generic [ref=f88e182]: ene
+                - generic [ref=f88e184]: "60"
+                - generic [ref=f88e185]: feb
+                - generic [ref=f88e187]: "40"
+                - generic [ref=f88e188]: mar
+                - generic [ref=f88e190]: "100"
+                - generic [ref=f88e191]: abr
+                - generic [ref=f88e193]: "20"
+                - generic [ref=f88e194]: may
+            - generic [ref=f88e196]:
+              - generic [ref=f88e197]: $
+              - textbox "Respuesta del ejercicio 8" [ref=f88e198]:
+                - /placeholder: ""
+              - generic [ref=f88e199]: mil
+          - listitem [ref=f88e200]:
+            - paragraph [ref=f88e201]: "9. Repaso: precio por unidad (lección 4)"
+            - paragraph [ref=f88e203]: Un paquete de 4 piezas cuesta $24. ¿Cuánto sale cada una?
+            - generic [ref=f88e205]:
+              - generic [ref=f88e206]: $
+              - textbox "Respuesta del ejercicio 9" [ref=f88e207]:
+                - /placeholder: ""
+          - listitem [ref=f88e208]:
+            - paragraph [ref=f88e209]: "10. Repaso: fracción de una cantidad (Nivel 2)"
+            - paragraph [ref=f88e211]:
+              - generic [ref=f88e212]:
+                - generic [ref=f88e213]: "3"
+                - generic [ref=f88e214]: "4"
+              - text: de 20 =
+            - textbox "Respuesta del ejercicio 10" [ref=f88e217]:
+              - /placeholder: ""
+        - generic [ref=f88e218]:
+          - button "Enviar" [ref=f88e220] [cursor=pointer]
+          - paragraph [ref=f88e221]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f88e222]:
+    - generic [ref=f88e223]:
+      - paragraph [ref=f88e224]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f88e225]:
+        - link "Aviso de privacidad" [ref=f88e226] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f88e227] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

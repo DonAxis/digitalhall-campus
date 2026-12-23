@@ -1,0 +1,10 @@
+/* GENERADO por scripts/importar-ejercicios.mjs: estilos del contenido de los prototipos, aislados en .paq-matematicas-2-fracciones-decimales-porcentajes */
+.paq-matematicas-2-fracciones-decimales-porcentajes{--azul:#13294b; --oro:#c9a227; --gris:#6b7280; --borde:#e5e7eb;}
+.paq-matematicas-2-fracciones-decimales-porcentajes h2{font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--gris); margin: 0 0 8px;}
+.paq-matematicas-2-fracciones-decimales-porcentajes .preg{font-size: 17px; margin: 0 0 12px; font-weight: 600;}
+.paq-matematicas-2-fracciones-decimales-porcentajes .cuenta{font: 700 28px Consolas, monospace; color: var(--azul); margin: 0 0 12px;}
+.paq-matematicas-2-fracciones-decimales-porcentajes input.mal{border: 3px solid #dc2626; background: #fef2f2;}
+.paq-matematicas-2-fracciones-decimales-porcentajes .graf{display: block; margin: 4px 0 10px; max-width: 100%; height: auto;}
+.paq-matematicas-2-fracciones-decimales-porcentajes table.t{border-collapse: collapse; margin: 0 0 12px; font: 700 18px Consolas, monospace; color: var(--azul);}
+.paq-matematicas-2-fracciones-decimales-porcentajes table.t td, .paq-matematicas-2-fracciones-decimales-porcentajes table.t th{border: 1px solid var(--borde); padding: 6px 12px; text-align: center;}
+.paq-matematicas-2-fracciones-decimales-porcentajes table.t th{font: 600 13px "Segoe UI", Arial, sans-serif; color: var(--gris);}

@@ -1,0 +1,30 @@
+- generic [ref=f102e3]:
+  - banner [ref=f102e4]:
+    - generic [ref=f102e5]:
+      - link [ref=f102e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f102e7]
+        - generic [ref=f102e8]:
+          - paragraph [ref=f102e9]: HALL
+          - paragraph [ref=f102e10]: Campus
+      - navigation [ref=f102e11]:
+        - link "Cursos" [ref=f102e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f102e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f102e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f102e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f102e16]:
+    - generic [ref=f102e17]:
+      - paragraph [ref=f102e18]: Prueba del motor · ponle-precio · lección 07
+      - paragraph [ref=f102e19]: Cargando los ejercicios…
+  - contentinfo [ref=f102e20]:
+    - generic [ref=f102e21]:
+      - paragraph [ref=f102e22]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f102e23]:
+        - link "Aviso de privacidad" [ref=f102e24] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f102e25] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

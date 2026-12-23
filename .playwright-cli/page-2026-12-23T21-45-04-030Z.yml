@@ -1,0 +1,103 @@
+- generic [ref=f89e3]:
+  - banner [ref=f89e4]:
+    - generic [ref=f89e5]:
+      - link [ref=f89e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f89e7]
+        - generic [ref=f89e8]:
+          - paragraph [ref=f89e9]: HALL
+          - paragraph [ref=f89e10]: Campus
+      - navigation [ref=f89e11]:
+        - link "Cursos" [ref=f89e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f89e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f89e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f89e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f89e16]:
+    - generic [ref=f89e17]:
+      - paragraph [ref=f89e18]: Prueba del motor · matematicas-3-proporciones-y-graficas · lección 06
+      - region "Ejercicios" [ref=f89e19]:
+        - generic [ref=f89e20]:
+          - heading "Ejercicios" [level=2] [ref=f89e21]
+          - paragraph [ref=f89e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f89e23]: 10 de 10
+        - paragraph [ref=f89e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f89e25]:
+          - generic [ref=f89e26]: Modo profe
+          - generic [ref=f89e27]: Semilla 55746
+          - button "Ver respuestas" [ref=f89e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f89e29] [cursor=pointer]
+        - list [ref=f89e30]:
+          - listitem [ref=f89e31]:
+            - paragraph [ref=f89e32]: 1. Del porcentaje a la cantidad
+            - paragraph [ref=f89e34]: "En una encuesta a 80 personas: camión 40 %, a pie 40 %, bici 20 %. ¿Cuántas personas van en camión?"
+            - textbox "Respuesta del ejercicio 1" [ref=f89e37]:
+              - /placeholder: ""
+          - listitem [ref=f89e38]:
+            - paragraph [ref=f89e39]: 2. Del porcentaje a la cantidad
+            - paragraph [ref=f89e41]: "En una encuesta a 220 personas: camión 60 %, a pie 30 %, bici 10 %. ¿Cuántas personas van en bici?"
+            - textbox "Respuesta del ejercicio 2" [ref=f89e44]:
+              - /placeholder: ""
+          - listitem [ref=f89e45]:
+            - paragraph [ref=f89e46]: 3. El pedazo que falta
+            - paragraph [ref=f89e48]: Una gráfica de pastel tiene tres pedazos. Dos son de 30 % y 10 %. ¿Cuánto es el tercero?
+            - generic [ref=f89e50]:
+              - textbox "Respuesta del ejercicio 3" [ref=f89e51]:
+                - /placeholder: ""
+              - generic [ref=f89e52]: "%"
+          - listitem [ref=f89e53]:
+            - paragraph [ref=f89e54]: 4. Promedio de 3
+            - paragraph [ref=f89e56]: Promedio de 13, 12, 14 =
+            - textbox "Respuesta del ejercicio 4" [ref=f89e59]:
+              - /placeholder: ""
+          - listitem [ref=f89e60]:
+            - paragraph [ref=f89e61]: 5. Promedio de 3
+            - paragraph [ref=f89e63]: Promedio de 10, 11, 12 =
+            - textbox "Respuesta del ejercicio 5" [ref=f89e66]:
+              - /placeholder: ""
+          - listitem [ref=f89e67]:
+            - paragraph [ref=f89e68]: 6. Promedio de 4 o 5
+            - paragraph [ref=f89e70]: Promedio de 24, 21, 24, 11 =
+            - textbox "Respuesta del ejercicio 6" [ref=f89e73]:
+              - /placeholder: ""
+          - listitem [ref=f89e74]:
+            - paragraph [ref=f89e75]: 7. Compensa
+            - paragraph [ref=f89e77]: Promedio de 42, 38, 40 =
+            - textbox "Respuesta del ejercicio 7" [ref=f89e80]:
+              - /placeholder: ""
+          - listitem [ref=f89e81]:
+            - paragraph [ref=f89e82]: 8. ¿Cuánto necesitas?
+            - paragraph [ref=f89e84]: Llevas 7, 8, 8 en tres exámenes. ¿Cuánto necesitas en el cuarto para tener 7 de promedio?
+            - textbox "Respuesta del ejercicio 8" [ref=f89e87]:
+              - /placeholder: ""
+          - listitem [ref=f89e88]:
+            - paragraph [ref=f89e89]: "9. Repaso: comparar barras (lección 5)"
+            - generic [ref=f89e90]:
+              - paragraph [ref=f89e91]: ¿Cuánto más es A que B?
+              - img [ref=f89e92]:
+                - generic [ref=f89e94]: "60"
+                - generic [ref=f89e95]: A
+                - generic [ref=f89e97]: "35"
+                - generic [ref=f89e98]: B
+            - textbox "Respuesta del ejercicio 9" [ref=f89e101]:
+              - /placeholder: ""
+          - listitem [ref=f89e102]:
+            - paragraph [ref=f89e103]: "10. Repaso: porcentajes (Nivel 2)"
+            - paragraph [ref=f89e105]: 10 % de 360 =
+            - textbox "Respuesta del ejercicio 10" [ref=f89e108]:
+              - /placeholder: ""
+        - generic [ref=f89e109]:
+          - button "Enviar" [ref=f89e111] [cursor=pointer]
+          - paragraph [ref=f89e112]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f89e113]:
+    - generic [ref=f89e114]:
+      - paragraph [ref=f89e115]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f89e116]:
+        - link "Aviso de privacidad" [ref=f89e117] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f89e118] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

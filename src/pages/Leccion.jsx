@@ -5,6 +5,7 @@ import { useSesion, puedeVer } from '../auth/Sesion.jsx'
 import { useGratis, esGratis, urlProtegida } from '../datos/campus.js'
 import NoEncontrado from './NoEncontrado.jsx'
 import { CursoNoActivo } from '../components/CursoNoActivo.jsx'
+import { Ejercicios, tieneEjercicios } from '../motor/Ejercicios.jsx'
 
 // Lección: pide sesión (la ruta va envuelta en SoloConSesion) y acceso al curso,
 // salvo que la lección esté gratis. La protección real está en storage.rules.
@@ -12,7 +13,7 @@ export default function Leccion() {
   const { id, n } = useParams()
   const curso = cursoPorId(id)
   const leccion = curso?.lecciones.find((l) => l.n === n)
-  const { accesos, rol } = useSesion()
+  const { accesos, rol, usuario } = useSesion()
   const gratis = useGratis()
   if (!curso || !leccion) return <NoEncontrado />
   if (gratis === null) return <p className="text-center py-24 text-hall-dark/60">Cargando…</p>
@@ -33,7 +34,7 @@ export default function Leccion() {
       ) : !tieneContenido(leccion) ? (
         <p className="bg-white border border-hall-navy/10 rounded-lg p-5">Esta lección está en preparación.</p>
       ) : (
-        <Contenido key={`${id}/${n}`} curso={curso} leccion={leccion} />
+        <Contenido key={`${id}/${n}`} curso={curso} leccion={leccion} uid={usuario?.uid} esAdmin={rol === 'admin'} />
       )}
 
       <nav className="flex justify-between gap-4 mt-10 text-sm">
@@ -44,7 +45,7 @@ export default function Leccion() {
   )
 }
 
-function Contenido({ curso, leccion }) {
+function Contenido({ curso, leccion, uid, esAdmin }) {
   const tiene = (a) => leccion.archivos.includes(a)
   const ruta = (a) => rutaArchivo(curso.id, leccion.n, a)
   return (
@@ -64,7 +65,9 @@ function Contenido({ curso, leccion }) {
         </div>
       )}
 
-      {leccion.n !== 'guia' && (
+      {tieneEjercicios(curso.id, leccion.n, leccion.archivos) ? (
+        <Ejercicios cursoId={curso.id} n={leccion.n} uid={uid} esAdmin={esAdmin} archivos={leccion.archivos} />
+      ) : leccion.n !== 'guia' && (
         <p className="mt-10 bg-white border border-hall-navy/10 rounded-lg p-5 text-sm text-hall-dark/70">
           <span className="font-semibold text-hall-navy">Ejercicios en línea:</span> llegan en la siguiente etapa de Campus. Mientras, practica con la guía.
         </p>

@@ -1,0 +1,101 @@
+- generic [ref=f42e3]:
+  - banner [ref=f42e4]:
+    - generic [ref=f42e5]:
+      - link [ref=f42e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f42e7]
+        - generic [ref=f42e8]:
+          - paragraph [ref=f42e9]: HALL
+          - paragraph [ref=f42e10]: Campus
+      - navigation [ref=f42e11]:
+        - link "Cursos" [ref=f42e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f42e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f42e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f42e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f42e16]:
+    - generic [ref=f42e17]:
+      - paragraph [ref=f42e18]: Prueba del motor · matematicas-4-algebra-basica · lección 06
+      - region "Ejercicios" [ref=f42e19]:
+        - heading "Ejercicios" [level=2] [ref=f42e21]
+        - paragraph [ref=f42e22]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f42e23]:
+          - generic [ref=f42e24]: Modo profe
+          - generic [ref=f42e25]: Semilla 935621
+          - button "Ver respuestas" [ref=f42e26] [cursor=pointer]
+          - button "Otra semilla" [ref=f42e27] [cursor=pointer]
+        - list [ref=f42e28]:
+          - listitem [ref=f42e29]:
+            - paragraph [ref=f42e30]: 1. Sustituye
+            - paragraph [ref=f42e32]: El costo es C = 100 + 90n. ¿Cuánto es C si n = 4?
+            - textbox "Respuesta del ejercicio 1" [ref=f42e35]:
+              - /placeholder: ""
+          - listitem [ref=f42e36]:
+            - paragraph [ref=f42e37]: 2. Sustituye
+            - paragraph [ref=f42e39]: El costo es C = 70 + 35n. ¿Cuánto es C si n = 11?
+            - textbox "Respuesta del ejercicio 2" [ref=f42e42]:
+              - /placeholder: ""
+          - listitem [ref=f42e43]:
+            - paragraph [ref=f42e44]: 3. Perímetro
+            - paragraph [ref=f42e46]: ¿Cuál es el perímetro de un terreno rectangular de 7 m por 3 m? (P = 2 × (largo + ancho))
+            - generic [ref=f42e48]:
+              - textbox "Respuesta del ejercicio 3" [ref=f42e49]:
+                - /placeholder: ""
+              - generic [ref=f42e50]: m
+          - listitem [ref=f42e51]:
+            - paragraph [ref=f42e52]: 4. Área
+            - paragraph [ref=f42e54]: ¿Cuántos metros cuadrados de piso necesita un cuarto de 9 m por 9 m? (A = largo × ancho)
+            - generic [ref=f42e56]:
+              - textbox "Respuesta del ejercicio 4" [ref=f42e57]:
+                - /placeholder: ""
+              - generic [ref=f42e58]: m²
+          - listitem [ref=f42e59]:
+            - paragraph [ref=f42e60]: 5. Despeja de la fórmula
+            - paragraph [ref=f42e62]: Con la fórmula C = 90 + 20n, ¿cuánto vale n si C = 270?
+            - textbox "Respuesta del ejercicio 5" [ref=f42e65]:
+              - /placeholder: ""
+          - listitem [ref=f42e66]:
+            - paragraph [ref=f42e67]: 6. Despeja de la fórmula
+            - paragraph [ref=f42e69]: Con la fórmula C = 100 + 20n, ¿cuánto vale n si C = 300?
+            - textbox "Respuesta del ejercicio 6" [ref=f42e72]:
+              - /placeholder: ""
+          - listitem [ref=f42e73]:
+            - paragraph [ref=f42e74]: 7. Velocidad
+            - paragraph [ref=f42e76]: Vas a 90 km/h durante 2 horas. ¿Cuántos km recorres? (d = v × t)
+            - generic [ref=f42e78]:
+              - textbox "Respuesta del ejercicio 7" [ref=f42e79]:
+                - /placeholder: ""
+              - generic [ref=f42e80]: km
+          - listitem [ref=f42e81]:
+            - paragraph [ref=f42e82]: 8. Problema de la vida real
+            - paragraph [ref=f42e84]: Un plan cobra $150 al mes más $20 por uso (precios de ejemplo). Este mes pagaste $270. ¿Cuántas veces lo usaste?
+            - generic [ref=f42e86]:
+              - textbox "Respuesta del ejercicio 8" [ref=f42e87]:
+                - /placeholder: ""
+              - generic [ref=f42e88]: usos
+          - listitem [ref=f42e89]:
+            - paragraph [ref=f42e90]: "9. Repaso: del problema a la ecuación (lección 5)"
+            - paragraph [ref=f42e92]: El doble de un número, más 8, es 28. ¿Qué número es?
+            - textbox "Respuesta del ejercicio 9" [ref=f42e95]:
+              - /placeholder: ""
+          - listitem [ref=f42e96]:
+            - paragraph [ref=f42e97]: "10. Repaso: juntar términos (lección 4)"
+            - paragraph [ref=f42e99]: 3x + 2x + 17 = 32
+            - generic [ref=f42e101]:
+              - generic [ref=f42e102]: x =
+              - textbox "Respuesta del ejercicio 10" [ref=f42e103]:
+                - /placeholder: ""
+        - generic [ref=f42e104]:
+          - button "Enviar" [ref=f42e106] [cursor=pointer]
+          - paragraph [ref=f42e107]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f42e108]:
+    - generic [ref=f42e109]:
+      - paragraph [ref=f42e110]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f42e111]:
+        - link "Aviso de privacidad" [ref=f42e112] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f42e113] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

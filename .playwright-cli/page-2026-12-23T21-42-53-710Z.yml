@@ -1,0 +1,221 @@
+- generic [ref=f58e3]:
+  - banner [ref=f58e4]:
+    - generic [ref=f58e5]:
+      - link [ref=f58e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f58e7]
+        - generic [ref=f58e8]:
+          - paragraph [ref=f58e9]: HALL
+          - paragraph [ref=f58e10]: Campus
+      - navigation [ref=f58e11]:
+        - link "Cursos" [ref=f58e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f58e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f58e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f58e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f58e16]:
+    - generic [ref=f58e17]:
+      - paragraph [ref=f58e18]: Prueba del motor · logica-2-algoritmos · lección 05
+      - region "Ejercicios" [ref=f58e19]:
+        - generic [ref=f58e20]:
+          - heading "Ejercicios" [level=2] [ref=f58e21]
+          - paragraph [ref=f58e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f58e23]: 10 de 10
+        - paragraph [ref=f58e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f58e25]:
+          - generic [ref=f58e26]: Modo profe
+          - generic [ref=f58e27]: Semilla 60388
+          - button "Ver respuestas" [ref=f58e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f58e29] [cursor=pointer]
+        - list [ref=f58e30]:
+          - listitem [ref=f58e31]:
+            - paragraph [ref=f58e32]: "1. Selección: una vuelta"
+            - generic [ref=f58e33]:
+              - paragraph [ref=f58e34]: Ordena de menor a mayor con selección. ¿Cómo queda la lista después de la vuelta 1?
+              - paragraph [ref=f58e35]: "Selección: en cada vuelta busca el menor de los que faltan y lo cambia de lugar con el primero de los que faltan."
+              - generic [ref=f58e36]:
+                - generic [ref=f58e37]: "17"
+                - generic [ref=f58e38]: "19"
+                - generic [ref=f58e39]: "11"
+                - generic [ref=f58e40]: "5"
+                - generic [ref=f58e41]: "16"
+            - radiogroup "Opciones del ejercicio 1" [ref=f58e42]:
+              - radio "17 · 19 · 11 · 5 · 16" [ref=f58e43] [cursor=pointer]
+              - radio "5 · 11 · 19 · 17 · 16" [ref=f58e44] [cursor=pointer]
+              - radio "16 · 17 · 11 · 19 · 5" [ref=f58e45] [cursor=pointer]
+              - radio "5 · 19 · 11 · 17 · 16" [ref=f58e46] [cursor=pointer]
+          - listitem [ref=f58e47]:
+            - paragraph [ref=f58e48]: "2. Inserción: una carta"
+            - generic [ref=f58e49]:
+              - paragraph [ref=f58e50]: Ordena de menor a mayor con inserción. ¿Cómo queda la lista después de la vuelta 2?
+              - paragraph [ref=f58e51]: "Inserción: en cada vuelta toma la siguiente carta (en la vuelta 1, la segunda) y la mete en su lugar entre las que ya acomodó; las mayores se recorren a la derecha."
+              - generic [ref=f58e52]:
+                - generic [ref=f58e53]: "22"
+                - generic [ref=f58e54]: "16"
+                - generic [ref=f58e55]: "3"
+                - generic [ref=f58e56]: "2"
+                - generic [ref=f58e57]: "19"
+                - generic [ref=f58e58]: "25"
+            - radiogroup "Opciones del ejercicio 2" [ref=f58e59]:
+              - radio "25 · 19 · 2 · 22 · 16 · 3" [ref=f58e60] [cursor=pointer]
+              - radio "16 · 22 · 3 · 2 · 19 · 25" [ref=f58e61] [cursor=pointer]
+              - radio "3 · 16 · 22 · 2 · 19 · 25" [ref=f58e62] [cursor=pointer]
+              - radio "2 · 3 · 16 · 22 · 19 · 25" [ref=f58e63] [cursor=pointer]
+          - listitem [ref=f58e64]:
+            - paragraph [ref=f58e65]: "3. Inserción: una carta"
+            - generic [ref=f58e66]:
+              - paragraph [ref=f58e67]: Ordena de menor a mayor con inserción. ¿Cómo queda la lista después de la vuelta 4?
+              - paragraph [ref=f58e68]: "Inserción: en cada vuelta toma la siguiente carta (en la vuelta 1, la segunda) y la mete en su lugar entre las que ya acomodó; las mayores se recorren a la derecha."
+              - generic [ref=f58e69]:
+                - generic [ref=f58e70]: "28"
+                - generic [ref=f58e71]: "7"
+                - generic [ref=f58e72]: "9"
+                - generic [ref=f58e73]: "21"
+                - generic [ref=f58e74]: "11"
+                - generic [ref=f58e75]: "20"
+            - radiogroup "Opciones del ejercicio 3" [ref=f58e76]:
+              - radio "7 · 9 · 11 · 20 · 21 · 28" [ref=f58e77] [cursor=pointer]
+              - radio "7 · 9 · 11 · 20 · 28 · 21" [ref=f58e78] [cursor=pointer]
+              - radio "7 · 9 · 21 · 28 · 11 · 20" [ref=f58e79] [cursor=pointer]
+              - radio "7 · 9 · 11 · 21 · 28 · 20" [ref=f58e80] [cursor=pointer]
+          - listitem [ref=f58e81]:
+            - paragraph [ref=f58e82]: 4. ¿Qué método fue?
+            - generic [ref=f58e83]:
+              - paragraph [ref=f58e84]: Alguien empezó a ordenar esta lista de menor a mayor y se detuvo después de 1 vuelta. ¿Qué método usó?
+              - paragraph [ref=f58e85]: "Selección: en cada vuelta busca el menor de los que faltan y lo cambia de lugar con el primero de los que faltan.Inserción: en cada vuelta toma la siguiente carta (en la vuelta 1, la segunda) y la mete en su lugar entre las que ya acomodó; las mayores se recorren a la derecha."
+              - paragraph [ref=f58e86]:
+                - text: "Antes:"
+                - generic [ref=f58e87]:
+                  - generic [ref=f58e88]: "16"
+                  - generic [ref=f58e89]: "8"
+                  - generic [ref=f58e90]: "14"
+                  - generic [ref=f58e91]: "15"
+                  - generic [ref=f58e92]: "1"
+              - paragraph [ref=f58e93]:
+                - text: "Después de 1 vuelta:"
+                - generic [ref=f58e94]:
+                  - generic [ref=f58e95]: "1"
+                  - generic [ref=f58e96]: "8"
+                  - generic [ref=f58e97]: "14"
+                  - generic [ref=f58e98]: "15"
+                  - generic [ref=f58e99]: "16"
+            - radiogroup "Opciones del ejercicio 4" [ref=f58e100]:
+              - radio "Selección" [ref=f58e101] [cursor=pointer]
+              - radio "Inserción" [ref=f58e102] [cursor=pointer]
+          - listitem [ref=f58e103]:
+            - paragraph [ref=f58e104]: "5. Selección: una vuelta"
+            - generic [ref=f58e105]:
+              - paragraph [ref=f58e106]: Ordena de menor a mayor con selección. ¿Cómo queda la lista después de la vuelta 3?
+              - paragraph [ref=f58e107]: "Selección: en cada vuelta busca el menor de los que faltan y lo cambia de lugar con el primero de los que faltan."
+              - generic [ref=f58e108]:
+                - generic [ref=f58e109]: "14"
+                - generic [ref=f58e110]: "27"
+                - generic [ref=f58e111]: "2"
+                - generic [ref=f58e112]: "26"
+                - generic [ref=f58e113]: "24"
+            - radiogroup "Opciones del ejercicio 5" [ref=f58e114]:
+              - radio "2 · 14 · 27 · 26 · 24" [ref=f58e115] [cursor=pointer]
+              - radio "2 · 14 · 26 · 27 · 24" [ref=f58e116] [cursor=pointer]
+              - radio "27 · 26 · 24 · 14 · 2" [ref=f58e117] [cursor=pointer]
+              - radio "2 · 14 · 24 · 26 · 27" [ref=f58e118] [cursor=pointer]
+          - listitem [ref=f58e119]:
+            - paragraph [ref=f58e120]: 6. ¿Cuántos intercambios?
+            - generic [ref=f58e121]:
+              - paragraph [ref=f58e122]: Ordenas esta lista de menor a mayor con selección. ¿Cuántos intercambios haces en total? (Si el menor ya está en su lugar, no hay intercambio).
+              - paragraph [ref=f58e123]: "Selección: en cada vuelta busca el menor de los que faltan y lo cambia de lugar con el primero de los que faltan."
+              - generic [ref=f58e124]:
+                - generic [ref=f58e125]: "23"
+                - generic [ref=f58e126]: "16"
+                - generic [ref=f58e127]: "29"
+                - generic [ref=f58e128]: "1"
+                - generic [ref=f58e129]: "14"
+            - textbox "Respuesta del ejercicio 6" [ref=f58e132]:
+              - /placeholder: ""
+          - listitem [ref=f58e133]:
+            - paragraph [ref=f58e134]: "7. Inserción: una carta"
+            - generic [ref=f58e135]:
+              - paragraph [ref=f58e136]: Ordena de menor a mayor con inserción. ¿Cómo queda la lista después de la vuelta 2?
+              - paragraph [ref=f58e137]: "Inserción: en cada vuelta toma la siguiente carta (en la vuelta 1, la segunda) y la mete en su lugar entre las que ya acomodó; las mayores se recorren a la derecha."
+              - generic [ref=f58e138]:
+                - generic [ref=f58e139]: "25"
+                - generic [ref=f58e140]: "24"
+                - generic [ref=f58e141]: "15"
+                - generic [ref=f58e142]: "27"
+                - generic [ref=f58e143]: "4"
+                - generic [ref=f58e144]: "14"
+            - radiogroup "Opciones del ejercicio 7" [ref=f58e145]:
+              - radio "15 · 24 · 25 · 27 · 4 · 14" [ref=f58e146] [cursor=pointer]
+              - radio "4 · 14 · 15 · 27 · 25 · 24" [ref=f58e147] [cursor=pointer]
+              - radio "14 · 4 · 27 · 25 · 24 · 15" [ref=f58e148] [cursor=pointer]
+              - radio "24 · 25 · 15 · 27 · 4 · 14" [ref=f58e149] [cursor=pointer]
+          - listitem [ref=f58e150]:
+            - paragraph [ref=f58e151]: 8. ¿Qué método fue?
+            - generic [ref=f58e152]:
+              - paragraph [ref=f58e153]: Alguien empezó a ordenar esta lista de menor a mayor y se detuvo después de 2 vueltas. ¿Qué método usó?
+              - paragraph [ref=f58e154]: "Selección: en cada vuelta busca el menor de los que faltan y lo cambia de lugar con el primero de los que faltan.Inserción: en cada vuelta toma la siguiente carta (en la vuelta 1, la segunda) y la mete en su lugar entre las que ya acomodó; las mayores se recorren a la derecha."
+              - paragraph [ref=f58e155]:
+                - text: "Antes:"
+                - generic [ref=f58e156]:
+                  - generic [ref=f58e157]: "25"
+                  - generic [ref=f58e158]: "24"
+                  - generic [ref=f58e159]: "14"
+                  - generic [ref=f58e160]: "21"
+                  - generic [ref=f58e161]: "27"
+                  - generic [ref=f58e162]: "2"
+              - paragraph [ref=f58e163]:
+                - text: "Después de 2 vueltas:"
+                - generic [ref=f58e164]:
+                  - generic [ref=f58e165]: "14"
+                  - generic [ref=f58e166]: "24"
+                  - generic [ref=f58e167]: "25"
+                  - generic [ref=f58e168]: "21"
+                  - generic [ref=f58e169]: "27"
+                  - generic [ref=f58e170]: "2"
+            - radiogroup "Opciones del ejercicio 8" [ref=f58e171]:
+              - radio "Selección" [ref=f58e172] [cursor=pointer]
+              - radio "Inserción" [ref=f58e173] [cursor=pointer]
+          - listitem [ref=f58e174]:
+            - paragraph [ref=f58e175]: 9. ¿Cuántos intercambios?
+            - generic [ref=f58e176]:
+              - paragraph [ref=f58e177]: Ordenas esta lista de menor a mayor con selección. ¿Cuántos intercambios haces en total? (Si el menor ya está en su lugar, no hay intercambio).
+              - paragraph [ref=f58e178]: "Selección: en cada vuelta busca el menor de los que faltan y lo cambia de lugar con el primero de los que faltan."
+              - generic [ref=f58e179]:
+                - generic [ref=f58e180]: "24"
+                - generic [ref=f58e181]: "1"
+                - generic [ref=f58e182]: "9"
+                - generic [ref=f58e183]: "14"
+                - generic [ref=f58e184]: "12"
+            - textbox "Respuesta del ejercicio 9" [ref=f58e187]:
+              - /placeholder: ""
+          - listitem [ref=f58e188]:
+            - paragraph [ref=f58e189]: "10. Selección: una vuelta"
+            - generic [ref=f58e190]:
+              - paragraph [ref=f58e191]: Ordena de menor a mayor con selección. ¿Cómo queda la lista después de la vuelta 2?
+              - paragraph [ref=f58e192]: "Selección: en cada vuelta busca el menor de los que faltan y lo cambia de lugar con el primero de los que faltan."
+              - generic [ref=f58e193]:
+                - generic [ref=f58e194]: "29"
+                - generic [ref=f58e195]: "11"
+                - generic [ref=f58e196]: "15"
+                - generic [ref=f58e197]: "25"
+                - generic [ref=f58e198]: "30"
+                - generic [ref=f58e199]: "21"
+            - radiogroup "Opciones del ejercicio 10" [ref=f58e200]:
+              - radio "11 · 15 · 21 · 25 · 30 · 29" [ref=f58e201] [cursor=pointer]
+              - radio "11 · 15 · 29 · 25 · 30 · 21" [ref=f58e202] [cursor=pointer]
+              - radio "21 · 30 · 25 · 29 · 15 · 11" [ref=f58e203] [cursor=pointer]
+              - radio "11 · 29 · 15 · 25 · 30 · 21" [ref=f58e204] [cursor=pointer]
+        - generic [ref=f58e205]:
+          - button "Enviar" [ref=f58e207] [cursor=pointer]
+          - paragraph [ref=f58e208]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f58e209]:
+    - generic [ref=f58e210]:
+      - paragraph [ref=f58e211]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f58e212]:
+        - link "Aviso de privacidad" [ref=f58e213] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f58e214] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

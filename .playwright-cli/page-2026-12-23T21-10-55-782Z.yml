@@ -1,0 +1,83 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e4]:
+    - generic [ref=f4e5]:
+      - link [ref=f4e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f4e7]
+        - generic [ref=f4e8]:
+          - paragraph [ref=f4e9]: HALL
+          - paragraph [ref=f4e10]: Campus
+      - navigation [ref=f4e11]:
+        - link "Cursos" [ref=f4e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f4e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f4e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f4e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f4e16]:
+    - generic [ref=f4e17]:
+      - paragraph [ref=f4e18]: Prueba del motor · matematicas-1-calculo-mental · lección 05
+      - region "Ejercicios" [ref=f4e19]:
+        - heading "Ejercicios" [level=2] [ref=f4e21]
+        - paragraph [ref=f4e22]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f4e23]:
+          - generic [ref=f4e24]: Modo profe
+          - generic [ref=f4e25]: Semilla 618031
+          - button "Ver respuestas" [ref=f4e26] [cursor=pointer]
+          - button "Otra semilla" [ref=f4e27] [cursor=pointer]
+        - list [ref=f4e28]:
+          - listitem [ref=f4e29]:
+            - paragraph [ref=f4e30]: 1. La tabla al revés
+            - paragraph [ref=f4e32]: 15 ÷ 3 =
+            - textbox "Respuesta del ejercicio 1" [ref=f4e34]
+          - listitem [ref=f4e35]:
+            - paragraph [ref=f4e36]: 2. La tabla al revés
+            - paragraph [ref=f4e38]: 35 ÷ 7 =
+            - textbox "Respuesta del ejercicio 2" [ref=f4e40]
+          - listitem [ref=f4e41]:
+            - paragraph [ref=f4e42]: 3. Tapa los ceros
+            - paragraph [ref=f4e44]: 800 ÷ 4 =
+            - textbox "Respuesta del ejercicio 3" [ref=f4e46]
+          - listitem [ref=f4e47]:
+            - paragraph [ref=f4e48]: 4. Parte el número
+            - paragraph [ref=f4e50]: 65 ÷ 5 =
+            - textbox "Respuesta del ejercicio 4" [ref=f4e52]
+          - listitem [ref=f4e53]:
+            - paragraph [ref=f4e54]: 5. Parte el número
+            - paragraph [ref=f4e56]: 75 ÷ 3 =
+            - textbox "Respuesta del ejercicio 5" [ref=f4e58]
+          - listitem [ref=f4e59]:
+            - paragraph [ref=f4e60]: 6. Lo que sobra
+            - paragraph [ref=f4e62]: Reparte 49 entre 5. ¿Cuánto le toca a cada uno? (Sin contar lo que sobra.)
+            - textbox "Respuesta del ejercicio 6" [ref=f4e64]
+          - listitem [ref=f4e65]:
+            - paragraph [ref=f4e66]: 7. Problema de la vida real
+            - paragraph [ref=f4e68]: Una cuenta de $360 se divide en partes iguales entre 6 personas. ¿Cuánto paga cada una?
+            - generic [ref=f4e69]:
+              - generic [ref=f4e70]: $
+              - textbox "Respuesta del ejercicio 7" [ref=f4e71]
+          - listitem [ref=f4e72]:
+            - paragraph [ref=f4e73]: 8. Lo que sobra
+            - paragraph [ref=f4e75]: Reparte 23 entre 3. ¿Cuánto le toca a cada uno? (Sin contar lo que sobra.)
+            - textbox "Respuesta del ejercicio 8" [ref=f4e77]
+          - listitem [ref=f4e78]:
+            - paragraph [ref=f4e79]: "9. Repaso: lección 4"
+            - paragraph [ref=f4e81]: 81 × 9 =
+            - textbox "Respuesta del ejercicio 9" [ref=f4e83]
+          - listitem [ref=f4e84]:
+            - paragraph [ref=f4e85]: "10. Repaso: lección 3"
+            - paragraph [ref=f4e87]: 6 × 8 =
+            - textbox "Respuesta del ejercicio 10" [ref=f4e89]
+        - generic [ref=f4e90]:
+          - button "Enviar" [ref=f4e92] [cursor=pointer]
+          - paragraph [ref=f4e93]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f4e94]:
+    - generic [ref=f4e95]:
+      - paragraph [ref=f4e96]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f4e97]:
+        - link "Aviso de privacidad" [ref=f4e98] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f4e99] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

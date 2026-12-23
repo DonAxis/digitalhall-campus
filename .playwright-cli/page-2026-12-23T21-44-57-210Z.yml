@@ -1,0 +1,116 @@
+- generic [ref=f87e3]:
+  - banner [ref=f87e4]:
+    - generic [ref=f87e5]:
+      - link [ref=f87e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f87e7]
+        - generic [ref=f87e8]:
+          - paragraph [ref=f87e9]: HALL
+          - paragraph [ref=f87e10]: Campus
+      - navigation [ref=f87e11]:
+        - link "Cursos" [ref=f87e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f87e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f87e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f87e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f87e16]:
+    - generic [ref=f87e17]:
+      - paragraph [ref=f87e18]: Prueba del motor · matematicas-3-proporciones-y-graficas · lección 04
+      - region "Ejercicios" [ref=f87e19]:
+        - generic [ref=f87e20]:
+          - heading "Ejercicios" [level=2] [ref=f87e21]
+          - paragraph [ref=f87e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f87e23]: 3 de 10
+        - paragraph [ref=f87e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f87e25]:
+          - generic [ref=f87e26]: Modo profe
+          - generic [ref=f87e27]: Semilla 515703
+          - button "Ver respuestas" [ref=f87e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f87e29] [cursor=pointer]
+        - list [ref=f87e30]:
+          - listitem [ref=f87e31]:
+            - paragraph [ref=f87e32]: 1. Precio por unidad
+            - paragraph [ref=f87e34]: Un paquete de 4 latas de atún cuesta $32. ¿Cuánto sale cada uno?
+            - generic [ref=f87e36]:
+              - generic [ref=f87e37]: $
+              - textbox "Respuesta del ejercicio 1" [ref=f87e38]:
+                - /placeholder: ""
+          - listitem [ref=f87e39]:
+            - paragraph [ref=f87e40]: 2. ¿Cuál conviene?
+            - paragraph [ref=f87e42]: "Queso: 250 g a $25 o 1 kg a $120. ¿Cuánto cuesta el kilo en el que conviene?"
+            - generic [ref=f87e44]:
+              - generic [ref=f87e45]: $
+              - textbox "Respuesta del ejercicio 2" [ref=f87e46]:
+                - /placeholder: ""
+              - generic [ref=f87e47]: el kilo
+          - listitem [ref=f87e48]:
+            - paragraph [ref=f87e49]: 3. ¿Cuál conviene?
+            - paragraph [ref=f87e51]: "Queso: 250 g a $15 o 1 kg a $50. ¿Cuánto cuesta el kilo en el que conviene?"
+            - generic [ref=f87e53]:
+              - generic [ref=f87e54]: $
+              - textbox "Respuesta del ejercicio 3" [ref=f87e55]:
+                - /placeholder: ""
+              - generic [ref=f87e56]: el kilo
+          - listitem [ref=f87e57]:
+            - paragraph [ref=f87e58]: 4. Rendimiento
+            - paragraph [ref=f87e60]: Un coche recorrió 550 km con 50 litros. ¿Cuántos km hace por litro?
+            - generic [ref=f87e62]:
+              - textbox "Respuesta del ejercicio 4" [ref=f87e63]:
+                - /placeholder: ""
+              - generic [ref=f87e64]: km/L
+          - listitem [ref=f87e65]:
+            - paragraph [ref=f87e66]: 5. Rendimiento
+            - paragraph [ref=f87e68]: Un coche recorrió 900 km con 60 litros. ¿Cuántos km hace por litro?
+            - generic [ref=f87e70]:
+              - textbox "Respuesta del ejercicio 5" [ref=f87e71]:
+                - /placeholder: ""
+              - generic [ref=f87e72]: km/L
+          - listitem [ref=f87e73]:
+            - paragraph [ref=f87e74]: 6. De dólares a pesos
+            - paragraph [ref=f87e76]: Supongamos que un dólar cuesta $20. ¿Cuántos pesos son 25 dólares?
+            - generic [ref=f87e78]:
+              - generic [ref=f87e79]: $
+              - textbox "Respuesta del ejercicio 6" [ref=f87e80]:
+                - /placeholder: ""
+          - listitem [ref=f87e81]:
+            - paragraph [ref=f87e82]: 7. De pesos a dólares
+            - paragraph [ref=f87e84]: Supongamos que un dólar cuesta $25. ¿Cuántos dólares son $1,150?
+            - generic [ref=f87e86]:
+              - textbox "Respuesta del ejercicio 7" [ref=f87e87]:
+                - /placeholder: ""
+              - generic [ref=f87e88]: dólares
+          - listitem [ref=f87e89]:
+            - paragraph [ref=f87e90]: 8. Problema de la vida real
+            - paragraph [ref=f87e92]: "Café: 200 g a $16, 500 g a $70 o 1 kg a $120. ¿Cuánto cuestan 100 g en el más barato?"
+            - generic [ref=f87e94]:
+              - generic [ref=f87e95]: $
+              - textbox "Respuesta del ejercicio 8" [ref=f87e96]:
+                - /placeholder: ""
+              - generic [ref=f87e97]: por 100 g
+          - listitem [ref=f87e98]:
+            - paragraph [ref=f87e99]: "9. Repaso: regla de tres inversa (lección 3)"
+            - paragraph [ref=f87e101]: 3 personas tardan 12 días. ¿Cuánto tardan 6?
+            - generic [ref=f87e103]:
+              - textbox "Respuesta del ejercicio 9" [ref=f87e104]:
+                - /placeholder: ""
+              - generic [ref=f87e105]: días
+          - listitem [ref=f87e106]:
+            - paragraph [ref=f87e107]: "10. Repaso: porcentajes (Nivel 2)"
+            - paragraph [ref=f87e109]: 20 % de 220 =
+            - textbox "Respuesta del ejercicio 10" [ref=f87e112]:
+              - /placeholder: ""
+        - generic [ref=f87e113]:
+          - button "Enviar" [ref=f87e115] [cursor=pointer]
+          - paragraph [ref=f87e116]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f87e117]:
+    - generic [ref=f87e118]:
+      - paragraph [ref=f87e119]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f87e120]:
+        - link "Aviso de privacidad" [ref=f87e121] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f87e122] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

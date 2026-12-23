@@ -1,0 +1,131 @@
+- generic [ref=f98e3]:
+  - banner [ref=f98e4]:
+    - generic [ref=f98e5]:
+      - link [ref=f98e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f98e7]
+        - generic [ref=f98e8]:
+          - paragraph [ref=f98e9]: HALL
+          - paragraph [ref=f98e10]: Campus
+      - navigation [ref=f98e11]:
+        - link "Cursos" [ref=f98e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f98e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f98e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f98e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f98e16]:
+    - generic [ref=f98e17]:
+      - paragraph [ref=f98e18]: Prueba del motor · ponle-precio · lección 03
+      - region "Ejercicios" [ref=f98e19]:
+        - generic [ref=f98e20]:
+          - heading "Ejercicios" [level=2] [ref=f98e21]
+          - paragraph [ref=f98e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f98e23]: 10 de 10
+        - paragraph [ref=f98e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f98e25]:
+          - generic [ref=f98e26]: Modo profe
+          - generic [ref=f98e27]: Semilla 623402
+          - button "Ver respuestas" [ref=f98e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f98e29] [cursor=pointer]
+        - generic [ref=f98e30]: Puedes usar calculadora, pero estima antes cuánto debe dar. Escribe las cantidades con punto decimal (por ejemplo, 12.50); el signo $ es opcional.
+        - list [ref=f98e31]:
+          - listitem [ref=f98e32]:
+            - paragraph [ref=f98e33]: 1. Tu hora
+            - paragraph [ref=f98e35]: Quieres ganar $9,000 al mes con tu trabajo y trabajas 100 horas al mes. ¿Cuánto vale tu hora?
+            - generic [ref=f98e37]:
+              - generic [ref=f98e38]: $
+              - textbox "Respuesta del ejercicio 1" [ref=f98e39]:
+                - /placeholder: ""
+          - listitem [ref=f98e40]:
+            - paragraph [ref=f98e41]: 2. Minutos a horas
+            - paragraph [ref=f98e43]: ¿Cuántas horas son 2 h 50 min? Escríbelo con decimales (redondea a centésimos).
+            - generic [ref=f98e45]:
+              - textbox "Respuesta del ejercicio 2" [ref=f98e46]:
+                - /placeholder: ""
+              - generic [ref=f98e47]: h
+          - listitem [ref=f98e48]:
+            - paragraph [ref=f98e49]: 3. Minutos a horas
+            - paragraph [ref=f98e51]: ¿Cuántas horas son 4 h 20 min? Escríbelo con decimales (redondea a centésimos).
+            - generic [ref=f98e53]:
+              - textbox "Respuesta del ejercicio 3" [ref=f98e54]:
+                - /placeholder: ""
+              - generic [ref=f98e55]: h
+          - listitem [ref=f98e56]:
+            - paragraph [ref=f98e57]: 4. Mano de obra por pieza
+            - paragraph [ref=f98e59]: Un lote de 37 jabones te toma 2 h, y tu hora vale $60. ¿Cuánta mano de obra lleva cada pieza?
+            - generic [ref=f98e61]:
+              - generic [ref=f98e62]: $
+              - textbox "Respuesta del ejercicio 4" [ref=f98e63]:
+                - /placeholder: ""
+          - listitem [ref=f98e64]:
+            - paragraph [ref=f98e65]: 5. Mano de obra por pieza
+            - paragraph [ref=f98e67]: Un lote de 27 macetas pintadas te toma 1 h, y tu hora vale $110. ¿Cuánta mano de obra lleva cada pieza?
+            - generic [ref=f98e69]:
+              - generic [ref=f98e70]: $
+              - textbox "Respuesta del ejercicio 5" [ref=f98e71]:
+                - /placeholder: ""
+          - listitem [ref=f98e72]:
+            - paragraph [ref=f98e73]: 6. El lote grande rinde más
+            - paragraph [ref=f98e75]: Cada lote tiene 2 h fijas (comprar, limpiar y entregar) y 10 min por pieza. Haces 14 piezas y tu hora vale $100.
+            - generic [ref=f98e76]:
+              - generic [ref=f98e77]:
+                - generic [ref=f98e78]: Horas del lote
+                - textbox "Horas del lote, ejercicio 6" [ref=f98e79]:
+                  - /placeholder: ""
+                - generic [ref=f98e80]: h
+              - generic [ref=f98e81]:
+                - generic [ref=f98e82]: Mano de obra por pieza
+                - generic [ref=f98e83]: $
+                - textbox "Mano de obra por pieza, ejercicio 6" [ref=f98e84]:
+                  - /placeholder: ""
+          - listitem [ref=f98e85]:
+            - paragraph [ref=f98e86]: 7. Encuentra el error
+            - paragraph [ref=f98e88]: "Alguien trabajó 3 h 30 min y calculó: 3.30 h × $60. ¿Qué está mal?"
+            - radiogroup "Opciones del ejercicio 7" [ref=f98e89]:
+              - 'radio "Nada: está bien" [ref=f98e90] [cursor=pointer]'
+              - radio "Debió sumar la tarifa a las horas" [ref=f98e91] [cursor=pointer]
+              - 'radio "Los minutos se dividen entre 60: son 3.50 h, no 3.30" [ref=f98e92] [cursor=pointer]'
+              - radio "Debió multiplicar los minutos por 60" [ref=f98e93] [cursor=pointer]
+          - listitem [ref=f98e94]:
+            - paragraph [ref=f98e95]: 8. Divide entre lo que salió · repaso de la lección 1
+            - paragraph [ref=f98e97]: El material de un lote de cojines cuesta $490. Esperabas 25, pero salieron bien 20. ¿Cuánto cuesta el material de cada pieza?
+            - generic [ref=f98e99]:
+              - generic [ref=f98e100]: $
+              - textbox "Respuesta del ejercicio 8" [ref=f98e101]:
+                - /placeholder: ""
+          - listitem [ref=f98e102]:
+            - paragraph [ref=f98e103]: 9. Divide entre lo que salió · repaso de la lección 1
+            - paragraph [ref=f98e105]: El material de un lote de galletas cuesta $710. Esperabas 19, pero salieron bien 14. ¿Cuánto cuesta el material de cada pieza?
+            - generic [ref=f98e107]:
+              - generic [ref=f98e108]: $
+              - textbox "Respuesta del ejercicio 9" [ref=f98e109]:
+                - /placeholder: ""
+          - listitem [ref=f98e110]:
+            - paragraph [ref=f98e111]: "10. Caso: los tamales de Lupita"
+            - paragraph [ref=f98e113]: Para un lote de 50 tamales, Lupita (caso inventado) tarda 1 h en comprar, 4 h en preparar y 2 h en cocer y vender. Decidió que su hora vale $85.
+            - generic [ref=f98e114]:
+              - generic [ref=f98e115]:
+                - generic [ref=f98e116]: Horas del lote
+                - textbox "Horas del lote, ejercicio 10" [ref=f98e117]:
+                  - /placeholder: ""
+                - generic [ref=f98e118]: h
+              - generic [ref=f98e119]:
+                - generic [ref=f98e120]: Mano de obra por tamal
+                - generic [ref=f98e121]: $
+                - textbox "Mano de obra por tamal, ejercicio 10" [ref=f98e122]:
+                  - /placeholder: ""
+        - generic [ref=f98e123]:
+          - button "Enviar" [ref=f98e125] [cursor=pointer]
+          - paragraph [ref=f98e126]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f98e127]:
+    - generic [ref=f98e128]:
+      - paragraph [ref=f98e129]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f98e130]:
+        - link "Aviso de privacidad" [ref=f98e131] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f98e132] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

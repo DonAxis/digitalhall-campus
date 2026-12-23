@@ -1,0 +1,6 @@
+/* GENERADO por scripts/importar-ejercicios.mjs: estilos del contenido de los prototipos, aislados en .paq-ponle-precio */
+.paq-ponle-precio{--azul:#1c2b4f; --nar:#e0662a; --gris:#6b7280; --borde:#e5e7eb; --papel:#f6f2ea;}
+.paq-ponle-precio h2{font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--gris); margin: 0 0 8px;}
+.paq-ponle-precio h2 .rep{color: var(--nar);}
+.paq-ponle-precio .preg{font-size: 16.5px; margin: 0 0 12px; line-height: 1.45;}
+.paq-ponle-precio input.mal{border: 3px solid #dc2626; background: #fef2f2;}

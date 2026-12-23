@@ -1,0 +1,236 @@
+- generic [ref=f12e3]:
+  - banner [ref=f12e4]:
+    - generic [ref=f12e5]:
+      - link [ref=f12e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f12e7]
+        - generic [ref=f12e8]:
+          - paragraph [ref=f12e9]: HALL
+          - paragraph [ref=f12e10]: Campus
+      - navigation [ref=f12e11]:
+        - link "Cursos" [ref=f12e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f12e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f12e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f12e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f12e16]:
+    - generic [ref=f12e17]:
+      - paragraph [ref=f12e18]: Prueba del motor · logica-1-razonamiento · lección 05
+      - region "Ejercicios" [ref=f12e19]:
+        - generic [ref=f12e20]:
+          - heading "Ejercicios" [level=2] [ref=f12e21]
+          - paragraph [ref=f12e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f12e23]: 10 de 10
+        - paragraph [ref=f12e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f12e25]:
+          - generic [ref=f12e26]: Modo profe
+          - generic [ref=f12e27]: Semilla 489761
+          - button "Ver respuestas" [ref=f12e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f12e29] [cursor=pointer]
+        - list [ref=f12e30]:
+          - listitem [ref=f12e31]:
+            - paragraph [ref=f12e32]: 1. Si es mentira, ¿qué es cierto?
+            - generic [ref=f12e33]:
+              - paragraph [ref=f12e34]: Esta frase es mentira. ¿Qué es seguro?
+              - generic [ref=f12e35]: “La tienda está abierta.”
+            - radiogroup "Opciones del ejercicio 1" [ref=f12e36]:
+              - radio "La tienda está cerrada." [ref=f12e37] [cursor=pointer]
+              - radio "La tienda está abierta." [ref=f12e38] [cursor=pointer]
+              - radio "No se puede saber." [ref=f12e39] [cursor=pointer]
+          - listitem [ref=f12e40]:
+            - paragraph [ref=f12e41]: 2. Si es mentira, ¿qué es cierto?
+            - generic [ref=f12e42]:
+              - paragraph [ref=f12e43]: Esta frase es mentira. ¿Qué es seguro?
+              - generic [ref=f12e44]: “Mariana OR Irene vino a la fiesta.”
+            - radiogroup "Opciones del ejercicio 2" [ref=f12e45]:
+              - radio "Los dos vinieron a la fiesta." [ref=f12e46] [cursor=pointer]
+              - radio "Ninguno de los dos vino a la fiesta." [ref=f12e47] [cursor=pointer]
+              - radio "Mariana vino a la fiesta y Irene no." [ref=f12e48] [cursor=pointer]
+          - listitem [ref=f12e49]:
+            - paragraph [ref=f12e50]: 3. Tabla de pistas
+            - generic [ref=f12e51]:
+              - paragraph [ref=f12e52]: "Cada quien tiene una cosa distinta. Resuelve la tabla: pon ✓ en lo que tiene cada quien."
+              - generic [ref=f12e53]:
+                - generic [ref=f12e54]:
+                  - generic [ref=f12e55]: Pistas
+                  - list [ref=f12e56]:
+                    - listitem [ref=f12e57]: Ni Elena ni Gabo pidieron el de chocolate.
+                    - listitem [ref=f12e58]: Paty no pidió el helado de limón.
+                    - listitem [ref=f12e59]: Elena no pidió el helado de limón.
+                - generic [ref=f12e60]:
+                  - generic [ref=f12e61]: "Tabla de pistas · toca una casilla: ✕, luego ✓"
+                  - table [ref=f12e62]:
+                    - rowgroup [ref=f12e63]:
+                      - row [ref=f12e64]:
+                        - columnheader [ref=f12e65]
+                        - columnheader "fresa" [ref=f12e66]
+                        - columnheader "limón" [ref=f12e67]
+                        - columnheader "chocolate" [ref=f12e68]
+                      - row [ref=f12e69]:
+                        - cell "Elena" [ref=f12e70]
+                        - cell [ref=f12e71] [cursor=pointer]
+                        - cell [ref=f12e72] [cursor=pointer]
+                        - cell [ref=f12e73] [cursor=pointer]
+                      - row [ref=f12e74]:
+                        - cell "Gabo" [ref=f12e75]
+                        - cell [ref=f12e76] [cursor=pointer]
+                        - cell [ref=f12e77] [cursor=pointer]
+                        - cell [ref=f12e78] [cursor=pointer]
+                      - row [ref=f12e79]:
+                        - cell "Paty" [ref=f12e80]
+                        - cell [ref=f12e81] [cursor=pointer]
+                        - cell [ref=f12e82] [cursor=pointer]
+                        - cell [ref=f12e83] [cursor=pointer]
+          - listitem [ref=f12e84]:
+            - paragraph [ref=f12e85]: 4. ¿Quién miente?
+            - generic [ref=f12e86]:
+              - paragraph [ref=f12e87]: Alguien se comió la galleta de Cuadri. Cada quien dijo una frase y solo una persona miente. ¿Quién se comió la galleta?
+              - generic [ref=f12e88]:
+                - generic [ref=f12e89]: "Ana: “Irene no fue.”"
+                - generic [ref=f12e90]: "Irene: “Fue Ana.”"
+                - generic [ref=f12e91]: "Caro: “Irene no fue.”"
+            - radiogroup "Opciones del ejercicio 4" [ref=f12e92]:
+              - radio "Ana" [ref=f12e93] [cursor=pointer]
+              - radio "Irene" [ref=f12e94] [cursor=pointer]
+              - radio "Caro" [ref=f12e95] [cursor=pointer]
+          - listitem [ref=f12e96]:
+            - paragraph [ref=f12e97]: 5. Tabla de pistas
+            - generic [ref=f12e98]:
+              - paragraph [ref=f12e99]: "Cada quien tiene una cosa distinta. Resuelve la tabla: pon ✓ en lo que tiene cada quien."
+              - generic [ref=f12e100]:
+                - generic [ref=f12e101]:
+                  - generic [ref=f12e102]: Pistas
+                  - list [ref=f12e103]:
+                    - listitem [ref=f12e104]: La mochila de Irene no es roja.
+                    - listitem [ref=f12e105]: Ni la mochila de Óscar ni la de Dani es verde.
+                    - listitem [ref=f12e106]: Ni la mochila de Irene ni la de Dani es roja.
+                - generic [ref=f12e107]:
+                  - generic [ref=f12e108]: "Tabla de pistas · toca una casilla: ✕, luego ✓"
+                  - table [ref=f12e109]:
+                    - rowgroup [ref=f12e110]:
+                      - row [ref=f12e111]:
+                        - columnheader [ref=f12e112]
+                        - columnheader "roja" [ref=f12e113]
+                        - columnheader "azul" [ref=f12e114]
+                        - columnheader "verde" [ref=f12e115]
+                      - row [ref=f12e116]:
+                        - cell "Irene" [ref=f12e117]
+                        - cell [ref=f12e118] [cursor=pointer]
+                        - cell [ref=f12e119] [cursor=pointer]
+                        - cell [ref=f12e120] [cursor=pointer]
+                      - row [ref=f12e121]:
+                        - cell "Óscar" [ref=f12e122]
+                        - cell [ref=f12e123] [cursor=pointer]
+                        - cell [ref=f12e124] [cursor=pointer]
+                        - cell [ref=f12e125] [cursor=pointer]
+                      - row [ref=f12e126]:
+                        - cell "Dani" [ref=f12e127]
+                        - cell [ref=f12e128] [cursor=pointer]
+                        - cell [ref=f12e129] [cursor=pointer]
+                        - cell [ref=f12e130] [cursor=pointer]
+          - listitem [ref=f12e131]:
+            - paragraph [ref=f12e132]: 6. Tabla de pistas
+            - generic [ref=f12e133]:
+              - paragraph [ref=f12e134]: "Cada quien tiene una cosa distinta. Resuelve la tabla: pon ✓ en lo que tiene cada quien."
+              - generic [ref=f12e135]:
+                - generic [ref=f12e136]:
+                  - generic [ref=f12e137]: Pistas
+                  - list [ref=f12e138]:
+                    - listitem [ref=f12e139]: Ana no pidió el helado de chocolate.
+                    - listitem [ref=f12e140]: Ni Irene ni Ana pidieron el de fresa.
+                - generic [ref=f12e141]:
+                  - generic [ref=f12e142]: "Tabla de pistas · toca una casilla: ✕, luego ✓"
+                  - table [ref=f12e143]:
+                    - rowgroup [ref=f12e144]:
+                      - row [ref=f12e145]:
+                        - columnheader [ref=f12e146]
+                        - columnheader "fresa" [ref=f12e147]
+                        - columnheader "limón" [ref=f12e148]
+                        - columnheader "chocolate" [ref=f12e149]
+                      - row [ref=f12e150]:
+                        - cell "Irene" [ref=f12e151]
+                        - cell [ref=f12e152] [cursor=pointer]
+                        - cell [ref=f12e153] [cursor=pointer]
+                        - cell [ref=f12e154] [cursor=pointer]
+                      - row [ref=f12e155]:
+                        - cell "Ana" [ref=f12e156]
+                        - cell [ref=f12e157] [cursor=pointer]
+                        - cell [ref=f12e158] [cursor=pointer]
+                        - cell [ref=f12e159] [cursor=pointer]
+                      - row [ref=f12e160]:
+                        - cell "Luis" [ref=f12e161]
+                        - cell [ref=f12e162] [cursor=pointer]
+                        - cell [ref=f12e163] [cursor=pointer]
+                        - cell [ref=f12e164] [cursor=pointer]
+          - listitem [ref=f12e165]:
+            - paragraph [ref=f12e166]: 7. Adivina el número
+            - generic [ref=f12e167]:
+              - paragraph [ref=f12e168]: Pienso un número del 1 al 20. ¿Cuál es?
+              - list [ref=f12e170]:
+                - listitem [ref=f12e171]: Es mayor que 12.
+                - listitem [ref=f12e172]: Es impar.
+                - listitem [ref=f12e173]: No termina en 5.
+                - listitem [ref=f12e174]: No es el 13.
+                - listitem [ref=f12e175]: No es el 17.
+            - textbox "Respuesta del ejercicio 7" [ref=f12e178]:
+              - /placeholder: ""
+          - listitem [ref=f12e179]:
+            - paragraph [ref=f12e180]: 8. Ordenar con pistas
+            - generic [ref=f12e181]:
+              - paragraph [ref=f12e182]: ¿Quién quedó en el lugar 1 de la fila?
+              - paragraph [ref=f12e183]: Cuatro amigos hicieron fila para comprar tortillas.
+              - generic [ref=f12e184]:
+                - generic [ref=f12e185]: Pistas
+                - list [ref=f12e186]:
+                  - listitem [ref=f12e187]: Luis llegó en último lugar.
+                  - listitem [ref=f12e188]: Paty llegó en primer lugar.
+                  - listitem [ref=f12e189]: Beto llegó antes que Fer.
+            - radiogroup "Opciones del ejercicio 8" [ref=f12e190]:
+              - radio "Luis" [ref=f12e191] [cursor=pointer]
+              - radio "Paty" [ref=f12e192] [cursor=pointer]
+              - radio "Fer" [ref=f12e193] [cursor=pointer]
+              - radio "Beto" [ref=f12e194] [cursor=pointer]
+          - listitem [ref=f12e195]:
+            - paragraph [ref=f12e196]: 9. Ordenar con pistas
+            - generic [ref=f12e197]:
+              - paragraph [ref=f12e198]: ¿Quién llegó en el lugar 2?
+              - paragraph [ref=f12e199]: Cuatro amigos corrieron una carrera.
+              - generic [ref=f12e200]:
+                - generic [ref=f12e201]: Pistas
+                - list [ref=f12e202]:
+                  - listitem [ref=f12e203]: Paty cruzó la meta antes que Fer.
+                  - listitem [ref=f12e204]: Fer llegó en último lugar.
+                  - listitem [ref=f12e205]: Luis cruzó la meta antes que Caro.
+                  - listitem [ref=f12e206]: Paty cruzó la meta después que Luis.
+                  - listitem [ref=f12e207]: Caro cruzó la meta después que Paty.
+            - radiogroup "Opciones del ejercicio 9" [ref=f12e208]:
+              - radio "Luis" [ref=f12e209] [cursor=pointer]
+              - radio "Caro" [ref=f12e210] [cursor=pointer]
+              - radio "Fer" [ref=f12e211] [cursor=pointer]
+              - radio "Paty" [ref=f12e212] [cursor=pointer]
+          - listitem [ref=f12e213]:
+            - paragraph [ref=f12e214]: 10. Adivina el número
+            - generic [ref=f12e215]:
+              - paragraph [ref=f12e216]: Pienso un número del 1 al 20. ¿Cuál es?
+              - list [ref=f12e218]:
+                - listitem [ref=f12e219]: Es múltiplo de 3.
+                - listitem [ref=f12e220]: Es mayor que 10.
+                - listitem [ref=f12e221]: Es menor que 16.
+                - listitem [ref=f12e222]: Es impar.
+            - textbox "Respuesta del ejercicio 10" [ref=f12e225]:
+              - /placeholder: ""
+        - generic [ref=f12e226]:
+          - button "Enviar" [ref=f12e228] [cursor=pointer]
+          - paragraph [ref=f12e229]: "Tu mejor calificación se guarda en tu cuenta. Estos ejercicios son práctica: todavía no cuentan para el certificado."
+  - contentinfo [ref=f12e230]:
+    - generic [ref=f12e231]:
+      - paragraph [ref=f12e232]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f12e233]:
+        - link "Aviso de privacidad" [ref=f12e234] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f12e235] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

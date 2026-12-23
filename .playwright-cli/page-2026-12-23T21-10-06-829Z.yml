@@ -1,0 +1,83 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=e7]
+        - generic [ref=e8]:
+          - paragraph [ref=e9]: HALL
+          - paragraph [ref=e10]: Campus
+      - navigation [ref=e11]:
+        - link "Cursos" [ref=e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+  - main [ref=e15]:
+    - generic [ref=e16]:
+      - paragraph [ref=e17]: Prueba del motor · matematicas-1-calculo-mental · lección 01
+      - region "Ejercicios" [ref=e18]:
+        - heading "Ejercicios" [level=2] [ref=e20]
+        - paragraph [ref=e21]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=e22]:
+          - generic [ref=e23]: Modo profe
+          - generic [ref=e24]: Semilla 356892
+          - button "Ver respuestas" [ref=e25] [cursor=pointer]
+          - button "Otra semilla" [ref=e26] [cursor=pointer]
+        - list [ref=e27]:
+          - listitem [ref=e28]:
+            - paragraph [ref=e29]: 1. Decenas y centenas
+            - paragraph [ref=e31]: 900 + 600 =
+            - textbox "Respuesta del ejercicio 1" [ref=e33]
+          - listitem [ref=e34]:
+            - paragraph [ref=e35]: 2. Decenas y centenas
+            - paragraph [ref=e37]: 40 − 20 =
+            - textbox "Respuesta del ejercicio 2" [ref=e39]
+          - listitem [ref=e40]:
+            - paragraph [ref=e41]: 3. Sumar por partes
+            - paragraph [ref=e43]: 56 + 69 =
+            - textbox "Respuesta del ejercicio 3" [ref=e45]
+          - listitem [ref=e46]:
+            - paragraph [ref=e47]: 4. Sumar por partes
+            - paragraph [ref=e49]: 39 + 61 =
+            - textbox "Respuesta del ejercicio 4" [ref=e51]
+          - listitem [ref=e52]:
+            - paragraph [ref=e53]: 5. Amigos del 100
+            - paragraph [ref=e55]: ¿Cuánto le falta a 73 para llegar a 100?
+            - textbox "Respuesta del ejercicio 5" [ref=e57]
+          - listitem [ref=e58]:
+            - paragraph [ref=e59]: 6. Redondear y ajustar
+            - paragraph [ref=e61]: 102 − 39 =
+            - textbox "Respuesta del ejercicio 6" [ref=e63]
+          - listitem [ref=e64]:
+            - paragraph [ref=e65]: 7. Redondear y ajustar
+            - paragraph [ref=e67]: 86 + 19 =
+            - textbox "Respuesta del ejercicio 7" [ref=e69]
+          - listitem [ref=e70]:
+            - paragraph [ref=e71]: 8. Restar contando hacia arriba
+            - paragraph [ref=e73]: 200 − 196 =
+            - textbox "Respuesta del ejercicio 8" [ref=e75]
+          - listitem [ref=e76]:
+            - paragraph [ref=e77]: 9. Problema de la vida real
+            - paragraph [ref=e79]: Compras leche (1 L) de $26, tortillas (1 kg) de $26 y una orden de tacos de $73. ¿Cuánto pagas en total?
+            - generic [ref=e80]:
+              - generic [ref=e81]: $
+              - textbox "Respuesta del ejercicio 9" [ref=e82]
+          - listitem [ref=e83]:
+            - paragraph [ref=e84]: 10. Problema de la vida real
+            - paragraph [ref=e86]: Compras un cuaderno de $57 y el pasaje de $15, y pagas con un billete de $200. ¿Cuánto te deben de cambio?
+            - generic [ref=e87]:
+              - generic [ref=e88]: $
+              - textbox "Respuesta del ejercicio 10" [ref=e89]
+        - generic [ref=e90]:
+          - button "Enviar" [ref=e92] [cursor=pointer]
+          - paragraph [ref=e93]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=e94]:
+    - generic [ref=e95]:
+      - paragraph [ref=e96]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=e97]:
+        - link "Aviso de privacidad" [ref=e98] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=e99] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

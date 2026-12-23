@@ -1,0 +1,177 @@
+- generic [ref=f6e3]:
+  - banner [ref=f6e4]:
+    - generic [ref=f6e5]:
+      - link [ref=f6e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f6e7]
+        - generic [ref=f6e8]:
+          - paragraph [ref=f6e9]: HALL
+          - paragraph [ref=f6e10]: Campus
+      - navigation [ref=f6e11]:
+        - link "Cursos" [ref=f6e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f6e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f6e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f6e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f6e16]:
+    - generic [ref=f6e17]:
+      - paragraph [ref=f6e18]: Prueba del motor · logica-1-razonamiento · lección 03
+      - region "Ejercicios" [ref=f6e19]:
+        - generic [ref=f6e20]:
+          - heading "Ejercicios" [level=2] [ref=f6e21]
+          - paragraph [ref=f6e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f6e23]: 10 de 10
+        - paragraph [ref=f6e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f6e25]:
+          - generic [ref=f6e26]: Modo profe
+          - generic [ref=f6e27]: Semilla 712547
+          - button "Ver respuestas" [ref=f6e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f6e29] [cursor=pointer]
+        - list [ref=f6e30]:
+          - listitem [ref=f6e31]:
+            - paragraph [ref=f6e32]: 1. El foco
+            - generic [ref=f6e33]:
+              - paragraph [ref=f6e34]: Los interruptores están en fila. ¿Prende el foco?
+              - img [ref=f6e35]:
+                - generic [ref=f6e37]: +
+                - generic [ref=f6e41]: encendido
+                - generic [ref=f6e44]: encendido
+                - generic [ref=f6e47]: "?"
+            - radiogroup "Opciones del ejercicio 1" [ref=f6e48]:
+              - radio "Sí prende" [ref=f6e49] [cursor=pointer]
+              - radio "No prende" [ref=f6e50] [cursor=pointer]
+          - listitem [ref=f6e51]:
+            - paragraph [ref=f6e52]: 2. Con NO
+            - generic [ref=f6e53]:
+              - paragraph [ref=f6e54]: ¿Se cumple la condición?
+              - generic [ref=f6e55]: Llevas paraguas si está nublado OR NO dijeron que va a llover.
+              - generic [ref=f6e56]:
+                - generic [ref=f6e57]:
+                  - generic [ref=f6e58]: F
+                  - text: Está nublado.
+                - generic [ref=f6e59]:
+                  - generic [ref=f6e60]: V
+                  - text: Dijeron que va a llover.
+            - radiogroup "Opciones del ejercicio 2" [ref=f6e61]:
+              - radio "Sí se cumple" [ref=f6e62] [cursor=pointer]
+              - radio "No se cumple" [ref=f6e63] [cursor=pointer]
+          - listitem [ref=f6e64]:
+            - paragraph [ref=f6e65]: 3. El foco
+            - generic [ref=f6e66]:
+              - paragraph [ref=f6e67]: Los interruptores están en fila. ¿Prende el foco?
+              - img [ref=f6e68]:
+                - generic [ref=f6e70]: +
+                - generic [ref=f6e74]: encendido
+                - generic [ref=f6e77]: encendido
+                - generic [ref=f6e80]: "?"
+            - radiogroup "Opciones del ejercicio 3" [ref=f6e81]:
+              - radio "Sí prende" [ref=f6e82] [cursor=pointer]
+              - radio "No prende" [ref=f6e83] [cursor=pointer]
+          - listitem [ref=f6e84]:
+            - paragraph [ref=f6e85]: 4. Condición OR
+            - generic [ref=f6e86]:
+              - paragraph [ref=f6e87]: ¿Se cumple la condición?
+              - generic [ref=f6e88]: Tomas el camión si llueve OR vas tarde.
+              - generic [ref=f6e89]:
+                - generic [ref=f6e90]:
+                  - generic [ref=f6e91]: V
+                  - text: Llueve.
+                - generic [ref=f6e92]:
+                  - generic [ref=f6e93]: F
+                  - text: Vas tarde.
+            - radiogroup "Opciones del ejercicio 4" [ref=f6e94]:
+              - radio "Sí se cumple" [ref=f6e95] [cursor=pointer]
+              - radio "No se cumple" [ref=f6e96] [cursor=pointer]
+          - listitem [ref=f6e97]:
+            - paragraph [ref=f6e98]: 5. Con NO
+            - generic [ref=f6e99]:
+              - paragraph [ref=f6e100]: ¿Se cumple la condición?
+              - generic [ref=f6e101]: Vas a la fiesta si NO te invitaron AND terminaste tus pendientes.
+              - generic [ref=f6e102]:
+                - generic [ref=f6e103]:
+                  - generic [ref=f6e104]: V
+                  - text: Te invitaron.
+                - generic [ref=f6e105]:
+                  - generic [ref=f6e106]: F
+                  - text: Terminaste tus pendientes.
+            - radiogroup "Opciones del ejercicio 5" [ref=f6e107]:
+              - radio "Sí se cumple" [ref=f6e108] [cursor=pointer]
+              - radio "No se cumple" [ref=f6e109] [cursor=pointer]
+          - listitem [ref=f6e110]:
+            - paragraph [ref=f6e111]: 6. Condición AND
+            - generic [ref=f6e112]:
+              - paragraph [ref=f6e113]: ¿Se cumple la condición?
+              - generic [ref=f6e114]: Pides pizza si hay dinero AND nadie cocinó.
+              - generic [ref=f6e115]:
+                - generic [ref=f6e116]:
+                  - generic [ref=f6e117]: F
+                  - text: Hay dinero.
+                - generic [ref=f6e118]:
+                  - generic [ref=f6e119]: V
+                  - text: Nadie cocinó.
+            - radiogroup "Opciones del ejercicio 6" [ref=f6e120]:
+              - radio "Sí se cumple" [ref=f6e121] [cursor=pointer]
+              - radio "No se cumple" [ref=f6e122] [cursor=pointer]
+          - listitem [ref=f6e123]:
+            - paragraph [ref=f6e124]: 7. Regla con datos
+            - generic [ref=f6e125]:
+              - paragraph [ref=f6e126]: ¿Caro cumple la regla?
+              - generic [ref=f6e127]: Entra a la función si tiene 18 años o más AND trae boleto.
+              - generic [ref=f6e128]:
+                - generic [ref=f6e129]: Caro
+                - generic [ref=f6e130]: "Edad: 18"
+                - generic [ref=f6e131]: ¿Trae boleto? No
+            - radiogroup "Opciones del ejercicio 7" [ref=f6e132]:
+              - radio "Sí cumple" [ref=f6e133] [cursor=pointer]
+              - radio "No cumple" [ref=f6e134] [cursor=pointer]
+          - listitem [ref=f6e135]:
+            - paragraph [ref=f6e136]: 8. Condición OR
+            - generic [ref=f6e137]:
+              - paragraph [ref=f6e138]: ¿Se cumple la condición?
+              - generic [ref=f6e139]: Te dan el descuento si eres estudiante OR tienes más de 60 años.
+              - generic [ref=f6e140]:
+                - generic [ref=f6e141]:
+                  - generic [ref=f6e142]: V
+                  - text: Eres estudiante.
+                - generic [ref=f6e143]:
+                  - generic [ref=f6e144]: V
+                  - text: Tienes más de 60 años.
+            - radiogroup "Opciones del ejercicio 8" [ref=f6e145]:
+              - radio "Sí se cumple" [ref=f6e146] [cursor=pointer]
+              - radio "No se cumple" [ref=f6e147] [cursor=pointer]
+          - listitem [ref=f6e148]:
+            - paragraph [ref=f6e149]: 9. ¿Sirve como condición?
+            - generic [ref=f6e150]:
+              - paragraph [ref=f6e151]: ¿Esta frase es verdadera, falsa, o no es ninguna de las dos?
+              - generic [ref=f6e152]: Pásame la sal.
+            - radiogroup "Opciones del ejercicio 9" [ref=f6e153]:
+              - radio "Verdadera" [ref=f6e154] [cursor=pointer]
+              - radio "Falsa" [ref=f6e155] [cursor=pointer]
+              - radio "No es V ni F" [ref=f6e156] [cursor=pointer]
+          - listitem [ref=f6e157]:
+            - paragraph [ref=f6e158]: 10. Regla con datos
+            - generic [ref=f6e159]:
+              - paragraph [ref=f6e160]: ¿Gabo cumple la regla?
+              - generic [ref=f6e161]: Exenta el examen si tiene promedio de 9 o más AND NO tiene más de 3 faltas.
+              - generic [ref=f6e162]:
+                - generic [ref=f6e163]: Gabo
+                - generic [ref=f6e164]: "Promedio: 9"
+                - generic [ref=f6e165]: "Faltas: 2"
+            - radiogroup "Opciones del ejercicio 10" [ref=f6e166]:
+              - radio "Sí cumple" [ref=f6e167] [cursor=pointer]
+              - radio "No cumple" [ref=f6e168] [cursor=pointer]
+        - generic [ref=f6e169]:
+          - button "Enviar" [ref=f6e171] [cursor=pointer]
+          - paragraph [ref=f6e172]: "Tu mejor calificación se guarda en tu cuenta. Estos ejercicios son práctica: todavía no cuentan para el certificado."
+  - contentinfo [ref=f6e173]:
+    - generic [ref=f6e174]:
+      - paragraph [ref=f6e175]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f6e176]:
+        - link "Aviso de privacidad" [ref=f6e177] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f6e178] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

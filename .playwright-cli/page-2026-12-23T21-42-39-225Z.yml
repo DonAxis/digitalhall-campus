@@ -1,0 +1,328 @@
+- generic [ref=f54e3]:
+  - banner [ref=f54e4]:
+    - generic [ref=f54e5]:
+      - link [ref=f54e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f54e7]
+        - generic [ref=f54e8]:
+          - paragraph [ref=f54e9]: HALL
+          - paragraph [ref=f54e10]: Campus
+      - navigation [ref=f54e11]:
+        - link "Cursos" [ref=f54e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f54e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f54e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f54e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f54e16]:
+    - generic [ref=f54e17]:
+      - paragraph [ref=f54e18]: Prueba del motor · logica-2-algoritmos · lección 01
+      - region "Ejercicios" [ref=f54e19]:
+        - generic [ref=f54e20]:
+          - heading "Ejercicios" [level=2] [ref=f54e21]
+          - paragraph [ref=f54e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f54e23]: 10 de 10
+        - paragraph [ref=f54e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f54e25]:
+          - generic [ref=f54e26]: Modo profe
+          - generic [ref=f54e27]: Semilla 400481
+          - button "Ver respuestas" [ref=f54e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f54e29] [cursor=pointer]
+        - list [ref=f54e30]:
+          - listitem [ref=f54e31]:
+            - paragraph [ref=f54e32]: 1. Arréglalo
+            - generic [ref=f54e33]:
+              - paragraph [ref=f54e34]: Este proceso no termina. ¿Qué cambio hace que sí termine?
+              - list [ref=f54e36]:
+                - listitem [ref=f54e37]:
+                  - text: Guarda 10 en
+                  - generic [ref=f54e38]: "N"
+                  - text: .
+                - listitem [ref=f54e39]:
+                  - text: Mientras
+                  - generic [ref=f54e40]: "N"
+                  - text: "sea distinto de 29: suma 5 a"
+                  - generic [ref=f54e41]: "N"
+                  - text: .
+            - radiogroup "Opciones del ejercicio 1" [ref=f54e42]:
+              - radio "Cambiar el 5 de la repetición por 6" [ref=f54e43] [cursor=pointer]
+              - radio "Guardar 11 al inicio en lugar de 10" [ref=f54e44] [cursor=pointer]
+              - radio "Cambiar la condición a “mientras N sea menor que 29”" [ref=f54e45] [cursor=pointer]
+              - radio "Cambiar la condición a “mientras N sea distinto de 34”" [ref=f54e46] [cursor=pointer]
+          - listitem [ref=f54e47]:
+            - paragraph [ref=f54e48]: 2. Arréglalo
+            - generic [ref=f54e49]:
+              - paragraph [ref=f54e50]: Este proceso no termina. ¿Qué cambio hace que sí termine?
+              - list [ref=f54e52]:
+                - listitem [ref=f54e53]:
+                  - text: Guarda 10 en
+                  - generic [ref=f54e54]: puntos
+                  - text: .
+                - listitem [ref=f54e55]:
+                  - text: Mientras
+                  - generic [ref=f54e56]: puntos
+                  - text: "sea distinto de 26: suma 6 a"
+                  - generic [ref=f54e57]: puntos
+                  - text: .
+            - radiogroup "Opciones del ejercicio 2" [ref=f54e58]:
+              - radio "Cambiar la condición a “mientras puntos sea menor que 26”" [ref=f54e59] [cursor=pointer]
+              - radio "Cambiar la condición a “mientras puntos sea distinto de 32”" [ref=f54e60] [cursor=pointer]
+              - radio "Guardar 11 al inicio en lugar de 10" [ref=f54e61] [cursor=pointer]
+              - radio "Cambiar el 6 de la repetición por 7" [ref=f54e62] [cursor=pointer]
+          - listitem [ref=f54e63]:
+            - paragraph [ref=f54e64]: 3. Entrada y resultado
+            - paragraph [ref=f54e66]: Para ordenar a los alumnos por estatura, ¿cuál es la entrada (lo que tienes al empezar)?
+            - radiogroup "Opciones del ejercicio 3" [ref=f54e67]:
+              - radio "La lista de alumnos de menor a mayor estatura" [ref=f54e68] [cursor=pointer]
+              - radio "La estatura de cada alumno" [ref=f54e69] [cursor=pointer]
+              - radio "El uniforme" [ref=f54e70] [cursor=pointer]
+              - radio "El patio" [ref=f54e71] [cursor=pointer]
+          - listitem [ref=f54e72]:
+            - paragraph [ref=f54e73]: 4. ¿Termina?
+            - generic [ref=f54e74]:
+              - paragraph [ref=f54e75]: ¿Este proceso termina?
+              - generic [ref=f54e76]:
+                - list [ref=f54e78]:
+                  - listitem [ref=f54e79]:
+                    - text: Guarda 7 en
+                    - generic [ref=f54e80]: "N"
+                    - text: .
+                  - listitem [ref=f54e81]:
+                    - text: Mientras
+                    - generic [ref=f54e82]: "N"
+                    - text: "sea distinto de 18: suma 3 a"
+                    - generic [ref=f54e83]: "N"
+                    - text: .
+                - group [ref=f54e84]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f54e85] [cursor=pointer]
+                  - table [ref=f54e86]:
+                    - rowgroup [ref=f54e87]:
+                      - row [ref=f54e88]:
+                        - columnheader [ref=f54e89]
+                        - columnheader "N" [ref=f54e90]
+                      - row [ref=f54e91]:
+                        - cell "Inicio" [ref=f54e92]
+                        - cell [ref=f54e93]:
+                          - textbox "borrador" [ref=f54e94]
+                      - row [ref=f54e95]:
+                        - cell "Vuelta 1" [ref=f54e96]
+                        - cell [ref=f54e97]:
+                          - textbox "borrador" [ref=f54e98]
+                      - row [ref=f54e99]:
+                        - cell "Vuelta 2" [ref=f54e100]
+                        - cell [ref=f54e101]:
+                          - textbox "borrador" [ref=f54e102]
+                      - row [ref=f54e103]:
+                        - cell "Vuelta 3" [ref=f54e104]
+                        - cell [ref=f54e105]:
+                          - textbox "borrador" [ref=f54e106]
+                      - row [ref=f54e107]:
+                        - cell "Vuelta 4" [ref=f54e108]
+                        - cell [ref=f54e109]:
+                          - textbox "borrador" [ref=f54e110]
+                      - row [ref=f54e111]:
+                        - cell "Vuelta 5" [ref=f54e112]
+                        - cell [ref=f54e113]:
+                          - textbox "borrador" [ref=f54e114]
+            - radiogroup "Opciones del ejercicio 4" [ref=f54e115]:
+              - radio "Sí termina" [ref=f54e116] [cursor=pointer]
+              - radio "No termina" [ref=f54e117] [cursor=pointer]
+          - listitem [ref=f54e118]:
+            - paragraph [ref=f54e119]: 5. ¿Es preciso?
+            - generic [ref=f54e120]:
+              - paragraph [ref=f54e121]: "Proceso: Llegar a la biblioteca. ¿Cuál paso no es preciso?"
+              - list [ref=f54e123]:
+                - listitem [ref=f54e124]: Sal de la escuela por la puerta principal.
+                - listitem [ref=f54e125]: Camina 2 cuadras hacia la derecha.
+                - listitem [ref=f54e126]: Dobla en la calle que te parezca.
+                - listitem [ref=f54e127]: La biblioteca está en la esquina.
+            - radiogroup "Opciones del ejercicio 5" [ref=f54e128]:
+              - radio "Paso 1" [ref=f54e129] [cursor=pointer]
+              - radio "Paso 2" [ref=f54e130] [cursor=pointer]
+              - radio "Paso 3" [ref=f54e131] [cursor=pointer]
+              - radio "Paso 4" [ref=f54e132] [cursor=pointer]
+          - listitem [ref=f54e133]:
+            - paragraph [ref=f54e134]: 6. ¿Cuántas vueltas?
+            - generic [ref=f54e135]:
+              - paragraph [ref=f54e136]: Este proceso sí termina. ¿Cuántas vueltas da la repetición?
+              - generic [ref=f54e137]:
+                - list [ref=f54e139]:
+                  - listitem [ref=f54e140]:
+                    - text: Guarda 15 en
+                    - generic [ref=f54e141]: nivel
+                    - text: .
+                  - listitem [ref=f54e142]:
+                    - text: Mientras
+                    - generic [ref=f54e143]: nivel
+                    - text: "sea menor que 28: suma 4 a"
+                    - generic [ref=f54e144]: nivel
+                    - text: .
+                - group [ref=f54e145]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f54e146] [cursor=pointer]
+                  - table [ref=f54e147]:
+                    - rowgroup [ref=f54e148]:
+                      - row [ref=f54e149]:
+                        - columnheader [ref=f54e150]
+                        - columnheader "nivel" [ref=f54e151]
+                      - row [ref=f54e152]:
+                        - cell "Inicio" [ref=f54e153]
+                        - cell [ref=f54e154]:
+                          - textbox "borrador" [ref=f54e155]
+                      - row [ref=f54e156]:
+                        - cell "Vuelta 1" [ref=f54e157]
+                        - cell [ref=f54e158]:
+                          - textbox "borrador" [ref=f54e159]
+                      - row [ref=f54e160]:
+                        - cell "Vuelta 2" [ref=f54e161]
+                        - cell [ref=f54e162]:
+                          - textbox "borrador" [ref=f54e163]
+                      - row [ref=f54e164]:
+                        - cell "Vuelta 3" [ref=f54e165]
+                        - cell [ref=f54e166]:
+                          - textbox "borrador" [ref=f54e167]
+                      - row [ref=f54e168]:
+                        - cell "Vuelta 4" [ref=f54e169]
+                        - cell [ref=f54e170]:
+                          - textbox "borrador" [ref=f54e171]
+                      - row [ref=f54e172]:
+                        - cell "Vuelta 5" [ref=f54e173]
+                        - cell [ref=f54e174]:
+                          - textbox "borrador" [ref=f54e175]
+            - textbox "Respuesta del ejercicio 6" [ref=f54e178]:
+              - /placeholder: ""
+          - listitem [ref=f54e179]:
+            - paragraph [ref=f54e180]: 7. ¿Termina?
+            - generic [ref=f54e181]:
+              - paragraph [ref=f54e182]: ¿Este proceso termina?
+              - generic [ref=f54e183]:
+                - list [ref=f54e185]:
+                  - listitem [ref=f54e186]:
+                    - text: Guarda 15 en
+                    - generic [ref=f54e187]: nivel
+                    - text: .
+                  - listitem [ref=f54e188]:
+                    - text: Mientras
+                    - generic [ref=f54e189]: nivel
+                    - text: "sea menor que 34: suma 4 a"
+                    - generic [ref=f54e190]: nivel
+                    - text: .
+                - group [ref=f54e191]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f54e192] [cursor=pointer]
+                  - table [ref=f54e193]:
+                    - rowgroup [ref=f54e194]:
+                      - row [ref=f54e195]:
+                        - columnheader [ref=f54e196]
+                        - columnheader "nivel" [ref=f54e197]
+                      - row [ref=f54e198]:
+                        - cell "Inicio" [ref=f54e199]
+                        - cell [ref=f54e200]:
+                          - textbox "borrador" [ref=f54e201]
+                      - row [ref=f54e202]:
+                        - cell "Vuelta 1" [ref=f54e203]
+                        - cell [ref=f54e204]:
+                          - textbox "borrador" [ref=f54e205]
+                      - row [ref=f54e206]:
+                        - cell "Vuelta 2" [ref=f54e207]
+                        - cell [ref=f54e208]:
+                          - textbox "borrador" [ref=f54e209]
+                      - row [ref=f54e210]:
+                        - cell "Vuelta 3" [ref=f54e211]
+                        - cell [ref=f54e212]:
+                          - textbox "borrador" [ref=f54e213]
+                      - row [ref=f54e214]:
+                        - cell "Vuelta 4" [ref=f54e215]
+                        - cell [ref=f54e216]:
+                          - textbox "borrador" [ref=f54e217]
+                      - row [ref=f54e218]:
+                        - cell "Vuelta 5" [ref=f54e219]
+                        - cell [ref=f54e220]:
+                          - textbox "borrador" [ref=f54e221]
+            - radiogroup "Opciones del ejercicio 7" [ref=f54e222]:
+              - radio "Sí termina" [ref=f54e223] [cursor=pointer]
+              - radio "No termina" [ref=f54e224] [cursor=pointer]
+          - listitem [ref=f54e225]:
+            - paragraph [ref=f54e226]: 8. ¿Termina?
+            - generic [ref=f54e227]:
+              - paragraph [ref=f54e228]: ¿Este proceso termina?
+              - generic [ref=f54e229]:
+                - list [ref=f54e231]:
+                  - listitem [ref=f54e232]:
+                    - text: Guarda 43 en
+                    - generic [ref=f54e233]: "N"
+                    - text: .
+                  - listitem [ref=f54e234]:
+                    - text: Mientras
+                    - generic [ref=f54e235]: "N"
+                    - text: "sea mayor que 34: resta 3 a"
+                    - generic [ref=f54e236]: "N"
+                    - text: .
+                - group [ref=f54e237]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f54e238] [cursor=pointer]
+                  - table [ref=f54e239]:
+                    - rowgroup [ref=f54e240]:
+                      - row [ref=f54e241]:
+                        - columnheader [ref=f54e242]
+                        - columnheader "N" [ref=f54e243]
+                      - row [ref=f54e244]:
+                        - cell "Inicio" [ref=f54e245]
+                        - cell [ref=f54e246]:
+                          - textbox "borrador" [ref=f54e247]
+                      - row [ref=f54e248]:
+                        - cell "Vuelta 1" [ref=f54e249]
+                        - cell [ref=f54e250]:
+                          - textbox "borrador" [ref=f54e251]
+                      - row [ref=f54e252]:
+                        - cell "Vuelta 2" [ref=f54e253]
+                        - cell [ref=f54e254]:
+                          - textbox "borrador" [ref=f54e255]
+                      - row [ref=f54e256]:
+                        - cell "Vuelta 3" [ref=f54e257]
+                        - cell [ref=f54e258]:
+                          - textbox "borrador" [ref=f54e259]
+                      - row [ref=f54e260]:
+                        - cell "Vuelta 4" [ref=f54e261]
+                        - cell [ref=f54e262]:
+                          - textbox "borrador" [ref=f54e263]
+                      - row [ref=f54e264]:
+                        - cell "Vuelta 5" [ref=f54e265]
+                        - cell [ref=f54e266]:
+                          - textbox "borrador" [ref=f54e267]
+            - radiogroup "Opciones del ejercicio 8" [ref=f54e268]:
+              - radio "Sí termina" [ref=f54e269] [cursor=pointer]
+              - radio "No termina" [ref=f54e270] [cursor=pointer]
+          - listitem [ref=f54e271]:
+            - paragraph [ref=f54e272]: 9. ¿Es preciso?
+            - generic [ref=f54e273]:
+              - paragraph [ref=f54e274]: "Proceso: Lavar la ropa. ¿Cuál paso no es preciso?"
+              - list [ref=f54e276]:
+                - listitem [ref=f54e277]: Separa la ropa blanca de la de color.
+                - listitem [ref=f54e278]: Pon la ropa blanca en la lavadora.
+                - listitem [ref=f54e279]: Agrega bastante jabón.
+                - listitem [ref=f54e280]: Elige el ciclo normal y presiona inicio.
+            - radiogroup "Opciones del ejercicio 9" [ref=f54e281]:
+              - radio "Paso 1" [ref=f54e282] [cursor=pointer]
+              - radio "Paso 2" [ref=f54e283] [cursor=pointer]
+              - radio "Paso 3" [ref=f54e284] [cursor=pointer]
+              - radio "Paso 4" [ref=f54e285] [cursor=pointer]
+          - listitem [ref=f54e286]:
+            - paragraph [ref=f54e287]: 10. Entrada y resultado
+            - paragraph [ref=f54e289]: Para saber cuántos días faltan para tu cumpleaños, ¿cuál es el resultado (lo que quieres al final)?
+            - radiogroup "Opciones del ejercicio 10" [ref=f54e290]:
+              - radio "El pastel" [ref=f54e291] [cursor=pointer]
+              - radio "La fecha de hoy y la de tu cumpleaños" [ref=f54e292] [cursor=pointer]
+              - radio "El número de días que faltan" [ref=f54e293] [cursor=pointer]
+              - radio "Tu edad" [ref=f54e294] [cursor=pointer]
+        - generic [ref=f54e295]:
+          - button "Enviar" [ref=f54e297] [cursor=pointer]
+          - paragraph [ref=f54e298]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f54e299]:
+    - generic [ref=f54e300]:
+      - paragraph [ref=f54e301]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f54e302]:
+        - link "Aviso de privacidad" [ref=f54e303] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f54e304] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

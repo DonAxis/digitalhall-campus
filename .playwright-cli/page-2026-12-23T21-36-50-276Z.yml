@@ -1,0 +1,30 @@
+- generic [ref=f11e3]:
+  - banner [ref=f11e4]:
+    - generic [ref=f11e5]:
+      - link [ref=f11e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f11e7]
+        - generic [ref=f11e8]:
+          - paragraph [ref=f11e9]: HALL
+          - paragraph [ref=f11e10]: Campus
+      - navigation [ref=f11e11]:
+        - link "Cursos" [ref=f11e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f11e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f11e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f11e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f11e16]:
+    - generic [ref=f11e17]:
+      - paragraph [ref=f11e18]: Prueba del motor · logica-3-pseudocodigo · lección 05
+      - paragraph [ref=f11e19]: Cargando los ejercicios…
+  - contentinfo [ref=f11e20]:
+    - generic [ref=f11e21]:
+      - paragraph [ref=f11e22]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f11e23]:
+        - link "Aviso de privacidad" [ref=f11e24] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f11e25] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

@@ -1,0 +1,177 @@
+- generic [ref=f57e3]:
+  - banner [ref=f57e4]:
+    - generic [ref=f57e5]:
+      - link [ref=f57e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f57e7]
+        - generic [ref=f57e8]:
+          - paragraph [ref=f57e9]: HALL
+          - paragraph [ref=f57e10]: Campus
+      - navigation [ref=f57e11]:
+        - link "Cursos" [ref=f57e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f57e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f57e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f57e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f57e16]:
+    - generic [ref=f57e17]:
+      - paragraph [ref=f57e18]: Prueba del motor · logica-2-algoritmos · lección 04
+      - region "Ejercicios" [ref=f57e19]:
+        - generic [ref=f57e20]:
+          - heading "Ejercicios" [level=2] [ref=f57e21]
+          - paragraph [ref=f57e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f57e23]: 10 de 10
+        - paragraph [ref=f57e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f57e25]:
+          - generic [ref=f57e26]: Modo profe
+          - generic [ref=f57e27]: Semilla 681900
+          - button "Ver respuestas" [ref=f57e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f57e29] [cursor=pointer]
+        - list [ref=f57e30]:
+          - listitem [ref=f57e31]:
+            - paragraph [ref=f57e32]: 1. ¿Se puede a la mitad?
+            - generic [ref=f57e33]:
+              - paragraph [ref=f57e34]: Quieres buscar el 26 en esta lista. ¿Puedes buscarlo partiendo a la mitad (mirar el de en medio y descartar una mitad)?
+              - generic [ref=f57e35]:
+                - generic [ref=f57e36]: "3"
+                - generic [ref=f57e37]: "13"
+                - generic [ref=f57e38]: "26"
+                - generic [ref=f57e39]: "30"
+                - generic [ref=f57e40]: "42"
+                - generic [ref=f57e41]: "57"
+                - generic [ref=f57e42]: "67"
+                - generic [ref=f57e43]: "74"
+            - radiogroup "Opciones del ejercicio 1" [ref=f57e44]:
+              - radio "Sí, se puede" [ref=f57e45] [cursor=pointer]
+              - radio "No, hay que ir uno por uno" [ref=f57e46] [cursor=pointer]
+          - listitem [ref=f57e47]:
+            - paragraph [ref=f57e48]: 2. Revisiones a la mitad
+            - generic [ref=f57e49]:
+              - paragraph [ref=f57e50]: Buscas el 80 en esta lista ordenada partiendo a la mitad. Cada vez miras el de en medio de lo que queda (si hay dos en medio, el de la izquierda). ¿Cuántos números revisas?
+              - generic [ref=f57e51]:
+                - generic [ref=f57e52]: "2"
+                - generic [ref=f57e53]: "7"
+                - generic [ref=f57e54]: "28"
+                - generic [ref=f57e55]: "38"
+                - generic [ref=f57e56]: "63"
+                - generic [ref=f57e57]: "67"
+                - generic [ref=f57e58]: "80"
+                - generic [ref=f57e59]: "81"
+            - textbox "Respuesta del ejercicio 2" [ref=f57e62]:
+              - /placeholder: ""
+          - listitem [ref=f57e63]:
+            - paragraph [ref=f57e64]: 3. Revisiones a la mitad
+            - generic [ref=f57e65]:
+              - paragraph [ref=f57e66]: Buscas el 8 en esta lista ordenada partiendo a la mitad. Cada vez miras el de en medio de lo que queda (si hay dos en medio, el de la izquierda). ¿Cuántos números revisas?
+              - generic [ref=f57e67]:
+                - generic [ref=f57e68]: "3"
+                - generic [ref=f57e69]: "8"
+                - generic [ref=f57e70]: "15"
+                - generic [ref=f57e71]: "27"
+                - generic [ref=f57e72]: "33"
+                - generic [ref=f57e73]: "34"
+                - generic [ref=f57e74]: "48"
+                - generic [ref=f57e75]: "52"
+                - generic [ref=f57e76]: "69"
+                - generic [ref=f57e77]: "90"
+            - textbox "Respuesta del ejercicio 3" [ref=f57e80]:
+              - /placeholder: ""
+          - listitem [ref=f57e81]:
+            - paragraph [ref=f57e82]: 4. Uno por uno
+            - generic [ref=f57e83]:
+              - paragraph [ref=f57e84]: La lista está desordenada. Buscas el 46 revisando uno por uno desde el principio. ¿Cuántos números revisas hasta saber dónde está?
+              - generic [ref=f57e85]:
+                - generic [ref=f57e86]: "28"
+                - generic [ref=f57e87]: "26"
+                - generic [ref=f57e88]: "17"
+                - generic [ref=f57e89]: "9"
+                - generic [ref=f57e90]: "10"
+                - generic [ref=f57e91]: "46"
+                - generic [ref=f57e92]: "7"
+                - generic [ref=f57e93]: "31"
+            - textbox "Respuesta del ejercicio 4" [ref=f57e96]:
+              - /placeholder: ""
+          - listitem [ref=f57e97]:
+            - paragraph [ref=f57e98]: 5. La siguiente pregunta
+            - generic [ref=f57e99]:
+              - paragraph [ref=f57e100]: Alguien pensó un número del 1 al 100. Siempre se pregunta “¿es mayor que M?”, donde M es la mitad de lo que queda (si no es exacta, se redondea hacia abajo). ¿Cuál es el número M de la siguiente pregunta?
+              - generic [ref=f57e101]:
+                - generic [ref=f57e102]: Preguntas que ya se hicieron
+                - list [ref=f57e103]:
+                  - listitem [ref=f57e104]: ¿Es mayor que 50? No.
+            - radiogroup "Opciones del ejercicio 5" [ref=f57e105]:
+              - radio "25" [ref=f57e106] [cursor=pointer]
+              - radio "24" [ref=f57e107] [cursor=pointer]
+              - radio "50" [ref=f57e108] [cursor=pointer]
+              - radio "26" [ref=f57e109] [cursor=pointer]
+          - listitem [ref=f57e110]:
+            - paragraph [ref=f57e111]: 6. Uno por uno
+            - generic [ref=f57e112]:
+              - paragraph [ref=f57e113]: La lista está desordenada. Buscas el 33 revisando uno por uno desde el principio. ¿Cuántos números revisas hasta saber dónde está?
+              - generic [ref=f57e114]:
+                - generic [ref=f57e115]: "30"
+                - generic [ref=f57e116]: "21"
+                - generic [ref=f57e117]: "17"
+                - generic [ref=f57e118]: "32"
+                - generic [ref=f57e119]: "55"
+                - generic [ref=f57e120]: "33"
+                - generic [ref=f57e121]: "2"
+                - generic [ref=f57e122]: "58"
+            - textbox "Respuesta del ejercicio 6" [ref=f57e125]:
+              - /placeholder: ""
+          - listitem [ref=f57e126]:
+            - paragraph [ref=f57e127]: 7. La siguiente pregunta
+            - generic [ref=f57e128]:
+              - paragraph [ref=f57e129]: Alguien pensó un número del 1 al 64. Siempre se pregunta “¿es mayor que M?”, donde M es la mitad de lo que queda (si no es exacta, se redondea hacia abajo). ¿Cuál es el número M de la siguiente pregunta?
+              - generic [ref=f57e130]:
+                - generic [ref=f57e131]: Preguntas que ya se hicieron
+                - list [ref=f57e132]:
+                  - listitem [ref=f57e133]: ¿Es mayor que 32? No.
+                  - listitem [ref=f57e134]: ¿Es mayor que 16? Sí.
+            - radiogroup "Opciones del ejercicio 7" [ref=f57e135]:
+              - radio "25" [ref=f57e136] [cursor=pointer]
+              - radio "24" [ref=f57e137] [cursor=pointer]
+              - radio "23" [ref=f57e138] [cursor=pointer]
+              - radio "32" [ref=f57e139] [cursor=pointer]
+          - listitem [ref=f57e140]:
+            - paragraph [ref=f57e141]: 8. ¿Se puede a la mitad?
+            - generic [ref=f57e142]:
+              - paragraph [ref=f57e143]: Quieres buscar el 56 en esta lista. ¿Puedes buscarlo partiendo a la mitad (mirar el de en medio y descartar una mitad)?
+              - generic [ref=f57e144]:
+                - generic [ref=f57e145]: "1"
+                - generic [ref=f57e146]: "4"
+                - generic [ref=f57e147]: "14"
+                - generic [ref=f57e148]: "16"
+                - generic [ref=f57e149]: "28"
+                - generic [ref=f57e150]: "32"
+                - generic [ref=f57e151]: "56"
+                - generic [ref=f57e152]: "65"
+                - generic [ref=f57e153]: "77"
+            - radiogroup "Opciones del ejercicio 8" [ref=f57e154]:
+              - radio "Sí, se puede" [ref=f57e155] [cursor=pointer]
+              - radio "No, hay que ir uno por uno" [ref=f57e156] [cursor=pointer]
+          - listitem [ref=f57e157]:
+            - paragraph [ref=f57e158]: 9. Máximo de preguntas
+            - paragraph [ref=f57e160]: Alguien pensó un número del 1 al 128. Preguntas “¿es mayor que…?” partiendo siempre a la mitad. ¿Cuántas preguntas necesitas, como máximo, para estar seguro del número?
+            - textbox "Respuesta del ejercicio 9" [ref=f57e163]:
+              - /placeholder: ""
+          - listitem [ref=f57e164]:
+            - paragraph [ref=f57e165]: 10. Máximo de preguntas
+            - paragraph [ref=f57e167]: Alguien pensó un número del 1 al 200. Preguntas “¿es mayor que…?” partiendo siempre a la mitad. ¿Cuántas preguntas necesitas, como máximo, para estar seguro del número?
+            - textbox "Respuesta del ejercicio 10" [ref=f57e170]:
+              - /placeholder: ""
+        - generic [ref=f57e171]:
+          - button "Enviar" [ref=f57e173] [cursor=pointer]
+          - paragraph [ref=f57e174]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f57e175]:
+    - generic [ref=f57e176]:
+      - paragraph [ref=f57e177]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f57e178]:
+        - link "Aviso de privacidad" [ref=f57e179] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f57e180] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

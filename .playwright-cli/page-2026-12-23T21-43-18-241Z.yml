@@ -1,0 +1,401 @@
+- generic [ref=f65e3]:
+  - banner [ref=f65e4]:
+    - generic [ref=f65e5]:
+      - link [ref=f65e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f65e7]
+        - generic [ref=f65e8]:
+          - paragraph [ref=f65e9]: HALL
+          - paragraph [ref=f65e10]: Campus
+      - navigation [ref=f65e11]:
+        - link "Cursos" [ref=f65e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f65e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f65e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f65e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f65e16]:
+    - generic [ref=f65e17]:
+      - paragraph [ref=f65e18]: Prueba del motor · logica-3-pseudocodigo · lección 06
+      - region "Ejercicios" [ref=f65e19]:
+        - generic [ref=f65e20]:
+          - heading "Ejercicios" [level=2] [ref=f65e21]
+          - paragraph [ref=f65e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f65e23]: 10 de 10
+        - paragraph [ref=f65e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f65e25]:
+          - generic [ref=f65e26]: Modo profe
+          - generic [ref=f65e27]: Semilla 535600
+          - button "Ver respuestas" [ref=f65e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f65e29] [cursor=pointer]
+        - list [ref=f65e30]:
+          - listitem [ref=f65e31]:
+            - paragraph [ref=f65e32]: 1. ¿Qué línea falla?
+            - generic [ref=f65e33]:
+              - paragraph [ref=f65e34]: Este algoritmo tiene un error. ¿En qué línea está? (escribe el número)
+              - generic [ref=f65e35]:
+                - generic [ref=f65e36]:
+                  - generic [ref=f65e37]: "1"
+                  - generic [ref=f65e38]: Algoritmo Tabla
+                - generic [ref=f65e39]:
+                  - generic [ref=f65e40]: "2"
+                  - generic [ref=f65e41]: Leer n
+                - generic [ref=f65e42]:
+                  - generic [ref=f65e43]: "3"
+                  - text: s <- 0
+                - generic [ref=f65e44]:
+                  - generic [ref=f65e45]: "4"
+                  - generic [ref=f65e46]: Para i <- 2 Hasta 5 Hacer
+                - generic [ref=f65e47]:
+                  - generic [ref=f65e48]: "5"
+                  - generic [ref=f65e49]: Escribir n * i
+                - generic [ref=f65e50]:
+                  - generic [ref=f65e51]: "6"
+                  - text: s <- s + n * i
+                - generic [ref=f65e52]:
+                  - generic [ref=f65e53]: "7"
+                  - generic [ref=f65e54]: FinPara
+                - generic [ref=f65e55]:
+                  - generic [ref=f65e56]: "8"
+                  - generic [ref=f65e57]: Escribir s
+                - generic [ref=f65e58]:
+                  - generic [ref=f65e59]: "9"
+                  - generic [ref=f65e60]: FinAlgoritmo
+              - generic [ref=f65e61]:
+                - generic [ref=f65e62]: Debería escribir el resultado de multiplicar n por 1, 2, 3, 4 y 5, y al final la suma de esos resultados.
+                - generic [ref=f65e63]: "Datos: 2"
+                - generic [ref=f65e64]: "Debería escribir: 2 · 4 · 6 · 8 · 10 · 30"
+                - generic [ref=f65e65]: "Escribe: 4 · 6 · 8 · 10 · 28"
+            - textbox "Respuesta del ejercicio 1" [ref=f65e68]:
+              - /placeholder: ""
+          - listitem [ref=f65e69]:
+            - paragraph [ref=f65e70]: 2. ¿Cuál arreglo?
+            - generic [ref=f65e71]:
+              - paragraph [ref=f65e72]: El error está en la línea 7. ¿Con cuál línea queda bien?
+              - generic [ref=f65e73]:
+                - generic [ref=f65e74]:
+                  - generic [ref=f65e75]: "1"
+                  - generic [ref=f65e76]: Algoritmo Total
+                - generic [ref=f65e77]:
+                  - generic [ref=f65e78]: "2"
+                  - generic [ref=f65e79]: Dimension d[5]
+                - generic [ref=f65e80]:
+                  - generic [ref=f65e81]: "3"
+                  - generic [ref=f65e82]: Para i <- 1 Hasta 5 Hacer
+                - generic [ref=f65e83]:
+                  - generic [ref=f65e84]: "4"
+                  - generic [ref=f65e85]: Leer d[i]
+                - generic [ref=f65e86]:
+                  - generic [ref=f65e87]: "5"
+                  - generic [ref=f65e88]: FinPara
+                - generic [ref=f65e89]:
+                  - generic [ref=f65e90]: "6"
+                  - text: total <- 0
+                - generic [ref=f65e91]:
+                  - generic [ref=f65e92]: "7"
+                  - generic [ref=f65e93]: Para i <- 2 Hasta 5 Hacer
+                - generic [ref=f65e94]:
+                  - generic [ref=f65e95]: "8"
+                  - text: total <- total + d[i]
+                - generic [ref=f65e96]:
+                  - generic [ref=f65e97]: "9"
+                  - generic [ref=f65e98]: FinPara
+                - generic [ref=f65e99]:
+                  - generic [ref=f65e100]: "10"
+                  - generic [ref=f65e101]: Escribir total
+                - generic [ref=f65e102]:
+                  - generic [ref=f65e103]: "11"
+                  - generic [ref=f65e104]: FinAlgoritmo
+              - generic [ref=f65e105]:
+                - generic [ref=f65e106]: Debería sumar los 5 datos.
+                - generic [ref=f65e107]: "Datos: 9, 20, 19, 4, 7"
+                - generic [ref=f65e108]: "Debería escribir: 59"
+                - generic [ref=f65e109]: "Escribe: 50"
+            - radiogroup "Opciones del ejercicio 2" [ref=f65e110]:
+              - radio [ref=f65e111] [cursor=pointer]:
+                - code [ref=f65e113]: Para i <- 1 Hasta 5 Hacer
+              - radio [ref=f65e114] [cursor=pointer]:
+                - code [ref=f65e116]: Para i <- 3 Hasta 5 Hacer
+              - radio [ref=f65e117] [cursor=pointer]:
+                - code [ref=f65e119]: Para i <- 2 Hasta 4 Hacer
+              - radio [ref=f65e120] [cursor=pointer]:
+                - code [ref=f65e122]: Para i <- 1 Hasta 4 Hacer
+          - listitem [ref=f65e123]:
+            - paragraph [ref=f65e124]: 3. ¿Cuál arreglo?
+            - generic [ref=f65e125]:
+              - paragraph [ref=f65e126]: El error está en la línea 4. ¿Con cuál línea queda bien?
+              - generic [ref=f65e127]:
+                - generic [ref=f65e128]:
+                  - generic [ref=f65e129]: "1"
+                  - generic [ref=f65e130]: Algoritmo Promedio
+                - generic [ref=f65e131]:
+                  - generic [ref=f65e132]: "2"
+                  - generic [ref=f65e133]: Leer a
+                - generic [ref=f65e134]:
+                  - generic [ref=f65e135]: "3"
+                  - generic [ref=f65e136]: Leer b
+                - generic [ref=f65e137]:
+                  - generic [ref=f65e138]: "4"
+                  - text: prom <- a + b / 2
+                - generic [ref=f65e139]:
+                  - generic [ref=f65e140]: "5"
+                  - generic [ref=f65e141]: Escribir prom
+                - generic [ref=f65e142]:
+                  - generic [ref=f65e143]: "6"
+                  - generic [ref=f65e144]: FinAlgoritmo
+              - generic [ref=f65e145]:
+                - generic [ref=f65e146]: Debería sacar el promedio de dos números.
+                - generic [ref=f65e147]: "Datos: 18, 10"
+                - generic [ref=f65e148]: "Debería escribir: 14"
+                - generic [ref=f65e149]: "Escribe: 23"
+            - radiogroup "Opciones del ejercicio 3" [ref=f65e150]:
+              - radio [ref=f65e151] [cursor=pointer]:
+                - code [ref=f65e153]: prom <- (a - b) / 2
+              - radio [ref=f65e154] [cursor=pointer]:
+                - code [ref=f65e156]: prom <- a - b / 2
+              - radio [ref=f65e157] [cursor=pointer]:
+                - code [ref=f65e159]: prom <- (a + b) / 3
+              - radio [ref=f65e160] [cursor=pointer]:
+                - code [ref=f65e162]: prom <- (a + b) / 2
+          - listitem [ref=f65e163]:
+            - paragraph [ref=f65e164]: 4. ¿Qué línea falla?
+            - generic [ref=f65e165]:
+              - paragraph [ref=f65e166]: Este algoritmo tiene un error. ¿En qué línea está? (escribe el número)
+              - generic [ref=f65e167]:
+                - generic [ref=f65e168]:
+                  - generic [ref=f65e169]: "1"
+                  - generic [ref=f65e170]: Algoritmo Total
+                - generic [ref=f65e171]:
+                  - generic [ref=f65e172]: "2"
+                  - generic [ref=f65e173]: Dimension d[5]
+                - generic [ref=f65e174]:
+                  - generic [ref=f65e175]: "3"
+                  - generic [ref=f65e176]: Para i <- 1 Hasta 5 Hacer
+                - generic [ref=f65e177]:
+                  - generic [ref=f65e178]: "4"
+                  - generic [ref=f65e179]: Leer d[i]
+                - generic [ref=f65e180]:
+                  - generic [ref=f65e181]: "5"
+                  - generic [ref=f65e182]: FinPara
+                - generic [ref=f65e183]:
+                  - generic [ref=f65e184]: "6"
+                  - text: total <- 0
+                - generic [ref=f65e185]:
+                  - generic [ref=f65e186]: "7"
+                  - generic [ref=f65e187]: Para i <- 1 Hasta 5 Hacer
+                - generic [ref=f65e188]:
+                  - generic [ref=f65e189]: "8"
+                  - text: total <- total - d[i]
+                - generic [ref=f65e190]:
+                  - generic [ref=f65e191]: "9"
+                  - generic [ref=f65e192]: FinPara
+                - generic [ref=f65e193]:
+                  - generic [ref=f65e194]: "10"
+                  - generic [ref=f65e195]: Escribir total
+                - generic [ref=f65e196]:
+                  - generic [ref=f65e197]: "11"
+                  - generic [ref=f65e198]: FinAlgoritmo
+              - generic [ref=f65e199]:
+                - generic [ref=f65e200]: Debería sumar los 5 datos.
+                - generic [ref=f65e201]: "Datos: 16, 9, 13, 17, 6"
+                - generic [ref=f65e202]: "Debería escribir: 61"
+                - generic [ref=f65e203]: "Escribe: -61"
+            - textbox "Respuesta del ejercicio 4" [ref=f65e206]:
+              - /placeholder: ""
+          - listitem [ref=f65e207]:
+            - paragraph [ref=f65e208]: 5. Subalgoritmos
+            - generic [ref=f65e209]:
+              - paragraph [ref=f65e210]: La persona escribe 7 y luego 11. ¿Qué escribe el algoritmo?
+              - generic [ref=f65e211]:
+                - generic [ref=f65e212]: SubAlgoritmo r <- Doble(x)
+                - generic [ref=f65e214]: r <- x * 2
+                - generic [ref=f65e215]: FinSubAlgoritmo
+                - generic [ref=f65e218]: Algoritmo Principal
+                - generic [ref=f65e220]: Leer x
+                - generic [ref=f65e222]: Leer y
+                - generic [ref=f65e224]: Escribir Doble(x)
+                - generic [ref=f65e226]: FinAlgoritmo
+              - paragraph [ref=f65e228]:
+                - generic [ref=f65e229]: x
+                - text: = 7,
+                - generic [ref=f65e230]: "y"
+                - text: = 11
+            - radiogroup "Opciones del ejercicio 5" [ref=f65e231]:
+              - radio "28" [ref=f65e232] [cursor=pointer]
+              - radio "14" [ref=f65e233] [cursor=pointer]
+              - radio "15" [ref=f65e234] [cursor=pointer]
+              - radio "18" [ref=f65e235] [cursor=pointer]
+          - listitem [ref=f65e236]:
+            - paragraph [ref=f65e237]: 6. Subalgoritmos
+            - generic [ref=f65e238]:
+              - paragraph [ref=f65e239]: La persona escribe 3 y luego 5. ¿Qué escribe el algoritmo?
+              - generic [ref=f65e240]:
+                - generic [ref=f65e241]: SubAlgoritmo r <- Doble(x)
+                - generic [ref=f65e243]: r <- x * 2
+                - generic [ref=f65e244]: FinSubAlgoritmo
+                - generic [ref=f65e247]: Algoritmo Principal
+                - generic [ref=f65e249]: Leer x
+                - generic [ref=f65e251]: Leer y
+                - generic [ref=f65e253]: Escribir Doble(x)
+                - generic [ref=f65e255]: FinAlgoritmo
+              - paragraph [ref=f65e257]:
+                - generic [ref=f65e258]: x
+                - text: = 3,
+                - generic [ref=f65e259]: "y"
+                - text: = 5
+            - radiogroup "Opciones del ejercicio 6" [ref=f65e260]:
+              - radio "6" [ref=f65e261] [cursor=pointer]
+              - radio "7" [ref=f65e262] [cursor=pointer]
+              - radio "5" [ref=f65e263] [cursor=pointer]
+              - radio "8" [ref=f65e264] [cursor=pointer]
+          - listitem [ref=f65e265]:
+            - paragraph [ref=f65e266]: 7. Subalgoritmos
+            - generic [ref=f65e267]:
+              - paragraph [ref=f65e268]: La persona escribe 11 y luego 4. ¿Qué escribe el algoritmo?
+              - generic [ref=f65e269]:
+                - generic [ref=f65e270]: SubAlgoritmo m <- Mayor(a, b)
+                - generic [ref=f65e272]: Si a > b Entonces
+                - generic [ref=f65e274]: m <- a
+                - generic [ref=f65e275]: SiNo
+                - generic [ref=f65e277]: m <- b
+                - generic [ref=f65e278]: FinSi
+                - generic [ref=f65e280]: FinSubAlgoritmo
+                - generic [ref=f65e283]: Algoritmo Principal
+                - generic [ref=f65e285]: Leer x
+                - generic [ref=f65e287]: Leer y
+                - generic [ref=f65e289]: Escribir Mayor(x, y)
+                - generic [ref=f65e291]: FinAlgoritmo
+              - paragraph [ref=f65e293]:
+                - generic [ref=f65e294]: x
+                - text: = 11,
+                - generic [ref=f65e295]: "y"
+                - text: = 4
+            - radiogroup "Opciones del ejercicio 7" [ref=f65e296]:
+              - radio "15" [ref=f65e297] [cursor=pointer]
+              - radio "12" [ref=f65e298] [cursor=pointer]
+              - radio "11" [ref=f65e299] [cursor=pointer]
+              - radio "22" [ref=f65e300] [cursor=pointer]
+          - listitem [ref=f65e301]:
+            - paragraph [ref=f65e302]: 8. ¿Qué le falta?
+            - generic [ref=f65e303]:
+              - paragraph [ref=f65e304]: A este algoritmo le falta una línea para cerrar un bloque. ¿Cuál?
+              - generic [ref=f65e305]:
+                - generic [ref=f65e306]: Algoritmo Aprobados
+                - generic [ref=f65e308]: Dimension d[5]
+                - generic [ref=f65e310]: Para i <- 1 Hasta 5 Hacer
+                - generic [ref=f65e312]: Leer d[i]
+                - generic [ref=f65e314]: cuenta <- 0
+                - generic [ref=f65e315]: Para i <- 1 Hasta 5 Hacer
+                - generic [ref=f65e317]: Si d[i] >= 6 Entonces
+                - generic [ref=f65e319]: cuenta <- cuenta + 1
+                - generic [ref=f65e320]: FinSi
+                - generic [ref=f65e322]: FinPara
+                - generic [ref=f65e324]: Escribir cuenta
+                - generic [ref=f65e326]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 8" [ref=f65e328]:
+              - radio "FinAlgoritmo" [ref=f65e329] [cursor=pointer]
+              - radio "FinPara" [ref=f65e330] [cursor=pointer]
+              - radio "FinSi" [ref=f65e331] [cursor=pointer]
+              - radio "FinMientras" [ref=f65e332] [cursor=pointer]
+          - listitem [ref=f65e333]:
+            - paragraph [ref=f65e334]: 9. ¿Cuál arreglo?
+            - generic [ref=f65e335]:
+              - paragraph [ref=f65e336]: El error está en la línea 4. ¿Con cuál línea queda bien?
+              - generic [ref=f65e337]:
+                - generic [ref=f65e338]:
+                  - generic [ref=f65e339]: "1"
+                  - generic [ref=f65e340]: Algoritmo Promedio
+                - generic [ref=f65e341]:
+                  - generic [ref=f65e342]: "2"
+                  - generic [ref=f65e343]: Leer a
+                - generic [ref=f65e344]:
+                  - generic [ref=f65e345]: "3"
+                  - generic [ref=f65e346]: Leer b
+                - generic [ref=f65e347]:
+                  - generic [ref=f65e348]: "4"
+                  - text: prom <- (a - b) / 2
+                - generic [ref=f65e349]:
+                  - generic [ref=f65e350]: "5"
+                  - generic [ref=f65e351]: Escribir prom
+                - generic [ref=f65e352]:
+                  - generic [ref=f65e353]: "6"
+                  - generic [ref=f65e354]: FinAlgoritmo
+              - generic [ref=f65e355]:
+                - generic [ref=f65e356]: Debería sacar el promedio de dos números.
+                - generic [ref=f65e357]: "Datos: 10, 36"
+                - generic [ref=f65e358]: "Debería escribir: 23"
+                - generic [ref=f65e359]: "Escribe: -13"
+            - radiogroup "Opciones del ejercicio 9" [ref=f65e360]:
+              - radio [ref=f65e361] [cursor=pointer]:
+                - code [ref=f65e363]: prom <- (a + b) / 3
+              - radio [ref=f65e364] [cursor=pointer]:
+                - code [ref=f65e366]: prom <- (a + b) / 2
+              - radio [ref=f65e367] [cursor=pointer]:
+                - code [ref=f65e369]: prom <- a + b / 2
+              - radio [ref=f65e370] [cursor=pointer]:
+                - code [ref=f65e372]: prom <- (a - b) / 3
+          - listitem [ref=f65e373]:
+            - paragraph [ref=f65e374]: 10. ¿Qué línea falla?
+            - generic [ref=f65e375]:
+              - paragraph [ref=f65e376]: Este algoritmo tiene un error. ¿En qué línea está? (escribe el número)
+              - generic [ref=f65e377]:
+                - generic [ref=f65e378]:
+                  - generic [ref=f65e379]: "1"
+                  - generic [ref=f65e380]: Algoritmo Aprobados
+                - generic [ref=f65e381]:
+                  - generic [ref=f65e382]: "2"
+                  - generic [ref=f65e383]: Dimension d[5]
+                - generic [ref=f65e384]:
+                  - generic [ref=f65e385]: "3"
+                  - generic [ref=f65e386]: Para i <- 1 Hasta 5 Hacer
+                - generic [ref=f65e387]:
+                  - generic [ref=f65e388]: "4"
+                  - generic [ref=f65e389]: Leer d[i]
+                - generic [ref=f65e390]:
+                  - generic [ref=f65e391]: "5"
+                  - generic [ref=f65e392]: FinPara
+                - generic [ref=f65e393]:
+                  - generic [ref=f65e394]: "6"
+                  - text: cuenta <- 0
+                - generic [ref=f65e395]:
+                  - generic [ref=f65e396]: "7"
+                  - generic [ref=f65e397]: Para i <- 1 Hasta 5 Hacer
+                - generic [ref=f65e398]:
+                  - generic [ref=f65e399]: "8"
+                  - generic [ref=f65e400]: Si d[i] > 6 Entonces
+                - generic [ref=f65e401]:
+                  - generic [ref=f65e402]: "9"
+                  - text: cuenta <- cuenta + 1
+                - generic [ref=f65e403]:
+                  - generic [ref=f65e404]: "10"
+                  - generic [ref=f65e405]: FinSi
+                - generic [ref=f65e406]:
+                  - generic [ref=f65e407]: "11"
+                  - generic [ref=f65e408]: FinPara
+                - generic [ref=f65e409]:
+                  - generic [ref=f65e410]: "12"
+                  - generic [ref=f65e411]: Escribir cuenta
+                - generic [ref=f65e412]:
+                  - generic [ref=f65e413]: "13"
+                  - generic [ref=f65e414]: FinAlgoritmo
+              - generic [ref=f65e415]:
+                - generic [ref=f65e416]: Debería contar cuántas calificaciones son de 6 o más.
+                - generic [ref=f65e417]: "Datos: 9, 8, 3, 6, 5"
+                - generic [ref=f65e418]: "Debería escribir: 3"
+                - generic [ref=f65e419]: "Escribe: 2"
+            - textbox "Respuesta del ejercicio 10" [ref=f65e422]:
+              - /placeholder: ""
+        - generic [ref=f65e423]:
+          - button "Enviar" [ref=f65e425] [cursor=pointer]
+          - paragraph [ref=f65e426]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f65e427]:
+    - generic [ref=f65e428]:
+      - paragraph [ref=f65e429]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f65e430]:
+        - link "Aviso de privacidad" [ref=f65e431] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f65e432] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

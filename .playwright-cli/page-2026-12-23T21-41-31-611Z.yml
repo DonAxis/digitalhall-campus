@@ -1,0 +1,120 @@
+- generic [ref=f47e3]:
+  - banner [ref=f47e4]:
+    - generic [ref=f47e5]:
+      - link [ref=f47e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f47e7]
+        - generic [ref=f47e8]:
+          - paragraph [ref=f47e9]: HALL
+          - paragraph [ref=f47e10]: Campus
+      - navigation [ref=f47e11]:
+        - link "Cursos" [ref=f47e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f47e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f47e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f47e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f47e16]:
+    - generic [ref=f47e17]:
+      - paragraph [ref=f47e18]: Prueba del motor · ponle-precio · lección 05
+      - region "Ejercicios" [ref=f47e19]:
+        - heading "Ejercicios" [level=2] [ref=f47e21]
+        - paragraph [ref=f47e22]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f47e23]:
+          - generic [ref=f47e24]: Modo profe
+          - generic [ref=f47e25]: Semilla 987969
+          - button "Ver respuestas" [ref=f47e26] [cursor=pointer]
+          - button "Otra semilla" [ref=f47e27] [cursor=pointer]
+        - generic [ref=f47e28]: Puedes usar calculadora, pero estima antes cuánto debe dar. Escribe las cantidades con punto decimal (por ejemplo, 12.50); el signo $ es opcional.
+        - list [ref=f47e29]:
+          - listitem [ref=f47e30]:
+            - paragraph [ref=f47e31]: 1. Porcentajes
+            - paragraph [ref=f47e33]: "Mentalmente: ¿cuánto es el 10 % de $410?"
+            - generic [ref=f47e35]:
+              - generic [ref=f47e36]: $
+              - textbox "Respuesta del ejercicio 1" [ref=f47e37]:
+                - /placeholder: ""
+          - listitem [ref=f47e38]:
+            - paragraph [ref=f47e39]: 2. Porcentajes
+            - paragraph [ref=f47e41]: "Mentalmente: ¿cuánto es el 50 % de $50?"
+            - generic [ref=f47e43]:
+              - generic [ref=f47e44]: $
+              - textbox "Respuesta del ejercicio 2" [ref=f47e45]:
+                - /placeholder: ""
+          - listitem [ref=f47e46]:
+            - paragraph [ref=f47e47]: 3. Sobreprecio
+            - paragraph [ref=f47e49]: Una pieza te cuesta $165 y le sumas 100 % del costo. ¿A cuánto la vendes?
+            - generic [ref=f47e51]:
+              - generic [ref=f47e52]: $
+              - textbox "Respuesta del ejercicio 3" [ref=f47e53]:
+                - /placeholder: ""
+          - listitem [ref=f47e54]:
+            - paragraph [ref=f47e55]: 4. Margen
+            - paragraph [ref=f47e57]: Una pieza te cuesta $75 y la vendes en $200. ¿Qué margen tienes? (en %, con un decimal)
+            - generic [ref=f47e59]:
+              - textbox "Respuesta del ejercicio 4" [ref=f47e60]:
+                - /placeholder: ""
+              - generic [ref=f47e61]: "%"
+          - listitem [ref=f47e62]:
+            - paragraph [ref=f47e63]: 5. Precio desde el margen
+            - paragraph [ref=f47e65]: Te cuesta $453 y quieres un margen de 25 %. ¿En cuánto la vendes?
+            - generic [ref=f47e67]:
+              - generic [ref=f47e68]: $
+              - textbox "Respuesta del ejercicio 5" [ref=f47e69]:
+                - /placeholder: ""
+          - listitem [ref=f47e70]:
+            - paragraph [ref=f47e71]: 6. Precio con comisión
+            - paragraph [ref=f47e73]: Te cuesta $70, quieres 40 % de margen y pagas 4 % de comisión. ¿A cuánto la vendes? Redondea hacia arriba al peso.
+            - generic [ref=f47e75]:
+              - generic [ref=f47e76]: $
+              - textbox "Respuesta del ejercicio 6" [ref=f47e77]:
+                - /placeholder: ""
+          - listitem [ref=f47e78]:
+            - paragraph [ref=f47e79]: 7. Margen contra sobreprecio
+            - paragraph [ref=f47e81]: Le sumas 200 % al costo. ¿Qué parte del precio te queda como margen?
+            - radiogroup "Opciones del ejercicio 7" [ref=f47e82]:
+              - radio "20 %" [ref=f47e83] [cursor=pointer]
+              - radio "66.7 %" [ref=f47e84] [cursor=pointer]
+              - radio "200 %" [ref=f47e85] [cursor=pointer]
+              - radio "33.3 %" [ref=f47e86] [cursor=pointer]
+          - listitem [ref=f47e87]:
+            - paragraph [ref=f47e88]: 8. Minutos a horas · repaso de la lección 3
+            - paragraph [ref=f47e90]: ¿Cuántas horas son 1 h 15 min? Escríbelo con decimales (redondea a centésimos).
+            - generic [ref=f47e92]:
+              - textbox "Respuesta del ejercicio 8" [ref=f47e93]:
+                - /placeholder: ""
+              - generic [ref=f47e94]: h
+          - listitem [ref=f47e95]:
+            - paragraph [ref=f47e96]: 9. Las que salen mal · repaso de la lección 2
+            - paragraph [ref=f47e98]: Un lote de 35 bolsas de tela lleva $19 de material por pieza. 4 salen mal y no se venden. ¿Cuánto cuesta el material de cada pieza buena?
+            - generic [ref=f47e100]:
+              - generic [ref=f47e101]: $
+              - textbox "Respuesta del ejercicio 9" [ref=f47e102]:
+                - /placeholder: ""
+          - listitem [ref=f47e103]:
+            - paragraph [ref=f47e104]: "10. Caso: los tamales de Lupita"
+            - paragraph [ref=f47e106]: A Lupita (caso inventado) cada tamal le cuesta $12 en total y quiere 35 % de margen. Cobra en efectivo, sin comisión.
+            - generic [ref=f47e107]:
+              - generic [ref=f47e108]:
+                - generic [ref=f47e109]: Precio (redondeado hacia arriba al peso)
+                - generic [ref=f47e110]: $
+                - textbox "Precio (redondeado hacia arriba al peso), ejercicio 10" [ref=f47e111]:
+                  - /placeholder: ""
+              - generic [ref=f47e112]:
+                - generic [ref=f47e113]: Ganancia por tamal a ese precio
+                - generic [ref=f47e114]: $
+                - textbox "Ganancia por tamal a ese precio, ejercicio 10" [ref=f47e115]:
+                  - /placeholder: ""
+        - generic [ref=f47e116]:
+          - button "Enviar" [ref=f47e118] [cursor=pointer]
+          - paragraph [ref=f47e119]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f47e120]:
+    - generic [ref=f47e121]:
+      - paragraph [ref=f47e122]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f47e123]:
+        - link "Aviso de privacidad" [ref=f47e124] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f47e125] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

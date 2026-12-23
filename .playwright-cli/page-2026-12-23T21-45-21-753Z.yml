@@ -1,0 +1,105 @@
+- generic [ref=f94e3]:
+  - banner [ref=f94e4]:
+    - generic [ref=f94e5]:
+      - link [ref=f94e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f94e7]
+        - generic [ref=f94e8]:
+          - paragraph [ref=f94e9]: HALL
+          - paragraph [ref=f94e10]: Campus
+      - navigation [ref=f94e11]:
+        - link "Cursos" [ref=f94e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f94e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f94e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f94e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f94e16]:
+    - generic [ref=f94e17]:
+      - paragraph [ref=f94e18]: Prueba del motor · matematicas-4-algebra-basica · lección 05
+      - region "Ejercicios" [ref=f94e19]:
+        - generic [ref=f94e20]:
+          - heading "Ejercicios" [level=2] [ref=f94e21]
+          - paragraph [ref=f94e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f94e23]: 7 de 10
+        - paragraph [ref=f94e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f94e25]:
+          - generic [ref=f94e26]: Modo profe
+          - generic [ref=f94e27]: Semilla 961783
+          - button "Ver respuestas" [ref=f94e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f94e29] [cursor=pointer]
+        - list [ref=f94e30]:
+          - listitem [ref=f94e31]:
+            - paragraph [ref=f94e32]: 1. El doble o el triple
+            - paragraph [ref=f94e34]: El triple de un número, más 10, es 31. ¿Qué número es?
+            - textbox "Respuesta del ejercicio 1" [ref=f94e37]:
+              - /placeholder: ""
+          - listitem [ref=f94e38]:
+            - paragraph [ref=f94e39]: 2. El doble o el triple
+            - paragraph [ref=f94e41]: El triple de un número, más 20, es 47. ¿Qué número es?
+            - textbox "Respuesta del ejercicio 2" [ref=f94e44]:
+              - /placeholder: ""
+          - listitem [ref=f94e45]:
+            - paragraph [ref=f94e46]: 3. La mitad
+            - paragraph [ref=f94e48]: La mitad de un número, más 3, es 6. ¿Qué número es?
+            - textbox "Respuesta del ejercicio 3" [ref=f94e51]:
+              - /placeholder: ""
+          - listitem [ref=f94e52]:
+            - paragraph [ref=f94e53]: 4. Más que, menos que
+            - paragraph [ref=f94e55]: Un número disminuido en 8 da 3. ¿Qué número es?
+            - textbox "Respuesta del ejercicio 4" [ref=f94e58]:
+              - /placeholder: ""
+          - listitem [ref=f94e59]:
+            - paragraph [ref=f94e60]: 5. Edades
+            - paragraph [ref=f94e62]: Carmen tiene 6 años más que Raúl. Juntos suman 46. ¿Cuántos años tiene Raúl?
+            - generic [ref=f94e64]:
+              - textbox "Respuesta del ejercicio 5" [ref=f94e65]:
+                - /placeholder: ""
+              - generic [ref=f94e66]: años
+          - listitem [ref=f94e67]:
+            - paragraph [ref=f94e68]: 6. Edades
+            - paragraph [ref=f94e70]: Sofía tiene 9 años más que Diego. Juntos suman 45. ¿Cuántos años tiene Sofía?
+            - generic [ref=f94e72]:
+              - textbox "Respuesta del ejercicio 6" [ref=f94e73]:
+                - /placeholder: ""
+              - generic [ref=f94e74]: años
+          - listitem [ref=f94e75]:
+            - paragraph [ref=f94e76]: 7. Cobro fijo más por unidad
+            - paragraph [ref=f94e78]: En un servicio de paquetería (precios de ejemplo) cobran $60 de cargo fijo y $20 por kilo. Pagaste $140. ¿Cuántos kilos?
+            - generic [ref=f94e80]:
+              - textbox "Respuesta del ejercicio 7" [ref=f94e81]:
+                - /placeholder: ""
+              - generic [ref=f94e82]: kilos
+          - listitem [ref=f94e83]:
+            - paragraph [ref=f94e84]: 8. Problema de la vida real
+            - paragraph [ref=f94e86]: Dos amigos ganan $250 en total. Uno ganó $10 más que el otro. ¿Cuánto ganó el que más ganó?
+            - generic [ref=f94e88]:
+              - generic [ref=f94e89]: $
+              - textbox "Respuesta del ejercicio 8" [ref=f94e90]:
+                - /placeholder: ""
+          - listitem [ref=f94e91]:
+            - paragraph [ref=f94e92]: "9. Repaso: juntar términos (lección 4)"
+            - paragraph [ref=f94e94]: x + x + 15 = 35
+            - generic [ref=f94e96]:
+              - generic [ref=f94e97]: x =
+              - textbox "Respuesta del ejercicio 9" [ref=f94e98]:
+                - /placeholder: ""
+          - listitem [ref=f94e99]:
+            - paragraph [ref=f94e100]: "10. Repaso: porcentajes (Nivel 2)"
+            - paragraph [ref=f94e102]: 10 % de 380 =
+            - textbox "Respuesta del ejercicio 10" [ref=f94e105]:
+              - /placeholder: ""
+        - generic [ref=f94e106]:
+          - button "Enviar" [ref=f94e108] [cursor=pointer]
+          - paragraph [ref=f94e109]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f94e110]:
+    - generic [ref=f94e111]:
+      - paragraph [ref=f94e112]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f94e113]:
+        - link "Aviso de privacidad" [ref=f94e114] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f94e115] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

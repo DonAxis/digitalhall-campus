@@ -1,0 +1,46 @@
+- generic [ref=f12e3]:
+  - banner [ref=f12e4]:
+    - generic [ref=f12e5]:
+      - link [ref=f12e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f12e7]
+        - generic [ref=f12e8]:
+          - paragraph [ref=f12e9]: HALL
+          - paragraph [ref=f12e10]: Campus
+      - navigation [ref=f12e11]:
+        - link "Cursos" [ref=f12e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f12e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f12e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f12e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f12e16]:
+    - generic [ref=f12e17]:
+      - paragraph [ref=f12e18]: Prueba del motor · microverdes · lección 03
+      - region "Ejercicios" [ref=f12e19]:
+        - heading "Ejercicios" [level=2] [ref=f12e21]
+        - generic [ref=f12e22]:
+          - generic [ref=f12e23]: Modo profe
+          - generic [ref=f12e24]: Semilla 264731
+          - button "Ver respuestas" [ref=f12e25] [cursor=pointer]
+          - button "Otra semilla" [ref=f12e26] [cursor=pointer]
+        - generic [ref=f12e27]:
+          - list [ref=f12e28]:
+            - listitem [ref=f12e29]: 10 preguntas, una a la vez. No puedes regresar.
+            - listitem [ref=f12e30]: "Cada pregunta tiene su tiempo: de 35 a 45 segundos. Si se acaba, pasa a la siguiente."
+            - listitem [ref=f12e31]:
+              - text: Para aprobar necesitas
+              - generic [ref=f12e32]: 9 de 10
+              - text: (90 %).
+          - button "Empezar" [ref=f12e33] [cursor=pointer]
+        - paragraph [ref=f12e34]: "Tu mejor calificación se guarda en tu cuenta. Estos ejercicios son práctica: todavía no cuentan para el certificado."
+  - contentinfo [ref=f12e35]:
+    - generic [ref=f12e36]:
+      - paragraph [ref=f12e37]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f12e38]:
+        - link "Aviso de privacidad" [ref=f12e39] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f12e40] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

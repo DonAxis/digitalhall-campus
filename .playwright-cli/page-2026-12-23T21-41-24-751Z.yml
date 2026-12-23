@@ -1,0 +1,127 @@
+- generic [ref=f45e3]:
+  - banner [ref=f45e4]:
+    - generic [ref=f45e5]:
+      - link [ref=f45e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f45e7]
+        - generic [ref=f45e8]:
+          - paragraph [ref=f45e9]: HALL
+          - paragraph [ref=f45e10]: Campus
+      - navigation [ref=f45e11]:
+        - link "Cursos" [ref=f45e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f45e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f45e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f45e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f45e16]:
+    - generic [ref=f45e17]:
+      - paragraph [ref=f45e18]: Prueba del motor · ponle-precio · lección 03
+      - region "Ejercicios" [ref=f45e19]:
+        - heading "Ejercicios" [level=2] [ref=f45e21]
+        - paragraph [ref=f45e22]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f45e23]:
+          - generic [ref=f45e24]: Modo profe
+          - generic [ref=f45e25]: Semilla 911760
+          - button "Ver respuestas" [ref=f45e26] [cursor=pointer]
+          - button "Otra semilla" [ref=f45e27] [cursor=pointer]
+        - generic [ref=f45e28]: Puedes usar calculadora, pero estima antes cuánto debe dar. Escribe las cantidades con punto decimal (por ejemplo, 12.50); el signo $ es opcional.
+        - list [ref=f45e29]:
+          - listitem [ref=f45e30]:
+            - paragraph [ref=f45e31]: 1. Tu hora
+            - paragraph [ref=f45e33]: Quieres ganar $6,000 al mes con tu trabajo y trabajas 100 horas al mes. ¿Cuánto vale tu hora?
+            - generic [ref=f45e35]:
+              - generic [ref=f45e36]: $
+              - textbox "Respuesta del ejercicio 1" [ref=f45e37]:
+                - /placeholder: ""
+          - listitem [ref=f45e38]:
+            - paragraph [ref=f45e39]: 2. Minutos a horas
+            - paragraph [ref=f45e41]: ¿Cuántas horas son 1 h 15 min? Escríbelo con decimales (redondea a centésimos).
+            - generic [ref=f45e43]:
+              - textbox "Respuesta del ejercicio 2" [ref=f45e44]:
+                - /placeholder: ""
+              - generic [ref=f45e45]: h
+          - listitem [ref=f45e46]:
+            - paragraph [ref=f45e47]: 3. Minutos a horas
+            - paragraph [ref=f45e49]: ¿Cuántas horas son 4 h 20 min? Escríbelo con decimales (redondea a centésimos).
+            - generic [ref=f45e51]:
+              - textbox "Respuesta del ejercicio 3" [ref=f45e52]:
+                - /placeholder: ""
+              - generic [ref=f45e53]: h
+          - listitem [ref=f45e54]:
+            - paragraph [ref=f45e55]: 4. Mano de obra por pieza
+            - paragraph [ref=f45e57]: Un lote de 28 bolsas de tela te toma 2 h 45 min, y tu hora vale $60. ¿Cuánta mano de obra lleva cada pieza?
+            - generic [ref=f45e59]:
+              - generic [ref=f45e60]: $
+              - textbox "Respuesta del ejercicio 4" [ref=f45e61]:
+                - /placeholder: ""
+          - listitem [ref=f45e62]:
+            - paragraph [ref=f45e63]: 5. Mano de obra por pieza
+            - paragraph [ref=f45e65]: Un lote de 30 pulseras te toma 3 h, y tu hora vale $100. ¿Cuánta mano de obra lleva cada pieza?
+            - generic [ref=f45e67]:
+              - generic [ref=f45e68]: $
+              - textbox "Respuesta del ejercicio 5" [ref=f45e69]:
+                - /placeholder: ""
+          - listitem [ref=f45e70]:
+            - paragraph [ref=f45e71]: 6. El lote grande rinde más
+            - paragraph [ref=f45e73]: Cada lote tiene 1 h fijas (comprar, limpiar y entregar) y 12 min por pieza. Haces 32 piezas y tu hora vale $100.
+            - generic [ref=f45e74]:
+              - generic [ref=f45e75]:
+                - generic [ref=f45e76]: Horas del lote
+                - textbox "Horas del lote, ejercicio 6" [ref=f45e77]:
+                  - /placeholder: ""
+                - generic [ref=f45e78]: h
+              - generic [ref=f45e79]:
+                - generic [ref=f45e80]: Mano de obra por pieza
+                - generic [ref=f45e81]: $
+                - textbox "Mano de obra por pieza, ejercicio 6" [ref=f45e82]:
+                  - /placeholder: ""
+          - listitem [ref=f45e83]:
+            - paragraph [ref=f45e84]: 7. Encuentra el error
+            - paragraph [ref=f45e86]: "Alguien trabajó 2 h 40 min y calculó: 2.40 h × $120. ¿Qué está mal?"
+            - radiogroup "Opciones del ejercicio 7" [ref=f45e87]:
+              - 'radio "Los minutos se dividen entre 60: son 2.67 h, no 2.40" [ref=f45e88] [cursor=pointer]'
+              - radio "Debió multiplicar los minutos por 60" [ref=f45e89] [cursor=pointer]
+              - radio "Debió sumar la tarifa a las horas" [ref=f45e90] [cursor=pointer]
+              - 'radio "Nada: está bien" [ref=f45e91] [cursor=pointer]'
+          - listitem [ref=f45e92]:
+            - paragraph [ref=f45e93]: 8. Lo que usaste · repaso de la lección 1
+            - paragraph [ref=f45e95]: Compras un cono de 500 m de hilo en $47. Un lote usa 25 m. ¿Cuánto cuesta el hilo del lote?
+            - generic [ref=f45e97]:
+              - generic [ref=f45e98]: $
+              - textbox "Respuesta del ejercicio 8" [ref=f45e99]:
+                - /placeholder: ""
+          - listitem [ref=f45e100]:
+            - paragraph [ref=f45e101]: 9. Las que salen mal · repaso de la lección 2
+            - paragraph [ref=f45e103]: Un lote de 30 playeras estampadas lleva $28 de material por pieza. 4 salen mal y no se venden. ¿Cuánto cuesta el material de cada pieza buena?
+            - generic [ref=f45e105]:
+              - generic [ref=f45e106]: $
+              - textbox "Respuesta del ejercicio 9" [ref=f45e107]:
+                - /placeholder: ""
+          - listitem [ref=f45e108]:
+            - paragraph [ref=f45e109]: "10. Caso: los tamales de Lupita"
+            - paragraph [ref=f45e111]: Para un lote de 80 tamales, Lupita (caso inventado) tarda 1 h 30 min en comprar, 4 h en preparar y 2 h en cocer y vender. Decidió que su hora vale $100.
+            - generic [ref=f45e112]:
+              - generic [ref=f45e113]:
+                - generic [ref=f45e114]: Horas del lote
+                - textbox "Horas del lote, ejercicio 10" [ref=f45e115]:
+                  - /placeholder: ""
+                - generic [ref=f45e116]: h
+              - generic [ref=f45e117]:
+                - generic [ref=f45e118]: Mano de obra por tamal
+                - generic [ref=f45e119]: $
+                - textbox "Mano de obra por tamal, ejercicio 10" [ref=f45e120]:
+                  - /placeholder: ""
+        - generic [ref=f45e121]:
+          - button "Enviar" [ref=f45e123] [cursor=pointer]
+          - paragraph [ref=f45e124]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f45e125]:
+    - generic [ref=f45e126]:
+      - paragraph [ref=f45e127]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f45e128]:
+        - link "Aviso de privacidad" [ref=f45e129] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f45e130] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

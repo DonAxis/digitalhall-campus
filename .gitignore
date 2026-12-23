@@ -7,3 +7,5 @@ dist/
 .DS_Store
 # Sala de avances: contenido de los cursos, nunca al repo público
 avances-build/
+# Ejercicios con respuestas escritas: van a Storage, nunca al repo pÃºblico
+protegido/

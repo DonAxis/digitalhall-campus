@@ -1,0 +1,30 @@
+- generic [ref=f78e3]:
+  - banner [ref=f78e4]:
+    - generic [ref=f78e5]:
+      - link [ref=f78e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f78e7]
+        - generic [ref=f78e8]:
+          - paragraph [ref=f78e9]: HALL
+          - paragraph [ref=f78e10]: Campus
+      - navigation [ref=f78e11]:
+        - link "Cursos" [ref=f78e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f78e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f78e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f78e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f78e16]:
+    - generic [ref=f78e17]:
+      - paragraph [ref=f78e18]: Prueba del motor · matematicas-2-fracciones-decimales-porcentajes · lección 01
+      - paragraph [ref=f78e19]: Cargando los ejercicios…
+  - contentinfo [ref=f78e20]:
+    - generic [ref=f78e21]:
+      - paragraph [ref=f78e22]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f78e23]:
+        - link "Aviso de privacidad" [ref=f78e24] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f78e25] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

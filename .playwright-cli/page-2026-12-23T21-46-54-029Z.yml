@@ -1,0 +1,463 @@
+- generic [ref=f109e3]:
+  - banner [ref=f109e4]:
+    - generic [ref=f109e5]:
+      - link [ref=f109e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f109e7]
+        - generic [ref=f109e8]:
+          - paragraph [ref=f109e9]: HALL
+          - paragraph [ref=f109e10]: Campus
+      - navigation [ref=f109e11]:
+        - link "Cursos" [ref=f109e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f109e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f109e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f109e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f109e16]:
+    - generic [ref=f109e17]:
+      - paragraph [ref=f109e18]: Prueba del motor · logica-3-pseudocodigo · lección 04
+      - region "Ejercicios" [ref=f109e19]:
+        - generic [ref=f109e20]:
+          - heading "Ejercicios" [level=2] [ref=f109e21]
+          - paragraph [ref=f109e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f109e23]: 10 de 10
+        - paragraph [ref=f109e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f109e25]:
+          - generic [ref=f109e26]: Modo profe
+          - generic [ref=f109e27]: Semilla 292950
+          - button "Ver respuestas" [ref=f109e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f109e29] [cursor=pointer]
+        - list [ref=f109e30]:
+          - listitem [ref=f109e31]:
+            - paragraph [ref=f109e32]: 1. ¿Cuántas veces?
+            - generic [ref=f109e33]:
+              - paragraph [ref=f109e34]: ¿Cuántas veces escribe algo en la pantalla?
+              - generic [ref=f109e35]:
+                - generic [ref=f109e36]: Algoritmo Cuenta
+                - generic [ref=f109e38]: n <- 4
+                - generic [ref=f109e39]: Mientras n < 16 Hacer
+                - generic [ref=f109e41]: Escribir n
+                - generic [ref=f109e43]: n <- n + 3
+                - generic [ref=f109e44]: FinMientras
+                - generic [ref=f109e46]: FinAlgoritmo
+            - textbox "Respuesta del ejercicio 1" [ref=f109e50]:
+              - /placeholder: ""
+          - listitem [ref=f109e51]:
+            - paragraph [ref=f109e52]: 2. ¿Cuántas veces?
+            - generic [ref=f109e53]:
+              - paragraph [ref=f109e54]: ¿Cuántas veces escribe algo en la pantalla?
+              - generic [ref=f109e55]:
+                - generic [ref=f109e56]: Algoritmo Cuenta
+                - generic [ref=f109e58]: n <- 1
+                - generic [ref=f109e59]: Mientras n <= 5 Hacer
+                - generic [ref=f109e61]: Escribir n
+                - generic [ref=f109e63]: n <- n + 1
+                - generic [ref=f109e64]: FinMientras
+                - generic [ref=f109e66]: FinAlgoritmo
+            - textbox "Respuesta del ejercicio 2" [ref=f109e70]:
+              - /placeholder: ""
+          - listitem [ref=f109e71]:
+            - paragraph [ref=f109e72]: 3. Elige el diagrama
+            - generic [ref=f109e73]:
+              - paragraph [ref=f109e74]: ¿Cuál diagrama corresponde a este pseudocódigo?
+              - generic [ref=f109e75]:
+                - generic [ref=f109e76]: Algoritmo Cuenta
+                - generic [ref=f109e78]: n <- 5
+                - generic [ref=f109e79]: Mientras n <= 9 Hacer
+                - generic [ref=f109e81]: Escribir n
+                - generic [ref=f109e83]: n <- n + 1
+                - generic [ref=f109e84]: FinMientras
+                - generic [ref=f109e86]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 3" [ref=f109e88]:
+              - radio [ref=f109e89] [cursor=pointer]:
+                - img [ref=f109e91]:
+                  - generic [ref=f109e93]: Inicio
+                  - generic [ref=f109e96]: n <- 5
+                  - generic [ref=f109e100]: n <= 9
+                  - generic [ref=f109e101]: Sí
+                  - generic [ref=f109e102]: "No"
+                  - generic [ref=f109e105]: Escribir n
+                  - generic [ref=f109e111]: n <- n + 1
+                  - generic [ref=f109e114]: Fin
+              - radio [ref=f109e115] [cursor=pointer]:
+                - img [ref=f109e117]:
+                  - generic [ref=f109e119]: Inicio
+                  - generic [ref=f109e122]: n <- 5
+                  - generic [ref=f109e126]: n <= 9
+                  - generic [ref=f109e127]: Sí
+                  - generic [ref=f109e128]: "No"
+                  - generic [ref=f109e131]: Escribir n
+                  - generic [ref=f109e134]: n <- n + 1
+                  - generic [ref=f109e140]: Fin
+              - radio [ref=f109e141] [cursor=pointer]:
+                - img [ref=f109e143]:
+                  - generic [ref=f109e145]: Inicio
+                  - generic [ref=f109e148]: n <- 5
+                  - generic [ref=f109e152]: n > 9
+                  - generic [ref=f109e153]: Sí
+                  - generic [ref=f109e154]: "No"
+                  - generic [ref=f109e157]: Escribir n
+                  - generic [ref=f109e160]: n <- n + 1
+                  - generic [ref=f109e166]: Fin
+              - radio [ref=f109e167] [cursor=pointer]:
+                - img [ref=f109e169]:
+                  - generic [ref=f109e171]: Inicio
+                  - generic [ref=f109e174]: n <- 5
+                  - generic [ref=f109e178]: n <= 9
+                  - generic [ref=f109e179]: Sí
+                  - generic [ref=f109e180]: "No"
+                  - generic [ref=f109e183]: n <- n + 1
+                  - generic [ref=f109e189]: Escribir n
+                  - generic [ref=f109e192]: Fin
+          - listitem [ref=f109e193]:
+            - paragraph [ref=f109e194]: 4. ¿Qué escribe al final?
+            - generic [ref=f109e195]:
+              - paragraph [ref=f109e196]: ¿Qué número escribe este algoritmo?
+              - generic [ref=f109e197]:
+                - generic [ref=f109e198]:
+                  - generic [ref=f109e199]: Algoritmo Producto
+                  - generic [ref=f109e201]: p <- 1
+                  - generic [ref=f109e202]: Para i <- 1 Hasta 5 Hacer
+                  - generic [ref=f109e204]: p <- p * 2
+                  - generic [ref=f109e205]: FinPara
+                  - generic [ref=f109e207]: Escribir p
+                  - generic [ref=f109e209]: FinAlgoritmo
+                - group [ref=f109e211]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f109e212] [cursor=pointer]
+                  - table [ref=f109e213]:
+                    - rowgroup [ref=f109e214]:
+                      - row [ref=f109e215]:
+                        - columnheader [ref=f109e216]
+                        - columnheader "p" [ref=f109e217]
+                        - columnheader "i" [ref=f109e218]
+                      - row [ref=f109e219]:
+                        - cell "Inicio" [ref=f109e220]
+                        - cell [ref=f109e221]:
+                          - textbox "borrador" [ref=f109e222]
+                        - cell [ref=f109e223]:
+                          - textbox "borrador" [ref=f109e224]
+                      - row [ref=f109e225]:
+                        - cell "Vuelta 1" [ref=f109e226]
+                        - cell [ref=f109e227]:
+                          - textbox "borrador" [ref=f109e228]
+                        - cell [ref=f109e229]:
+                          - textbox "borrador" [ref=f109e230]
+                      - row [ref=f109e231]:
+                        - cell "Vuelta 2" [ref=f109e232]
+                        - cell [ref=f109e233]:
+                          - textbox "borrador" [ref=f109e234]
+                        - cell [ref=f109e235]:
+                          - textbox "borrador" [ref=f109e236]
+                      - row [ref=f109e237]:
+                        - cell "Vuelta 3" [ref=f109e238]
+                        - cell [ref=f109e239]:
+                          - textbox "borrador" [ref=f109e240]
+                        - cell [ref=f109e241]:
+                          - textbox "borrador" [ref=f109e242]
+                      - row [ref=f109e243]:
+                        - cell "Vuelta 4" [ref=f109e244]
+                        - cell [ref=f109e245]:
+                          - textbox "borrador" [ref=f109e246]
+                        - cell [ref=f109e247]:
+                          - textbox "borrador" [ref=f109e248]
+                      - row [ref=f109e249]:
+                        - cell "Vuelta 5" [ref=f109e250]
+                        - cell [ref=f109e251]:
+                          - textbox "borrador" [ref=f109e252]
+                        - cell [ref=f109e253]:
+                          - textbox "borrador" [ref=f109e254]
+                      - row [ref=f109e255]:
+                        - cell "Vuelta 6" [ref=f109e256]
+                        - cell [ref=f109e257]:
+                          - textbox "borrador" [ref=f109e258]
+                        - cell [ref=f109e259]:
+                          - textbox "borrador" [ref=f109e260]
+                      - row [ref=f109e261]:
+                        - cell "Vuelta 7" [ref=f109e262]
+                        - cell [ref=f109e263]:
+                          - textbox "borrador" [ref=f109e264]
+                        - cell [ref=f109e265]:
+                          - textbox "borrador" [ref=f109e266]
+            - textbox "Respuesta del ejercicio 4" [ref=f109e269]:
+              - /placeholder: ""
+          - listitem [ref=f109e270]:
+            - paragraph [ref=f109e271]: 5. ¿Qué escribe al final?
+            - generic [ref=f109e272]:
+              - paragraph [ref=f109e273]: ¿Qué número escribe este algoritmo?
+              - generic [ref=f109e274]:
+                - generic [ref=f109e275]:
+                  - generic [ref=f109e276]: Algoritmo Ahorro
+                  - generic [ref=f109e278]: dinero <- 0
+                  - generic [ref=f109e279]: semana <- 0
+                  - generic [ref=f109e280]: Mientras dinero < 300 Hacer
+                  - generic [ref=f109e282]: dinero <- dinero + 50
+                  - generic [ref=f109e283]: semana <- semana + 1
+                  - generic [ref=f109e284]: FinMientras
+                  - generic [ref=f109e286]: Escribir semana
+                  - generic [ref=f109e288]: FinAlgoritmo
+                - group [ref=f109e290]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f109e291] [cursor=pointer]
+                  - table [ref=f109e292]:
+                    - rowgroup [ref=f109e293]:
+                      - row [ref=f109e294]:
+                        - columnheader [ref=f109e295]
+                        - columnheader "dinero" [ref=f109e296]
+                        - columnheader "semana" [ref=f109e297]
+                      - row [ref=f109e298]:
+                        - cell "Inicio" [ref=f109e299]
+                        - cell [ref=f109e300]:
+                          - textbox "borrador" [ref=f109e301]
+                        - cell [ref=f109e302]:
+                          - textbox "borrador" [ref=f109e303]
+                      - row [ref=f109e304]:
+                        - cell "Vuelta 1" [ref=f109e305]
+                        - cell [ref=f109e306]:
+                          - textbox "borrador" [ref=f109e307]
+                        - cell [ref=f109e308]:
+                          - textbox "borrador" [ref=f109e309]
+                      - row [ref=f109e310]:
+                        - cell "Vuelta 2" [ref=f109e311]
+                        - cell [ref=f109e312]:
+                          - textbox "borrador" [ref=f109e313]
+                        - cell [ref=f109e314]:
+                          - textbox "borrador" [ref=f109e315]
+                      - row [ref=f109e316]:
+                        - cell "Vuelta 3" [ref=f109e317]
+                        - cell [ref=f109e318]:
+                          - textbox "borrador" [ref=f109e319]
+                        - cell [ref=f109e320]:
+                          - textbox "borrador" [ref=f109e321]
+                      - row [ref=f109e322]:
+                        - cell "Vuelta 4" [ref=f109e323]
+                        - cell [ref=f109e324]:
+                          - textbox "borrador" [ref=f109e325]
+                        - cell [ref=f109e326]:
+                          - textbox "borrador" [ref=f109e327]
+                      - row [ref=f109e328]:
+                        - cell "Vuelta 5" [ref=f109e329]
+                        - cell [ref=f109e330]:
+                          - textbox "borrador" [ref=f109e331]
+                        - cell [ref=f109e332]:
+                          - textbox "borrador" [ref=f109e333]
+                      - row [ref=f109e334]:
+                        - cell "Vuelta 6" [ref=f109e335]
+                        - cell [ref=f109e336]:
+                          - textbox "borrador" [ref=f109e337]
+                        - cell [ref=f109e338]:
+                          - textbox "borrador" [ref=f109e339]
+                      - row [ref=f109e340]:
+                        - cell "Vuelta 7" [ref=f109e341]
+                        - cell [ref=f109e342]:
+                          - textbox "borrador" [ref=f109e343]
+                        - cell [ref=f109e344]:
+                          - textbox "borrador" [ref=f109e345]
+            - textbox "Respuesta del ejercicio 5" [ref=f109e348]:
+              - /placeholder: ""
+          - listitem [ref=f109e349]:
+            - paragraph [ref=f109e350]: 6. ¿Qué escribe al final?
+            - generic [ref=f109e351]:
+              - paragraph [ref=f109e352]: ¿Qué número escribe este algoritmo?
+              - generic [ref=f109e353]:
+                - generic [ref=f109e354]:
+                  - generic [ref=f109e355]: Algoritmo Ahorro
+                  - generic [ref=f109e357]: dinero <- 0
+                  - generic [ref=f109e358]: semana <- 0
+                  - generic [ref=f109e359]: Mientras dinero < 150 Hacer
+                  - generic [ref=f109e361]: dinero <- dinero + 50
+                  - generic [ref=f109e362]: semana <- semana + 1
+                  - generic [ref=f109e363]: FinMientras
+                  - generic [ref=f109e365]: Escribir semana
+                  - generic [ref=f109e367]: FinAlgoritmo
+                - group [ref=f109e369]:
+                  - generic "Tabla de seguimiento (borrador, no se califica)" [ref=f109e370] [cursor=pointer]
+                  - table [ref=f109e371]:
+                    - rowgroup [ref=f109e372]:
+                      - row [ref=f109e373]:
+                        - columnheader [ref=f109e374]
+                        - columnheader "dinero" [ref=f109e375]
+                        - columnheader "semana" [ref=f109e376]
+                      - row [ref=f109e377]:
+                        - cell "Inicio" [ref=f109e378]
+                        - cell [ref=f109e379]:
+                          - textbox "borrador" [ref=f109e380]
+                        - cell [ref=f109e381]:
+                          - textbox "borrador" [ref=f109e382]
+                      - row [ref=f109e383]:
+                        - cell "Vuelta 1" [ref=f109e384]
+                        - cell [ref=f109e385]:
+                          - textbox "borrador" [ref=f109e386]
+                        - cell [ref=f109e387]:
+                          - textbox "borrador" [ref=f109e388]
+                      - row [ref=f109e389]:
+                        - cell "Vuelta 2" [ref=f109e390]
+                        - cell [ref=f109e391]:
+                          - textbox "borrador" [ref=f109e392]
+                        - cell [ref=f109e393]:
+                          - textbox "borrador" [ref=f109e394]
+                      - row [ref=f109e395]:
+                        - cell "Vuelta 3" [ref=f109e396]
+                        - cell [ref=f109e397]:
+                          - textbox "borrador" [ref=f109e398]
+                        - cell [ref=f109e399]:
+                          - textbox "borrador" [ref=f109e400]
+                      - row [ref=f109e401]:
+                        - cell "Vuelta 4" [ref=f109e402]
+                        - cell [ref=f109e403]:
+                          - textbox "borrador" [ref=f109e404]
+                        - cell [ref=f109e405]:
+                          - textbox "borrador" [ref=f109e406]
+                      - row [ref=f109e407]:
+                        - cell "Vuelta 5" [ref=f109e408]
+                        - cell [ref=f109e409]:
+                          - textbox "borrador" [ref=f109e410]
+                        - cell [ref=f109e411]:
+                          - textbox "borrador" [ref=f109e412]
+                      - row [ref=f109e413]:
+                        - cell "Vuelta 6" [ref=f109e414]
+                        - cell [ref=f109e415]:
+                          - textbox "borrador" [ref=f109e416]
+                        - cell [ref=f109e417]:
+                          - textbox "borrador" [ref=f109e418]
+                      - row [ref=f109e419]:
+                        - cell "Vuelta 7" [ref=f109e420]
+                        - cell [ref=f109e421]:
+                          - textbox "borrador" [ref=f109e422]
+                        - cell [ref=f109e423]:
+                          - textbox "borrador" [ref=f109e424]
+            - textbox "Respuesta del ejercicio 6" [ref=f109e427]:
+              - /placeholder: ""
+          - listitem [ref=f109e428]:
+            - paragraph [ref=f109e429]: 7. ¿Termina?
+            - generic [ref=f109e430]:
+              - paragraph [ref=f109e431]: ¿Esta repetición termina?
+              - generic [ref=f109e432]:
+                - generic [ref=f109e433]: Algoritmo Vueltas
+                - generic [ref=f109e435]: n <- 1
+                - generic [ref=f109e436]: Mientras n <> 6 Hacer
+                - generic [ref=f109e438]: n <- n + 2
+                - generic [ref=f109e439]: FinMientras
+                - generic [ref=f109e441]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 7" [ref=f109e443]:
+              - radio "Sí termina" [ref=f109e444] [cursor=pointer]
+              - radio "No termina" [ref=f109e445] [cursor=pointer]
+          - listitem [ref=f109e446]:
+            - paragraph [ref=f109e447]: 8. Para y Mientras
+            - generic [ref=f109e448]:
+              - paragraph [ref=f109e449]: ¿Cuál Mientras escribe exactamente lo mismo que este Para (1, 2, 3, 4, 5, 6, 7)?
+              - generic [ref=f109e450]:
+                - generic [ref=f109e451]: Algoritmo ConPara
+                - generic [ref=f109e453]: Para i <- 1 Hasta 7 Hacer
+                - generic [ref=f109e455]: Escribir i
+                - generic [ref=f109e457]: FinPara
+                - generic [ref=f109e459]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 8" [ref=f109e461]:
+              - radio "i <- 1 Mientras i <= 7 Hacer i <- i + 1 Escribir i FinMientras" [ref=f109e462] [cursor=pointer]:
+                - generic [ref=f109e464]:
+                  - generic [ref=f109e465]: i <- 1
+                  - generic [ref=f109e466]: Mientras i <= 7 Hacer
+                  - generic [ref=f109e467]: i <- i + 1
+                  - generic [ref=f109e468]: Escribir i
+                  - generic [ref=f109e469]: FinMientras
+              - radio "i <- 1 Mientras i <= 7 Hacer Escribir i i <- i + 2 FinMientras" [ref=f109e470] [cursor=pointer]:
+                - generic [ref=f109e472]:
+                  - generic [ref=f109e473]: i <- 1
+                  - generic [ref=f109e474]: Mientras i <= 7 Hacer
+                  - generic [ref=f109e475]: Escribir i
+                  - generic [ref=f109e476]: i <- i + 2
+                  - generic [ref=f109e477]: FinMientras
+              - radio "i <- 1 Mientras i <= 7 Hacer Escribir i i <- i + 1 FinMientras" [ref=f109e478] [cursor=pointer]:
+                - generic [ref=f109e480]:
+                  - generic [ref=f109e481]: i <- 1
+                  - generic [ref=f109e482]: Mientras i <= 7 Hacer
+                  - generic [ref=f109e483]: Escribir i
+                  - generic [ref=f109e484]: i <- i + 1
+                  - generic [ref=f109e485]: FinMientras
+              - radio "i <- 1 Mientras i < 7 Hacer Escribir i i <- i + 1 FinMientras" [ref=f109e486] [cursor=pointer]:
+                - generic [ref=f109e488]:
+                  - generic [ref=f109e489]: i <- 1
+                  - generic [ref=f109e490]: Mientras i < 7 Hacer
+                  - generic [ref=f109e491]: Escribir i
+                  - generic [ref=f109e492]: i <- i + 1
+                  - generic [ref=f109e493]: FinMientras
+          - listitem [ref=f109e494]:
+            - paragraph [ref=f109e495]: 9. Elige el diagrama
+            - generic [ref=f109e496]:
+              - paragraph [ref=f109e497]: ¿Cuál diagrama corresponde a este pseudocódigo?
+              - generic [ref=f109e498]:
+                - generic [ref=f109e499]: Algoritmo Cuenta
+                - generic [ref=f109e501]: n <- 1
+                - generic [ref=f109e502]: Mientras n <= 6 Hacer
+                - generic [ref=f109e504]: Escribir n
+                - generic [ref=f109e506]: n <- n + 1
+                - generic [ref=f109e507]: FinMientras
+                - generic [ref=f109e509]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 9" [ref=f109e511]:
+              - radio [ref=f109e512] [cursor=pointer]:
+                - img [ref=f109e514]:
+                  - generic [ref=f109e516]: Inicio
+                  - generic [ref=f109e519]: n <- 1
+                  - generic [ref=f109e523]: n <= 6
+                  - generic [ref=f109e524]: Sí
+                  - generic [ref=f109e525]: "No"
+                  - generic [ref=f109e528]: Escribir n
+                  - generic [ref=f109e531]: n <- n + 1
+                  - generic [ref=f109e537]: Fin
+              - radio [ref=f109e538] [cursor=pointer]:
+                - img [ref=f109e540]:
+                  - generic [ref=f109e542]: Inicio
+                  - generic [ref=f109e545]: n <- 1
+                  - generic [ref=f109e549]: n <= 6
+                  - generic [ref=f109e550]: Sí
+                  - generic [ref=f109e551]: "No"
+                  - generic [ref=f109e554]: n <- n + 1
+                  - generic [ref=f109e560]: Escribir n
+                  - generic [ref=f109e563]: Fin
+              - radio [ref=f109e564] [cursor=pointer]:
+                - img [ref=f109e566]:
+                  - generic [ref=f109e568]: Inicio
+                  - generic [ref=f109e571]: n <- 1
+                  - generic [ref=f109e575]: n <= 6
+                  - generic [ref=f109e576]: Sí
+                  - generic [ref=f109e577]: "No"
+                  - generic [ref=f109e580]: Escribir n
+                  - generic [ref=f109e586]: n <- n + 1
+                  - generic [ref=f109e589]: Fin
+              - radio [ref=f109e590] [cursor=pointer]:
+                - img [ref=f109e592]:
+                  - generic [ref=f109e594]: Inicio
+                  - generic [ref=f109e597]: n <- 1
+                  - generic [ref=f109e601]: n > 6
+                  - generic [ref=f109e602]: Sí
+                  - generic [ref=f109e603]: "No"
+                  - generic [ref=f109e606]: Escribir n
+                  - generic [ref=f109e609]: n <- n + 1
+                  - generic [ref=f109e615]: Fin
+          - listitem [ref=f109e616]:
+            - paragraph [ref=f109e617]: 10. ¿Termina?
+            - generic [ref=f109e618]:
+              - paragraph [ref=f109e619]: ¿Esta repetición termina?
+              - generic [ref=f109e620]:
+                - generic [ref=f109e621]: Algoritmo Vueltas
+                - generic [ref=f109e623]: n <- 3
+                - generic [ref=f109e624]: Mientras n <> 8 Hacer
+                - generic [ref=f109e626]: n <- n + 2
+                - generic [ref=f109e627]: FinMientras
+                - generic [ref=f109e629]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 10" [ref=f109e631]:
+              - radio "Sí termina" [ref=f109e632] [cursor=pointer]
+              - radio "No termina" [ref=f109e633] [cursor=pointer]
+        - generic [ref=f109e634]:
+          - button "Enviar" [ref=f109e636] [cursor=pointer]
+          - paragraph [ref=f109e637]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f109e638]:
+    - generic [ref=f109e639]:
+      - paragraph [ref=f109e640]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f109e641]:
+        - link "Aviso de privacidad" [ref=f109e642] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f109e643] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

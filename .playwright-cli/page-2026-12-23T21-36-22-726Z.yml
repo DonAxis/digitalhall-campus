@@ -1,0 +1,331 @@
+- generic [ref=f3e3]:
+  - banner [ref=f3e4]:
+    - generic [ref=f3e5]:
+      - link [ref=f3e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f3e7]
+        - generic [ref=f3e8]:
+          - paragraph [ref=f3e9]: HALL
+          - paragraph [ref=f3e10]: Campus
+      - navigation [ref=f3e11]:
+        - link "Cursos" [ref=f3e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f3e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f3e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f3e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f3e16]:
+    - generic [ref=f3e17]:
+      - paragraph [ref=f3e18]: Prueba del motor · logica-2-algoritmos · lección 03
+      - region "Ejercicios" [ref=f3e19]:
+        - heading "Ejercicios" [level=2] [ref=f3e21]
+        - paragraph [ref=f3e22]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f3e23]:
+          - generic [ref=f3e24]: Modo profe
+          - generic [ref=f3e25]: Semilla 191540
+          - button "Ver respuestas" [ref=f3e26] [cursor=pointer]
+          - button "Otra semilla" [ref=f3e27] [cursor=pointer]
+        - list [ref=f3e28]:
+          - listitem [ref=f3e29]:
+            - paragraph [ref=f3e30]: 1. ¿Cuántas veces cambia?
+            - generic [ref=f3e31]:
+              - paragraph [ref=f3e32]:
+                - text: "Lista de precios en pesos:"
+                - generic [ref=f3e33]:
+                  - generic [ref=f3e34]: "8"
+                  - generic [ref=f3e35]: "69"
+                  - generic [ref=f3e36]: "11"
+                  - generic [ref=f3e37]: "16"
+                  - generic [ref=f3e38]: "13"
+                  - generic [ref=f3e39]: "53"
+                  - generic [ref=f3e40]: "74"
+                - text: Después de guardar el primer número, ¿cuántas veces cambia la caja
+                - generic [ref=f3e41]: mayor
+                - text: "?"
+              - list [ref=f3e43]:
+                - listitem [ref=f3e44]:
+                  - text: Guarda el primer número en
+                  - generic [ref=f3e45]: mayor
+                  - text: .
+                - listitem [ref=f3e46]:
+                  - text: "Para cada número que sigue: si es mayor que"
+                  - generic [ref=f3e47]: mayor
+                  - text: ", guárdalo en"
+                  - generic [ref=f3e48]: mayor
+                  - text: .
+            - textbox "Respuesta del ejercicio 1" [ref=f3e51]:
+              - /placeholder: ""
+          - listitem [ref=f3e52]:
+            - paragraph [ref=f3e53]: 2. Encuentra el error
+            - generic [ref=f3e54]:
+              - paragraph [ref=f3e55]: El proceso debía sumar todos los precios. Tiene un paso equivocado. ¿Cuál es?
+              - text: "Lista:"
+              - generic [ref=f3e56]:
+                - generic [ref=f3e57]: "18"
+                - generic [ref=f3e58]: "52"
+                - generic [ref=f3e59]: "57"
+                - generic [ref=f3e60]: "38"
+                - generic [ref=f3e61]: "45"
+              - list [ref=f3e64]:
+                - listitem [ref=f3e65]:
+                  - text: Guarda el primer número en
+                  - generic [ref=f3e66]: total
+                  - text: .
+                - listitem [ref=f3e67]:
+                  - text: "Para cada número de la lista: súmalo a"
+                  - generic [ref=f3e68]: total
+                  - text: .
+                - listitem [ref=f3e69]:
+                  - text: Al final,
+                  - generic [ref=f3e70]: total
+                  - text: tiene el resultado.
+              - generic [ref=f3e71]:
+                - generic [ref=f3e72]: "Dio: 228"
+                - generic [ref=f3e73]: "Debía dar: 210"
+            - radiogroup "Opciones del ejercicio 2" [ref=f3e74]:
+              - radio "Paso 1" [ref=f3e75] [cursor=pointer]
+              - radio "Paso 2" [ref=f3e76] [cursor=pointer]
+              - radio "Paso 3" [ref=f3e77] [cursor=pointer]
+          - listitem [ref=f3e78]:
+            - paragraph [ref=f3e79]: 3. Valor inicial
+            - generic [ref=f3e80]:
+              - paragraph [ref=f3e81]:
+                - text: "Lista de precios en pesos:"
+                - generic [ref=f3e82]:
+                  - generic [ref=f3e83]: "35"
+                  - generic [ref=f3e84]: "10"
+                  - generic [ref=f3e85]: "26"
+                  - generic [ref=f3e86]: "47"
+                  - generic [ref=f3e87]: "19"
+                - text: Este proceso usa la caja
+                - generic [ref=f3e88]: total
+                - text: . ¿Con qué valor debe empezar para que el resultado sea correcto?
+              - list [ref=f3e90]:
+                - listitem [ref=f3e91]:
+                  - text: Guarda ? en
+                  - generic [ref=f3e92]: total
+                  - text: .
+                - listitem [ref=f3e93]:
+                  - text: "Para cada número de la lista: súmalo a"
+                  - generic [ref=f3e94]: total
+                  - text: .
+            - radiogroup "Opciones del ejercicio 3" [ref=f3e95]:
+              - radio "100" [ref=f3e96] [cursor=pointer]
+              - radio "0" [ref=f3e97] [cursor=pointer]
+              - radio "El primer número de la lista" [ref=f3e98] [cursor=pointer]
+              - radio "1" [ref=f3e99] [cursor=pointer]
+          - listitem [ref=f3e100]:
+            - paragraph [ref=f3e101]: 4. ¿Cuánto vale al final?
+            - generic [ref=f3e102]:
+              - paragraph [ref=f3e103]:
+                - text: "Lista de miles de pasos caminados por día:"
+                - generic [ref=f3e104]:
+                  - generic [ref=f3e105]: "1"
+                  - generic [ref=f3e106]: "6"
+                  - generic [ref=f3e107]: "14"
+                  - generic [ref=f3e108]: "10"
+                  - generic [ref=f3e109]: "6"
+                  - generic [ref=f3e110]: "3"
+                  - generic [ref=f3e111]: "5"
+                - text: Sigue el proceso. ¿Cuánto vale
+                - generic [ref=f3e112]: total
+                - text: al final?
+              - list [ref=f3e114]:
+                - listitem [ref=f3e115]:
+                  - text: Guarda 0 en
+                  - generic [ref=f3e116]: total
+                  - text: .
+                - listitem [ref=f3e117]:
+                  - text: "Para cada número de la lista: súmalo a"
+                  - generic [ref=f3e118]: total
+                  - text: .
+            - textbox "Respuesta del ejercicio 4" [ref=f3e121]:
+              - /placeholder: ""
+          - listitem [ref=f3e122]:
+            - paragraph [ref=f3e123]: 5. ¿Cuánto vale al final?
+            - generic [ref=f3e124]:
+              - paragraph [ref=f3e125]:
+                - text: "Lista de miles de pasos caminados por día:"
+                - generic [ref=f3e126]:
+                  - generic [ref=f3e127]: "6"
+                  - generic [ref=f3e128]: "4"
+                  - generic [ref=f3e129]: "2"
+                  - generic [ref=f3e130]: "13"
+                  - generic [ref=f3e131]: "12"
+                  - generic [ref=f3e132]: "10"
+                  - generic [ref=f3e133]: "5"
+                - text: Sigue el proceso. ¿Cuánto vale
+                - generic [ref=f3e134]: menor
+                - text: al final?
+              - list [ref=f3e136]:
+                - listitem [ref=f3e137]:
+                  - text: Guarda el primer número en
+                  - generic [ref=f3e138]: menor
+                  - text: .
+                - listitem [ref=f3e139]:
+                  - text: "Para cada número que sigue: si es menor que"
+                  - generic [ref=f3e140]: menor
+                  - text: ", guárdalo en"
+                  - generic [ref=f3e141]: menor
+                  - text: .
+            - textbox "Respuesta del ejercicio 5" [ref=f3e144]:
+              - /placeholder: ""
+          - listitem [ref=f3e145]:
+            - paragraph [ref=f3e146]: 6. Encuentra el error
+            - generic [ref=f3e147]:
+              - paragraph [ref=f3e148]: El proceso debía sumar todos los precios. Tiene un paso equivocado. ¿Cuál es?
+              - text: "Lista:"
+              - generic [ref=f3e149]:
+                - generic [ref=f3e150]: "24"
+                - generic [ref=f3e151]: "33"
+                - generic [ref=f3e152]: "38"
+                - generic [ref=f3e153]: "12"
+                - generic [ref=f3e154]: "18"
+              - list [ref=f3e157]:
+                - listitem [ref=f3e158]:
+                  - text: Guarda 0 en
+                  - generic [ref=f3e159]: total
+                  - text: .
+                - listitem [ref=f3e160]:
+                  - text: "Para cada número de la lista: guárdalo en"
+                  - generic [ref=f3e161]: total
+                  - text: .
+                - listitem [ref=f3e162]:
+                  - text: Al final,
+                  - generic [ref=f3e163]: total
+                  - text: tiene el resultado.
+              - generic [ref=f3e164]:
+                - generic [ref=f3e165]: "Dio: 18"
+                - generic [ref=f3e166]: "Debía dar: 125"
+            - radiogroup "Opciones del ejercicio 6" [ref=f3e167]:
+              - radio "Paso 1" [ref=f3e168] [cursor=pointer]
+              - radio "Paso 2" [ref=f3e169] [cursor=pointer]
+              - radio "Paso 3" [ref=f3e170] [cursor=pointer]
+          - listitem [ref=f3e171]:
+            - paragraph [ref=f3e172]: 7. ¿Cuántas veces cambia?
+            - generic [ref=f3e173]:
+              - paragraph [ref=f3e174]:
+                - text: "Lista de calificaciones:"
+                - generic [ref=f3e175]:
+                  - generic [ref=f3e176]: "10"
+                  - generic [ref=f3e177]: "5"
+                  - generic [ref=f3e178]: "8"
+                  - generic [ref=f3e179]: "8"
+                  - generic [ref=f3e180]: "10"
+                  - generic [ref=f3e181]: "10"
+                  - generic [ref=f3e182]: "8"
+                  - generic [ref=f3e183]: "8"
+                - text: Después de guardar el primer número, ¿cuántas veces cambia la caja
+                - generic [ref=f3e184]: menor
+                - text: "?"
+              - list [ref=f3e186]:
+                - listitem [ref=f3e187]:
+                  - text: Guarda el primer número en
+                  - generic [ref=f3e188]: menor
+                  - text: .
+                - listitem [ref=f3e189]:
+                  - text: "Para cada número que sigue: si es menor que"
+                  - generic [ref=f3e190]: menor
+                  - text: ", guárdalo en"
+                  - generic [ref=f3e191]: menor
+                  - text: .
+            - textbox "Respuesta del ejercicio 7" [ref=f3e194]:
+              - /placeholder: ""
+          - listitem [ref=f3e195]:
+            - paragraph [ref=f3e196]: 8. ¿Cuánto vale al final?
+            - generic [ref=f3e197]:
+              - paragraph [ref=f3e198]:
+                - text: "Lista de precios en pesos:"
+                - generic [ref=f3e199]:
+                  - generic [ref=f3e200]: "48"
+                  - generic [ref=f3e201]: "15"
+                  - generic [ref=f3e202]: "73"
+                  - generic [ref=f3e203]: "26"
+                  - generic [ref=f3e204]: "42"
+                - text: Sigue el proceso. ¿Cuánto vale
+                - generic [ref=f3e205]: mayor
+                - text: al final?
+              - list [ref=f3e207]:
+                - listitem [ref=f3e208]:
+                  - text: Guarda el primer número en
+                  - generic [ref=f3e209]: mayor
+                  - text: .
+                - listitem [ref=f3e210]:
+                  - text: "Para cada número que sigue: si es mayor que"
+                  - generic [ref=f3e211]: mayor
+                  - text: ", guárdalo en"
+                  - generic [ref=f3e212]: mayor
+                  - text: .
+            - textbox "Respuesta del ejercicio 8" [ref=f3e215]:
+              - /placeholder: ""
+          - listitem [ref=f3e216]:
+            - paragraph [ref=f3e217]: 9. Valor inicial
+            - generic [ref=f3e218]:
+              - paragraph [ref=f3e219]:
+                - text: "Lista de temperaturas de 6 mañanas de invierno, en °C:"
+                - generic [ref=f3e220]:
+                  - generic [ref=f3e221]: −5
+                  - generic [ref=f3e222]: −12
+                  - generic [ref=f3e223]: −2
+                  - generic [ref=f3e224]: −8
+                  - generic [ref=f3e225]: −4
+                  - generic [ref=f3e226]: −13
+                - text: Este proceso usa la caja
+                - generic [ref=f3e227]: mayor
+                - text: . ¿Con qué valor debe empezar para que el resultado sea correcto?
+              - list [ref=f3e229]:
+                - listitem [ref=f3e230]:
+                  - text: Guarda ? en
+                  - generic [ref=f3e231]: mayor
+                  - text: .
+                - listitem [ref=f3e232]:
+                  - text: "Para cada número de la lista: si es mayor que"
+                  - generic [ref=f3e233]: mayor
+                  - text: ", guárdalo en"
+                  - generic [ref=f3e234]: mayor
+                  - text: .
+            - radiogroup "Opciones del ejercicio 9" [ref=f3e235]:
+              - radio "El primer número de la lista" [ref=f3e236] [cursor=pointer]
+              - radio "10" [ref=f3e237] [cursor=pointer]
+              - radio "0" [ref=f3e238] [cursor=pointer]
+              - radio "1" [ref=f3e239] [cursor=pointer]
+          - listitem [ref=f3e240]:
+            - paragraph [ref=f3e241]: 10. ¿Cuánto vale al final?
+            - generic [ref=f3e242]:
+              - paragraph [ref=f3e243]:
+                - text: "Lista de precios en pesos:"
+                - generic [ref=f3e244]:
+                  - generic [ref=f3e245]: "10"
+                  - generic [ref=f3e246]: "61"
+                  - generic [ref=f3e247]: "53"
+                  - generic [ref=f3e248]: "51"
+                  - generic [ref=f3e249]: "65"
+                  - generic [ref=f3e250]: "35"
+                  - generic [ref=f3e251]: "18"
+                - text: Sigue el proceso. ¿Cuánto vale
+                - generic [ref=f3e252]: cuenta
+                - text: al final?
+              - list [ref=f3e254]:
+                - listitem [ref=f3e255]:
+                  - text: Guarda 0 en
+                  - generic [ref=f3e256]: cuenta
+                  - text: .
+                - listitem [ref=f3e257]:
+                  - text: "Para cada número de la lista: si es mayor o igual que 61, suma 1 a"
+                  - generic [ref=f3e258]: cuenta
+                  - text: .
+            - textbox "Respuesta del ejercicio 10" [ref=f3e261]:
+              - /placeholder: ""
+        - generic [ref=f3e262]:
+          - button "Enviar" [ref=f3e264] [cursor=pointer]
+          - paragraph [ref=f3e265]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f3e266]:
+    - generic [ref=f3e267]:
+      - paragraph [ref=f3e268]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f3e269]:
+        - link "Aviso de privacidad" [ref=f3e270] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f3e271] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

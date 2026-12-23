@@ -66,6 +66,8 @@ export function leerCatalogo() {
             const linea = existsSync(contenido) ? readFileSync(contenido, 'utf8').split('\n').find((l) => l.startsWith('# ')) : null
             const entrega = join(dir, d, 'entrega')
             const archivos = existsSync(entrega) ? ARCHIVOS.filter((a) => existsSync(join(entrega, a))) : []
+            // Ejercicios con respuestas: módulo protegido (scripts/importar-ejercicios.mjs → protegido/), se sube a Storage.
+            if (existsSync(join(raiz, 'protegido', c.id, `${claveDe(d)}.js`))) archivos.push('ejercicios.js')
             return { n: claveDe(d), carpeta: d, titulo: linea ? limpiarTitulo(linea) : d.slice(3).replace(/-/g, ' '), archivos }
           })
       : []

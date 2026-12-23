@@ -1,0 +1,352 @@
+- generic [ref=f53e3]:
+  - banner [ref=f53e4]:
+    - generic [ref=f53e5]:
+      - link [ref=f53e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f53e7]
+        - generic [ref=f53e8]:
+          - paragraph [ref=f53e9]: HALL
+          - paragraph [ref=f53e10]: Campus
+      - navigation [ref=f53e11]:
+        - link "Cursos" [ref=f53e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f53e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f53e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+  - main [ref=f53e15]:
+    - generic [ref=f53e18]:
+      - heading "Tu sala de estudio digital" [level=1] [ref=f53e19]
+      - paragraph [ref=f53e20]: "Cursos en línea para aprender a tu ritmo: video, guía y ejercicios que se califican al momento. Al terminar, un certificado que cualquiera puede verificar."
+      - generic [ref=f53e21]:
+        - link "Haz un reto de 10 segundos" [ref=f53e22] [cursor=pointer]:
+          - /url: "#pruebalo"
+        - link "Ver cursos" [ref=f53e23] [cursor=pointer]:
+          - /url: "#rutas"
+    - generic [ref=f53e25]:
+      - generic [ref=f53e26]:
+        - heading "Pruébalo ahora, sin cuenta" [level=2] [ref=f53e27]
+        - paragraph [ref=f53e28]: "Una pregunta de muestra de cada curso. Así se siente practicar aquí: contestas y al momento sabes si vas bien."
+        - tablist "Elige un curso" [ref=f53e29]:
+          - tab "Matemáticas" [selected] [ref=f53e30] [cursor=pointer]
+          - tab "Lógica" [ref=f53e31] [cursor=pointer]
+          - tab "Comprensión" [ref=f53e32] [cursor=pointer]
+          - tab "Ortografía" [ref=f53e33] [cursor=pointer]
+          - tab "Estudio" [ref=f53e34] [cursor=pointer]
+      - tabpanel [ref=f53e35]:
+        - paragraph [ref=f53e36]: Matemáticas Fundamentales · Resuélvelo mentalmente antes de que se acabe el tiempo.
+        - generic [ref=f53e37]:
+          - paragraph [ref=f53e38]: Tienes 10 segundos para una multiplicación.
+          - button "Empezar" [ref=f53e39] [cursor=pointer]
+    - generic [ref=f53e40]:
+      - heading "Nuestros cursos" [level=2] [ref=f53e41]
+      - paragraph [ref=f53e42]: "10 rutas y cursos: rutas completas por niveles y cursos de una sola pieza. El avance que ves es real, al 23 de diciembre de 2026."
+      - generic [ref=f53e43]:
+        - heading "Rutas de aprendizaje" [level=3] [ref=f53e44]
+        - paragraph [ref=f53e45]: Programas completos por niveles. Cada nivel se compra por separado y tiene su propio certificado.
+        - generic [ref=f53e46]:
+          - article [ref=f53e47]:
+            - generic [ref=f53e48]:
+              - generic [ref=f53e49]:
+                - heading "Lógica para pensar mejor" [level=3] [ref=f53e50]
+                - paragraph [ref=f53e51]: "Para cualquiera que quiera razonar con más claridad: del razonamiento paso a paso hasta programar en Python."
+              - button "Pruébalo" [ref=f53e52] [cursor=pointer]
+            - list [ref=f53e53]:
+              - listitem [ref=f53e54]:
+                - generic [ref=f53e58]: Empieza aquí
+                - paragraph [ref=f53e59]: Nivel 1
+                - paragraph [ref=f53e60]: Lógica y razonamiento
+                - generic [ref=f53e61]:
+                  - generic [ref=f53e62]:
+                    - generic [ref=f53e63]: Lecciones con video
+                    - generic [ref=f53e64]: 6 de 6
+                  - progressbar "6 de 6 lecciones con video" [ref=f53e65]
+              - listitem [ref=f53e67]:
+                - paragraph [ref=f53e71]: Nivel 2
+                - paragraph [ref=f53e72]: Algoritmos y resolución de problemas
+                - generic [ref=f53e73]:
+                  - generic [ref=f53e74]:
+                    - generic [ref=f53e75]: Lecciones con video
+                    - generic [ref=f53e76]: 6 de 6
+                  - progressbar "6 de 6 lecciones con video" [ref=f53e77]
+              - listitem [ref=f53e79]:
+                - paragraph [ref=f53e83]: Nivel 3
+                - paragraph [ref=f53e84]: Pseudocódigo y diagramas de flujo
+                - generic [ref=f53e85]:
+                  - generic [ref=f53e86]:
+                    - generic [ref=f53e87]: Lecciones con video
+                    - generic [ref=f53e88]: 6 de 6
+                  - progressbar "6 de 6 lecciones con video" [ref=f53e89]
+              - listitem [ref=f53e91]:
+                - paragraph [ref=f53e94]: Nivel 4
+                - paragraph [ref=f53e95]: Programación en Python y depuración
+                - generic [ref=f53e96]:
+                  - generic [ref=f53e97]:
+                    - generic [ref=f53e98]: Lecciones con video
+                    - generic [ref=f53e99]: 6 de 6
+                  - progressbar "6 de 6 lecciones con video" [ref=f53e100]
+          - article [ref=f53e102]:
+            - generic [ref=f53e103]:
+              - generic [ref=f53e104]:
+                - heading "Matemáticas Fundamentales" [level=3] [ref=f53e105]
+                - paragraph [ref=f53e106]: Para jóvenes y adultos que quieren dominar por fin las operaciones básicas, sin tono infantil. De 15 años en adelante.
+              - button "Pruébalo" [ref=f53e107] [cursor=pointer]
+            - list [ref=f53e108]:
+              - listitem [ref=f53e109]:
+                - generic [ref=f53e113]: Empieza aquí
+                - paragraph [ref=f53e114]: Nivel 1
+                - paragraph [ref=f53e115]: Cálculo mental y tablas
+                - generic [ref=f53e116]:
+                  - generic [ref=f53e117]:
+                    - generic [ref=f53e118]: Lecciones con video
+                    - generic [ref=f53e119]: 6 de 6
+                  - progressbar "6 de 6 lecciones con video" [ref=f53e120]
+              - listitem [ref=f53e122]:
+                - paragraph [ref=f53e126]: Nivel 2
+                - paragraph [ref=f53e127]: Fracciones, decimales y porcentajes
+                - generic [ref=f53e128]:
+                  - generic [ref=f53e129]:
+                    - generic [ref=f53e130]: Lecciones con video
+                    - generic [ref=f53e131]: 6 de 6
+                  - progressbar "6 de 6 lecciones con video" [ref=f53e132]
+              - listitem [ref=f53e134]:
+                - paragraph [ref=f53e138]: Nivel 3
+                - paragraph [ref=f53e139]: Proporciones, regla de tres y gráficas
+                - generic [ref=f53e140]:
+                  - generic [ref=f53e141]:
+                    - generic [ref=f53e142]: Lecciones con video
+                    - generic [ref=f53e143]: 6 de 6
+                  - progressbar "6 de 6 lecciones con video" [ref=f53e144]
+              - listitem [ref=f53e146]:
+                - paragraph [ref=f53e149]: Nivel 4
+                - paragraph [ref=f53e150]: Álgebra básica
+                - generic [ref=f53e151]:
+                  - generic [ref=f53e152]:
+                    - generic [ref=f53e153]: Lecciones con video
+                    - generic [ref=f53e154]: 6 de 6
+                  - progressbar "6 de 6 lecciones con video" [ref=f53e155]
+          - article [ref=f53e157]:
+            - generic [ref=f53e158]:
+              - generic [ref=f53e159]:
+                - heading "Comprensión lectora" [level=3] [ref=f53e160]
+                - paragraph [ref=f53e161]: Para universitarios que lo toman al mismo tiempo que su carrera.
+              - button "Pruébalo" [ref=f53e162] [cursor=pointer]
+            - list [ref=f53e163]:
+              - listitem [ref=f53e164]:
+                - generic [ref=f53e168]: Empieza aquí
+                - paragraph [ref=f53e169]: Nivel 1
+                - paragraph [ref=f53e170]: Comprensión lectora
+                - generic [ref=f53e171]:
+                  - generic [ref=f53e172]:
+                    - generic [ref=f53e173]: Lecciones con video
+                    - generic [ref=f53e174]: 6 de 6
+                  - progressbar "6 de 6 lecciones con video" [ref=f53e175]
+              - listitem [ref=f53e177]:
+                - paragraph [ref=f53e180]: Nivel 2
+                - paragraph [ref=f53e181]: Lectura académica
+                - generic [ref=f53e182]:
+                  - generic [ref=f53e183]:
+                    - generic [ref=f53e184]: Lecciones con video
+                    - generic [ref=f53e185]: 6 de 6
+                  - progressbar "6 de 6 lecciones con video" [ref=f53e186]
+          - article [ref=f53e188]:
+            - generic [ref=f53e190]:
+              - heading "Dibujo" [level=3] [ref=f53e191]
+              - paragraph [ref=f53e192]: Para aprender a dibujar con lápiz y papel, desde cero. Cada entrega se sube como foto y se revisa.
+            - list [ref=f53e193]:
+              - listitem [ref=f53e194]:
+                - generic [ref=f53e198]: Empieza aquí
+                - paragraph [ref=f53e199]: Nivel 1
+                - paragraph [ref=f53e200]: Fundamentos
+                - generic [ref=f53e201]:
+                  - generic [ref=f53e202]:
+                    - generic [ref=f53e203]: Lecciones con video
+                    - generic [ref=f53e204]: 8 de 8
+                  - progressbar "8 de 8 lecciones con video" [ref=f53e205]
+              - listitem [ref=f53e207]:
+                - paragraph [ref=f53e211]: Nivel 2
+                - paragraph [ref=f53e212]: Paisaje
+                - generic [ref=f53e213]:
+                  - generic [ref=f53e214]:
+                    - generic [ref=f53e215]: Lecciones con video
+                    - generic [ref=f53e216]: 7 de 7
+                  - progressbar "7 de 7 lecciones con video" [ref=f53e217]
+              - listitem [ref=f53e219]:
+                - paragraph [ref=f53e222]: Nivel 3
+                - paragraph [ref=f53e223]: Rostros
+                - generic [ref=f53e224]:
+                  - generic [ref=f53e225]:
+                    - generic [ref=f53e226]: Lecciones con video
+                    - generic [ref=f53e227]: 7 de 7
+                  - progressbar "7 de 7 lecciones con video" [ref=f53e228]
+          - article [ref=f53e230]:
+            - generic [ref=f53e232]:
+              - heading "Caligrafía" [level=3] [ref=f53e233]
+              - paragraph [ref=f53e234]: Para mejorar tu letra de diario y aprender letra gótica y lettering. De 15 años en adelante.
+            - list [ref=f53e235]:
+              - listitem [ref=f53e236]:
+                - generic [ref=f53e240]: Empieza aquí
+                - paragraph [ref=f53e241]: Nivel 1
+                - paragraph [ref=f53e242]: Letra cursiva
+                - generic [ref=f53e243]:
+                  - generic [ref=f53e244]:
+                    - generic [ref=f53e245]: Lecciones con video
+                    - generic [ref=f53e246]: 8 de 8
+                  - progressbar "8 de 8 lecciones con video" [ref=f53e247]
+              - listitem [ref=f53e249]:
+                - paragraph [ref=f53e253]: Nivel 2
+                - paragraph [ref=f53e254]: Letra gótica
+                - generic [ref=f53e255]:
+                  - generic [ref=f53e256]:
+                    - generic [ref=f53e257]: Lecciones con video
+                    - generic [ref=f53e258]: 8 de 8
+                  - progressbar "8 de 8 lecciones con video" [ref=f53e259]
+              - listitem [ref=f53e261]:
+                - paragraph [ref=f53e264]: Nivel 3
+                - paragraph [ref=f53e265]: Lettering con plumón de pincel
+                - generic [ref=f53e266]:
+                  - generic [ref=f53e267]:
+                    - generic [ref=f53e268]: Lecciones con video
+                    - generic [ref=f53e269]: 8 de 8
+                  - progressbar "8 de 8 lecciones con video" [ref=f53e270]
+      - generic [ref=f53e272]:
+        - heading "Cursos" [level=3] [ref=f53e273]
+        - paragraph [ref=f53e274]: Cursos de una sola pieza para mejorar una habilidad concreta. Cada uno tiene su propio certificado.
+        - generic [ref=f53e275]:
+          - article [ref=f53e276]:
+            - heading "Escribe sin errores" [level=3] [ref=f53e277]
+            - paragraph [ref=f53e278]: El corrector sugiere, tú decides.
+            - paragraph [ref=f53e279]: Gramática y ortografía para exámenes, trabajos escritos y correos del trabajo.
+            - generic [ref=f53e280]:
+              - generic [ref=f53e281]:
+                - generic [ref=f53e282]: Lecciones con video
+                - generic [ref=f53e283]: 7 de 7
+              - progressbar "7 de 7 lecciones con video" [ref=f53e284]
+            - generic [ref=f53e286]:
+              - generic [ref=f53e287]: Próximamente
+              - button "Pruébalo" [ref=f53e288] [cursor=pointer]
+          - article [ref=f53e289]:
+            - heading "Primero tú, luego la IA" [level=3] [ref=f53e290]
+            - paragraph [ref=f53e291]: Aprende a estudiar en tiempos de IA.
+            - paragraph [ref=f53e292]: Para estudiar de verdad y usar la IA para practicar, no para que piense por ti.
+            - generic [ref=f53e293]:
+              - generic [ref=f53e294]:
+                - generic [ref=f53e295]: Lecciones con video
+                - generic [ref=f53e296]: 8 de 8
+              - progressbar "8 de 8 lecciones con video" [ref=f53e297]
+            - generic [ref=f53e299]:
+              - generic [ref=f53e300]: Próximamente
+              - button "Pruébalo" [ref=f53e301] [cursor=pointer]
+          - article [ref=f53e302]:
+            - heading "Huertos en tu ventana" [level=3] [ref=f53e303]
+            - paragraph [ref=f53e304]: Cultiva en casa, sin tierra.
+            - paragraph [ref=f53e305]: "Hidroponía para tu casa: pocos sistemas bien explicados, de la semilla a la cosecha."
+            - generic [ref=f53e306]:
+              - generic [ref=f53e307]:
+                - generic [ref=f53e308]: Lecciones con video
+                - generic [ref=f53e309]: 9 de 9
+              - progressbar "9 de 9 lecciones con video" [ref=f53e310]
+            - generic [ref=f53e312]: Próximamente
+          - article [ref=f53e314]:
+            - heading "Microverdes en tu ventana" [level=3] [ref=f53e315]
+            - paragraph [ref=f53e316]: De la semilla al plato en pocos días.
+            - paragraph [ref=f53e317]: Un curso corto para cultivar microverdes en casa.
+            - generic [ref=f53e318]:
+              - generic [ref=f53e319]:
+                - generic [ref=f53e320]: Lecciones con video
+                - generic [ref=f53e321]: 5 de 5
+              - progressbar "5 de 5 lecciones con video" [ref=f53e322]
+            - generic [ref=f53e324]: Próximamente
+          - article [ref=f53e326]:
+            - heading "Ponle precio a lo que haces" [level=3] [ref=f53e327]
+            - paragraph [ref=f53e328]: Calcula tus costos antes de poner precio.
+            - paragraph [ref=f53e329]: Para quien hace y vende sus propios productos o trabajos a la medida.
+            - generic [ref=f53e330]:
+              - generic [ref=f53e331]:
+                - generic [ref=f53e332]: Lecciones con video
+                - generic [ref=f53e333]: 9 de 9
+              - progressbar "9 de 9 lecciones con video" [ref=f53e334]
+            - generic [ref=f53e336]: Próximamente
+    - generic [ref=f53e339]:
+      - generic [ref=f53e340]:
+        - heading "¿Qué curso es para ti?" [level=2] [ref=f53e341]
+        - paragraph [ref=f53e342]: Tres preguntas rápidas y te decimos por dónde empezar.
+      - generic [ref=f53e343]:
+        - list "Pregunta 1 de 3" [ref=f53e344]:
+          - listitem [ref=f53e345]
+          - listitem [ref=f53e346]
+          - listitem [ref=f53e347]
+        - generic [ref=f53e348]:
+          - paragraph [ref=f53e349]: ¿Qué te gustaría mejorar primero?
+          - generic [ref=f53e350]:
+            - button "Entender lo que leo" [ref=f53e351] [cursor=pointer]
+            - button "Escribir sin faltas" [ref=f53e352] [cursor=pointer]
+            - button "Hacer cuentas sin calculadora" [ref=f53e353] [cursor=pointer]
+            - button "Resolver problemas con orden" [ref=f53e354] [cursor=pointer]
+            - button "Estudiar y recordar mejor" [ref=f53e355] [cursor=pointer]
+    - generic [ref=f53e357]:
+      - heading "Conoce a los profesores" [level=2] [ref=f53e358]
+      - paragraph [ref=f53e359]: Cada curso tiene sus personajes. Pasa el mouse o toca a cada uno.
+      - list [ref=f53e360]:
+        - listitem [ref=f53e361]:
+          - button "Sofía Sofía Alumna de 20 años. Comete los errores en Primero tú, luego la IA, para que tú no." [ref=f53e362] [cursor=pointer]:
+            - generic [ref=f53e363]:
+              - img "Sofía" [ref=f53e364]
+              - generic [aria-hidden] [ref=f53e365]: Antes copiaba todo. Ahora lo explico sola.
+            - generic [ref=f53e366]: Sofía
+            - generic [ref=f53e367]: Alumna de 20 años. Comete los errores en Primero tú, luego la IA, para que tú no.
+        - listitem [ref=f53e368]:
+          - button "Profesor Levi Profesor Levi Presenta los cursos. Con levita explica; con mandil se pone a construir." [ref=f53e369] [cursor=pointer]:
+            - generic [ref=f53e370]:
+              - img "Profesor Levi" [ref=f53e371]
+              - generic [aria-hidden] [ref=f53e372]: ¡Manos a la obra!
+            - generic [ref=f53e373]: Profesor Levi
+            - generic [ref=f53e374]: Presenta los cursos. Con levita explica; con mandil se pone a construir.
+        - listitem [ref=f53e375]:
+          - button "Robot Roberto Robot Roberto Resuelve los ejercicios de Lógica y Matemáticas paso a paso." [ref=f53e376] [cursor=pointer]:
+            - generic [ref=f53e377]:
+              - img "Robot Roberto" [ref=f53e378]
+              - generic [aria-hidden] [ref=f53e379]: Te enseño cómo se llega a la respuesta.
+            - generic [ref=f53e380]: Robot Roberto
+            - generic [ref=f53e381]: Resuelve los ejercicios de Lógica y Matemáticas paso a paso.
+        - listitem [ref=f53e382]:
+          - button "Copérnico Green Copérnico Green Científico invitado. Da las mini clases de Primero tú, luego la IA." [ref=f53e383] [cursor=pointer]:
+            - generic [ref=f53e384]:
+              - img "Copérnico Green" [ref=f53e385]
+              - generic [aria-hidden] [ref=f53e386]: ¡Primero lo intentas tú!
+            - generic [ref=f53e387]: Copérnico Green
+            - generic [ref=f53e388]: Científico invitado. Da las mini clases de Primero tú, luego la IA.
+        - listitem [ref=f53e389]:
+          - button "Diana Diana Inventora y colega del Profesor Levi. Presenta los cursos nuevos; su brazo mecánico hace la tarea contigo." [ref=f53e390] [cursor=pointer]:
+            - generic [ref=f53e391]:
+              - img "Diana" [ref=f53e392]
+              - generic [aria-hidden] [ref=f53e393]: ¡Empieza con lo que tienes!
+            - generic [ref=f53e394]: Diana
+            - generic [ref=f53e395]: Inventora y colega del Profesor Levi. Presenta los cursos nuevos; su brazo mecánico hace la tarea contigo.
+    - generic [ref=f53e397]:
+      - heading "Cómo funciona cada lección" [level=2] [ref=f53e398]
+      - generic [ref=f53e399]:
+        - generic [ref=f53e400]:
+          - paragraph [aria-hidden] [ref=f53e401]: "1"
+          - heading "Aprende" [level=3] [ref=f53e402]
+          - paragraph [ref=f53e403]: Videos cortos que explican cada tema paso a paso.
+        - generic [ref=f53e404]:
+          - paragraph [aria-hidden] [ref=f53e405]: "2"
+          - heading "Repasa" [level=3] [ref=f53e406]
+          - paragraph [ref=f53e407]: Una guía en PDF por lección, para leer y tener a la mano.
+        - generic [ref=f53e408]:
+          - paragraph [aria-hidden] [ref=f53e409]: "3"
+          - heading "Practica" [level=3] [ref=f53e410]
+          - paragraph [ref=f53e411]: Ejercicios que se califican al momento. Siempre hay otros nuevos para seguir practicando.
+        - generic [ref=f53e412]:
+          - paragraph [aria-hidden] [ref=f53e413]: "4"
+          - heading "Certifícate" [level=3] [ref=f53e414]
+          - paragraph [ref=f53e415]: Al aprobar todas las lecciones recibes tu certificado con folio verificable.
+  - contentinfo [ref=f53e416]:
+    - generic [ref=f53e417]:
+      - paragraph [ref=f53e418]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f53e419]:
+        - link "Aviso de privacidad" [ref=f53e420] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f53e421] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

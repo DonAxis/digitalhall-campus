@@ -1,0 +1,183 @@
+- generic [ref=f8e3]:
+  - banner [ref=f8e4]:
+    - generic [ref=f8e5]:
+      - link [ref=f8e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f8e7]
+        - generic [ref=f8e8]:
+          - paragraph [ref=f8e9]: HALL
+          - paragraph [ref=f8e10]: Campus
+      - navigation [ref=f8e11]:
+        - link "Cursos" [ref=f8e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f8e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f8e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f8e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f8e16]:
+    - generic [ref=f8e17]:
+      - paragraph [ref=f8e18]: Prueba del motor · logica-1-razonamiento · lección 04
+      - region "Ejercicios" [ref=f8e19]:
+        - generic [ref=f8e20]:
+          - heading "Ejercicios" [level=2] [ref=f8e21]
+          - paragraph [ref=f8e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f8e23]: 10 de 10
+        - paragraph [ref=f8e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f8e25]:
+          - generic [ref=f8e26]: Modo profe
+          - generic [ref=f8e27]: Semilla 436153
+          - button "Ver respuestas" [ref=f8e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f8e29] [cursor=pointer]
+        - list [ref=f8e30]:
+          - listitem [ref=f8e31]:
+            - paragraph [ref=f8e32]: 1. El camino de Cuadri
+            - generic [ref=f8e33]:
+              - paragraph [ref=f8e34]: En cada letrero, Cuadri va a la izquierda si la respuesta es V y a la derecha si es F. ¿A qué salida llega?
+              - img [ref=f8e35]:
+                - generic [ref=f8e42]: SI (V)
+                - generic [ref=f8e43]: SI NO (F)
+                - generic [ref=f8e44]: SI
+                - generic [ref=f8e45]: SI NO
+                - generic [ref=f8e46]: SI
+                - generic [ref=f8e47]: SI NO
+                - generic [ref=f8e49]: ¿Tienes tarea?
+                - generic [ref=f8e51]: ¿Hay dinero?
+                - generic [ref=f8e53]: ¿Tienes hambre?
+                - generic [ref=f8e55]: A
+                - generic [ref=f8e57]: B
+                - generic [ref=f8e59]: C
+                - generic [ref=f8e61]: D
+                - generic [ref=f8e62]: ← Cuadri empieza aquí
+              - generic [ref=f8e63]:
+                - generic [ref=f8e64]:
+                  - generic [ref=f8e65]: V
+                  - text: Tienes tarea
+                - generic [ref=f8e66]:
+                  - generic [ref=f8e67]: F
+                  - text: Hay dinero
+                - generic [ref=f8e68]:
+                  - generic [ref=f8e69]: F
+                  - text: Tienes hambre
+            - radiogroup "Opciones del ejercicio 1" [ref=f8e70]:
+              - radio "A" [ref=f8e71] [cursor=pointer]
+              - radio "B" [ref=f8e72] [cursor=pointer]
+              - radio "C" [ref=f8e73] [cursor=pointer]
+              - radio "D" [ref=f8e74] [cursor=pointer]
+          - listitem [ref=f8e75]:
+            - paragraph [ref=f8e76]: 2. ¿Qué camino toma?
+            - generic [ref=f8e77]:
+              - paragraph [ref=f8e78]: Con este dato, ¿qué haces?
+              - generic [ref=f8e79]: Si hay leche, entonces haces licuado; si no, haces café.
+              - generic [ref=f8e81]:
+                - generic [ref=f8e82]: F
+                - text: Hay leche.
+            - radiogroup "Opciones del ejercicio 2" [ref=f8e83]:
+              - radio "Haces licuado" [ref=f8e84] [cursor=pointer]
+              - radio "Haces café" [ref=f8e85] [cursor=pointer]
+          - listitem [ref=f8e86]:
+            - paragraph [ref=f8e87]: 3. ¿Qué caso rompe la regla?
+            - generic [ref=f8e88]:
+              - paragraph [ref=f8e89]: ¿En cuál de estos casos NO se cumplió la regla?
+              - generic [ref=f8e90]: Si tienes examen, entonces estudias en la noche.
+            - radiogroup "Opciones del ejercicio 3" [ref=f8e91]:
+              - radio "Tienes examen y estudias en la noche" [ref=f8e92] [cursor=pointer]
+              - radio "Tienes examen y no estudias en la noche" [ref=f8e93] [cursor=pointer]
+              - radio "No tienes examen y no estudias en la noche" [ref=f8e94] [cursor=pointer]
+              - radio "No tienes examen y estudias en la noche" [ref=f8e95] [cursor=pointer]
+          - listitem [ref=f8e96]:
+            - paragraph [ref=f8e97]: 4. Reglas en orden
+            - generic [ref=f8e98]:
+              - paragraph [ref=f8e99]: ¿Qué le toca a Luis? Revisa las reglas de arriba abajo.
+              - generic [ref=f8e100]: 1. Si tienes menos de 12 años → $402. Si no, si tienes 60 años o más → $503. Si no → $80
+              - generic [ref=f8e101]:
+                - generic [ref=f8e102]: Luis
+                - generic [ref=f8e103]: "Edad: 60 años"
+            - radiogroup "Opciones del ejercicio 4" [ref=f8e104]:
+              - radio "$40" [ref=f8e105] [cursor=pointer]
+              - radio "$50" [ref=f8e106] [cursor=pointer]
+              - radio "$80" [ref=f8e107] [cursor=pointer]
+          - listitem [ref=f8e108]:
+            - paragraph [ref=f8e109]: 5. ¿Qué caso rompe la regla?
+            - generic [ref=f8e110]:
+              - paragraph [ref=f8e111]: ¿En cuál de estos casos NO se cumplió la regla?
+              - generic [ref=f8e112]: Si hace frío, entonces usas chamarra.
+            - radiogroup "Opciones del ejercicio 5" [ref=f8e113]:
+              - radio "Hace frío y no usas chamarra" [ref=f8e114] [cursor=pointer]
+              - radio "No hace frío y usas chamarra" [ref=f8e115] [cursor=pointer]
+              - radio "Hace frío y usas chamarra" [ref=f8e116] [cursor=pointer]
+              - radio "No hace frío y no usas chamarra" [ref=f8e117] [cursor=pointer]
+          - listitem [ref=f8e118]:
+            - paragraph [ref=f8e119]: 6. ¿Qué camino toma?
+            - generic [ref=f8e120]:
+              - paragraph [ref=f8e121]: Con estos datos, ¿qué haces?
+              - generic [ref=f8e122]: Si está nublado OR dijeron que va a llover, entonces llevas paraguas; si no, lo dejas en casa.
+              - generic [ref=f8e123]:
+                - generic [ref=f8e124]:
+                  - generic [ref=f8e125]: V
+                  - text: Está nublado.
+                - generic [ref=f8e126]:
+                  - generic [ref=f8e127]: V
+                  - text: Dijeron que va a llover.
+            - radiogroup "Opciones del ejercicio 6" [ref=f8e128]:
+              - radio "Llevas paraguas" [ref=f8e129] [cursor=pointer]
+              - radio "Lo dejas en casa" [ref=f8e130] [cursor=pointer]
+          - listitem [ref=f8e131]:
+            - paragraph [ref=f8e132]: 7. Reglas en orden
+            - generic [ref=f8e133]:
+              - paragraph [ref=f8e134]: ¿Qué le toca a Paty? Revisa las reglas de arriba abajo.
+              - generic [ref=f8e135]: 1. Si compras más de $1000 → 10 % de descuento2. Si no, si eres socio → 5 %3. Si no → sin descuento
+              - generic [ref=f8e136]:
+                - generic [ref=f8e137]: Paty
+                - generic [ref=f8e138]: "Compra: $1300"
+                - generic [ref=f8e139]: ¿Socio? No
+            - radiogroup "Opciones del ejercicio 7" [ref=f8e140]:
+              - radio "10 %" [ref=f8e141] [cursor=pointer]
+              - radio "5 %" [ref=f8e142] [cursor=pointer]
+              - radio "Sin descuento" [ref=f8e143] [cursor=pointer]
+          - listitem [ref=f8e144]:
+            - paragraph [ref=f8e145]: 8. ¿Se puede concluir?
+            - generic [ref=f8e146]:
+              - paragraph [ref=f8e147]: La regla siempre se cumple. Hoy no estudias en la noche. ¿Tienes examen?
+              - generic [ref=f8e148]: Si tienes examen, entonces estudias en la noche.
+            - radiogroup "Opciones del ejercicio 8" [ref=f8e149]:
+              - radio "Sí" [ref=f8e150] [cursor=pointer]
+              - radio "No" [ref=f8e151] [cursor=pointer]
+              - radio "No se puede saber" [ref=f8e152] [cursor=pointer]
+          - listitem [ref=f8e153]:
+            - paragraph [ref=f8e154]: 9. ¿Se puede concluir?
+            - generic [ref=f8e155]:
+              - paragraph [ref=f8e156]: La regla siempre se cumple. Hoy usas chamarra. ¿Hace frío?
+              - generic [ref=f8e157]: Si hace frío, entonces usas chamarra.
+            - radiogroup "Opciones del ejercicio 9" [ref=f8e158]:
+              - radio "Sí" [ref=f8e159] [cursor=pointer]
+              - radio "No" [ref=f8e160] [cursor=pointer]
+              - radio "No se puede saber" [ref=f8e161] [cursor=pointer]
+          - listitem [ref=f8e162]:
+            - paragraph [ref=f8e163]: 10. ¿Qué camino toma?
+            - generic [ref=f8e164]:
+              - paragraph [ref=f8e165]: Con estos datos, ¿qué haces?
+              - generic [ref=f8e166]: Si tienes boleto AND llegaste a tiempo, entonces entras a la función; si no, esperas la siguiente.
+              - generic [ref=f8e167]:
+                - generic [ref=f8e168]:
+                  - generic [ref=f8e169]: V
+                  - text: Tienes boleto.
+                - generic [ref=f8e170]:
+                  - generic [ref=f8e171]: F
+                  - text: Llegaste a tiempo.
+            - radiogroup "Opciones del ejercicio 10" [ref=f8e172]:
+              - radio "Entras a la función" [ref=f8e173] [cursor=pointer]
+              - radio "Esperas la siguiente" [ref=f8e174] [cursor=pointer]
+        - generic [ref=f8e175]:
+          - button "Enviar" [ref=f8e177] [cursor=pointer]
+          - paragraph [ref=f8e178]: "Tu mejor calificación se guarda en tu cuenta. Estos ejercicios son práctica: todavía no cuentan para el certificado."
+  - contentinfo [ref=f8e179]:
+    - generic [ref=f8e180]:
+      - paragraph [ref=f8e181]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f8e182]:
+        - link "Aviso de privacidad" [ref=f8e183] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f8e184] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

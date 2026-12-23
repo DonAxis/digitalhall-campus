@@ -1,0 +1,51 @@
+- generic [ref=f15e3]:
+  - banner [ref=f15e4]:
+    - generic [ref=f15e5]:
+      - link [ref=f15e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f15e7]
+        - generic [ref=f15e8]:
+          - paragraph [ref=f15e9]: HALL
+          - paragraph [ref=f15e10]: Campus
+      - navigation [ref=f15e11]:
+        - link "Cursos" [ref=f15e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f15e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f15e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f15e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f15e16]:
+    - generic [ref=f15e17]:
+      - paragraph [ref=f15e18]: Prueba del motor · hidroponia · lección 03
+      - region "Ejercicios" [ref=f15e19]:
+        - generic [ref=f15e20]:
+          - heading "Ejercicios" [level=2] [ref=f15e21]
+          - paragraph [ref=f15e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f15e23]: 10 de 10
+        - generic [ref=f15e24]:
+          - generic [ref=f15e25]: Modo profe
+          - generic [ref=f15e26]: Semilla 80235
+          - button "Ver respuestas" [ref=f15e27] [cursor=pointer]
+          - button "Otra semilla" [ref=f15e28] [cursor=pointer]
+        - generic [ref=f15e29]:
+          - list [ref=f15e30]:
+            - listitem [ref=f15e31]: 10 preguntas, una a la vez. No puedes regresar.
+            - listitem [ref=f15e32]: "Cada pregunta tiene su tiempo: de 35 a 90 segundos. Si se acaba, pasa a la siguiente."
+            - listitem [ref=f15e33]:
+              - text: Para aprobar necesitas
+              - generic [ref=f15e34]: 9 de 10
+              - text: (90 %).
+            - listitem [ref=f15e35]: En las preguntas con números, escribe solo la cifra (puedes usar punto o coma).
+          - button "Empezar" [ref=f15e36] [cursor=pointer]
+        - paragraph [ref=f15e37]: "Tu mejor calificación se guarda en tu cuenta. Estos ejercicios son práctica: todavía no cuentan para el certificado."
+  - contentinfo [ref=f15e38]:
+    - generic [ref=f15e39]:
+      - paragraph [ref=f15e40]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f15e41]:
+        - link "Aviso de privacidad" [ref=f15e42] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f15e43] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

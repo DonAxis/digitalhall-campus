@@ -1,0 +1,279 @@
+- generic [ref=f59e3]:
+  - banner [ref=f59e4]:
+    - generic [ref=f59e5]:
+      - link [ref=f59e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f59e7]
+        - generic [ref=f59e8]:
+          - paragraph [ref=f59e9]: HALL
+          - paragraph [ref=f59e10]: Campus
+      - navigation [ref=f59e11]:
+        - link "Cursos" [ref=f59e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f59e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f59e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f59e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f59e16]:
+    - generic [ref=f59e17]:
+      - paragraph [ref=f59e18]: Prueba del motor · logica-2-algoritmos · lección 06
+      - region "Ejercicios" [ref=f59e19]:
+        - generic [ref=f59e20]:
+          - heading "Ejercicios" [level=2] [ref=f59e21]
+          - paragraph [ref=f59e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f59e23]: 10 de 10
+        - paragraph [ref=f59e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f59e25]:
+          - generic [ref=f59e26]: Modo profe
+          - generic [ref=f59e27]: Semilla 897353
+          - button "Ver respuestas" [ref=f59e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f59e29] [cursor=pointer]
+        - list [ref=f59e30]:
+          - listitem [ref=f59e31]:
+            - paragraph [ref=f59e32]: 1. ¿Qué da con este caso?
+            - generic [ref=f59e33]:
+              - paragraph [ref=f59e34]:
+                - text: Sigue el proceso tal como está escrito con la lista −5, −4, −1, −8, −8. ¿Qué resultado da en
+                - generic [ref=f59e35]: mayor
+                - text: "?"
+              - paragraph [ref=f59e36]: "Debe: encontrar la temperatura más alta."
+              - list [ref=f59e38]:
+                - listitem [ref=f59e39]:
+                  - text: Guarda 0 en
+                  - generic [ref=f59e40]: mayor
+                  - text: .
+                - listitem [ref=f59e41]:
+                  - text: "Para cada temperatura: si es mayor que"
+                  - generic [ref=f59e42]: mayor
+                  - text: ", guárdala en"
+                  - generic [ref=f59e43]: mayor
+                  - text: .
+            - textbox "Respuesta del ejercicio 1" [ref=f59e46]:
+              - /placeholder: ""
+          - listitem [ref=f59e47]:
+            - paragraph [ref=f59e48]: 2. Corrige el paso
+            - generic [ref=f59e49]:
+              - paragraph [ref=f59e50]: Con la lista 175, 250, 207, 254, 252 este proceso da 100 en lugar de 175. ¿Qué cambio lo corrige para cualquier lista?
+              - paragraph [ref=f59e51]: "Debe: encontrar el precio más bajo."
+              - list [ref=f59e53]:
+                - listitem [ref=f59e54]:
+                  - text: Guarda 100 en
+                  - generic [ref=f59e55]: menor
+                  - text: .
+                - listitem [ref=f59e56]:
+                  - text: "Para cada precio: si es menor que"
+                  - generic [ref=f59e57]: menor
+                  - text: ", guárdalo en"
+                  - generic [ref=f59e58]: menor
+                  - text: .
+            - radiogroup "Opciones del ejercicio 2" [ref=f59e59]:
+              - radio "Guardar 50 al inicio en menor" [ref=f59e60] [cursor=pointer]
+              - radio "Guardar al inicio el primer precio en menor" [ref=f59e61] [cursor=pointer]
+              - radio "Guardar 0 al inicio en menor" [ref=f59e62] [cursor=pointer]
+              - radio "Cambiar “menor que” por “mayor que”" [ref=f59e63] [cursor=pointer]
+          - listitem [ref=f59e64]:
+            - paragraph [ref=f59e65]: 3. ¿Pasa las pruebas?
+            - generic [ref=f59e66]:
+              - paragraph [ref=f59e67]: Sigue el proceso con cada prueba. ¿Pasa las tres (da lo que debe dar en todas)?
+              - paragraph [ref=f59e68]: "Debe: contar cuántas calificaciones son de 8 o más."
+              - list [ref=f59e70]:
+                - listitem [ref=f59e71]:
+                  - text: Guarda 0 en
+                  - generic [ref=f59e72]: aprobados
+                  - text: .
+                - listitem [ref=f59e73]:
+                  - text: "Para cada calificación: si es mayor que 8, suma 1 a"
+                  - generic [ref=f59e74]: aprobados
+                  - text: .
+              - table [ref=f59e75]:
+                - rowgroup [ref=f59e76]:
+                  - row [ref=f59e77]:
+                    - columnheader "Prueba" [ref=f59e78]
+                    - columnheader "Debe dar" [ref=f59e79]
+                  - row [ref=f59e80]:
+                    - cell "9, 6, 6, 7" [ref=f59e81]
+                    - cell "1" [ref=f59e82]
+                  - row [ref=f59e83]:
+                    - cell "10, 9, 9, 10, 10, 10" [ref=f59e84]
+                    - cell "6" [ref=f59e85]
+                  - row [ref=f59e86]:
+                    - cell "5, 8, 6, 7, 5" [ref=f59e87]
+                    - cell "1" [ref=f59e88]
+            - radiogroup "Opciones del ejercicio 3" [ref=f59e89]:
+              - radio "Sí, pasa las tres" [ref=f59e90] [cursor=pointer]
+              - radio "No, falla al menos una" [ref=f59e91] [cursor=pointer]
+          - listitem [ref=f59e92]:
+            - paragraph [ref=f59e93]: 4. ¿Qué caso lo rompe?
+            - generic [ref=f59e94]:
+              - paragraph [ref=f59e95]: Este proceso tiene un error que solo aparece con algunos casos. ¿Con cuál de estas listas da un resultado equivocado?
+              - paragraph [ref=f59e96]: "Debe: encontrar la temperatura más alta."
+              - list [ref=f59e98]:
+                - listitem [ref=f59e99]:
+                  - text: Guarda 0 en
+                  - generic [ref=f59e100]: mayor
+                  - text: .
+                - listitem [ref=f59e101]:
+                  - text: "Para cada temperatura: si es mayor que"
+                  - generic [ref=f59e102]: mayor
+                  - text: ", guárdala en"
+                  - generic [ref=f59e103]: mayor
+                  - text: .
+            - radiogroup "Opciones del ejercicio 4" [ref=f59e104]:
+              - radio "−7, 9, −7, 13, 14" [ref=f59e105] [cursor=pointer]
+              - radio "9, 8, 15, −5" [ref=f59e106] [cursor=pointer]
+              - radio "4, 13, 14, 20, 20" [ref=f59e107] [cursor=pointer]
+              - radio "−4, −5, −9, −10, −11" [ref=f59e108] [cursor=pointer]
+          - listitem [ref=f59e109]:
+            - paragraph [ref=f59e110]: 5. Corrige el paso
+            - generic [ref=f59e111]:
+              - paragraph [ref=f59e112]: Con la lista 139, 202, 261, 278 este proceso da 100 en lugar de 139. ¿Qué cambio lo corrige para cualquier lista?
+              - paragraph [ref=f59e113]: "Debe: encontrar el precio más bajo."
+              - list [ref=f59e115]:
+                - listitem [ref=f59e116]:
+                  - text: Guarda 100 en
+                  - generic [ref=f59e117]: menor
+                  - text: .
+                - listitem [ref=f59e118]:
+                  - text: "Para cada precio: si es menor que"
+                  - generic [ref=f59e119]: menor
+                  - text: ", guárdalo en"
+                  - generic [ref=f59e120]: menor
+                  - text: .
+            - radiogroup "Opciones del ejercicio 5" [ref=f59e121]:
+              - radio "Guardar 50 al inicio en menor" [ref=f59e122] [cursor=pointer]
+              - radio "Cambiar “menor que” por “mayor que”" [ref=f59e123] [cursor=pointer]
+              - radio "Guardar 0 al inicio en menor" [ref=f59e124] [cursor=pointer]
+              - radio "Guardar al inicio el primer precio en menor" [ref=f59e125] [cursor=pointer]
+          - listitem [ref=f59e126]:
+            - paragraph [ref=f59e127]: 6. ¿Qué da con este caso?
+            - generic [ref=f59e128]:
+              - paragraph [ref=f59e129]:
+                - text: Sigue el proceso tal como está escrito con la lista 5, 10, 2, 3, 2, 8. ¿Qué resultado da en
+                - generic [ref=f59e130]: promedio
+                - text: "?"
+              - paragraph [ref=f59e131]: "Debe: sacar el promedio de una lista de números."
+              - list [ref=f59e133]:
+                - listitem [ref=f59e134]:
+                  - text: Guarda 0 en
+                  - generic [ref=f59e135]: total
+                  - text: .
+                - listitem [ref=f59e136]:
+                  - text: "Para cada número: súmalo a"
+                  - generic [ref=f59e137]: total
+                  - text: .
+                - listitem [ref=f59e138]:
+                  - text: Divide
+                  - generic [ref=f59e139]: total
+                  - text: entre 5 y guárdalo en
+                  - generic [ref=f59e140]: promedio
+                  - text: .
+            - textbox "Respuesta del ejercicio 6" [ref=f59e143]:
+              - /placeholder: ""
+          - listitem [ref=f59e144]:
+            - paragraph [ref=f59e145]: 7. ¿Pasa las pruebas?
+            - generic [ref=f59e146]:
+              - paragraph [ref=f59e147]: Sigue el proceso con cada prueba. ¿Pasa las tres (da lo que debe dar en todas)?
+              - paragraph [ref=f59e148]: "Debe: encontrar el precio más bajo."
+              - list [ref=f59e150]:
+                - listitem [ref=f59e151]:
+                  - text: Guarda 100 en
+                  - generic [ref=f59e152]: menor
+                  - text: .
+                - listitem [ref=f59e153]:
+                  - text: "Para cada precio: si es menor que"
+                  - generic [ref=f59e154]: menor
+                  - text: ", guárdalo en"
+                  - generic [ref=f59e155]: menor
+                  - text: .
+              - table [ref=f59e156]:
+                - rowgroup [ref=f59e157]:
+                  - row [ref=f59e158]:
+                    - columnheader "Prueba" [ref=f59e159]
+                    - columnheader "Debe dar" [ref=f59e160]
+                  - row [ref=f59e161]:
+                    - cell "222, 239, 171" [ref=f59e162]
+                    - cell "171" [ref=f59e163]
+                  - row [ref=f59e164]:
+                    - cell "235, 178, 60, 217, 167" [ref=f59e165]
+                    - cell "60" [ref=f59e166]
+                  - row [ref=f59e167]:
+                    - cell "125, 25, 191, 77, 37" [ref=f59e168]
+                    - cell "25" [ref=f59e169]
+            - radiogroup "Opciones del ejercicio 7" [ref=f59e170]:
+              - radio "Sí, pasa las tres" [ref=f59e171] [cursor=pointer]
+              - radio "No, falla al menos una" [ref=f59e172] [cursor=pointer]
+          - listitem [ref=f59e173]:
+            - paragraph [ref=f59e174]: 8. ¿Qué caso lo rompe?
+            - generic [ref=f59e175]:
+              - paragraph [ref=f59e176]: Este proceso tiene un error que solo aparece con algunos casos. ¿Con cuál de estas listas da un resultado equivocado?
+              - paragraph [ref=f59e177]: "Debe: contar cuántas calificaciones son de 6 o más."
+              - list [ref=f59e179]:
+                - listitem [ref=f59e180]:
+                  - text: Guarda 0 en
+                  - generic [ref=f59e181]: aprobados
+                  - text: .
+                - listitem [ref=f59e182]:
+                  - text: "Para cada calificación: si es mayor que 6, suma 1 a"
+                  - generic [ref=f59e183]: aprobados
+                  - text: .
+            - radiogroup "Opciones del ejercicio 8" [ref=f59e184]:
+              - radio "5, 9, 8, 9" [ref=f59e185] [cursor=pointer]
+              - radio "8, 5, 10, 10" [ref=f59e186] [cursor=pointer]
+              - radio "9, 7, 7, 9, 6" [ref=f59e187] [cursor=pointer]
+              - radio "8, 5, 9, 8" [ref=f59e188] [cursor=pointer]
+          - listitem [ref=f59e189]:
+            - paragraph [ref=f59e190]: 9. ¿Qué caso lo rompe?
+            - generic [ref=f59e191]:
+              - paragraph [ref=f59e192]: Este proceso tiene un error que solo aparece con algunos casos. ¿Con cuál de estas listas da un resultado equivocado?
+              - paragraph [ref=f59e193]: "Debe: encontrar el precio más bajo."
+              - list [ref=f59e195]:
+                - listitem [ref=f59e196]:
+                  - text: Guarda 100 en
+                  - generic [ref=f59e197]: menor
+                  - text: .
+                - listitem [ref=f59e198]:
+                  - text: "Para cada precio: si es menor que"
+                  - generic [ref=f59e199]: menor
+                  - text: ", guárdalo en"
+                  - generic [ref=f59e200]: menor
+                  - text: .
+            - radiogroup "Opciones del ejercicio 9" [ref=f59e201]:
+              - radio "138, 110, 198, 199" [ref=f59e202] [cursor=pointer]
+              - radio "51, 111, 203, 69, 145" [ref=f59e203] [cursor=pointer]
+              - radio "108, 248, 72" [ref=f59e204] [cursor=pointer]
+              - radio "48, 258, 26, 67" [ref=f59e205] [cursor=pointer]
+          - listitem [ref=f59e206]:
+            - paragraph [ref=f59e207]: 10. ¿Qué da con este caso?
+            - generic [ref=f59e208]:
+              - paragraph [ref=f59e209]:
+                - text: Sigue el proceso tal como está escrito con la lista 273, 280, 180, 102. ¿Qué resultado da en
+                - generic [ref=f59e210]: menor
+                - text: "?"
+              - paragraph [ref=f59e211]: "Debe: encontrar el precio más bajo."
+              - list [ref=f59e213]:
+                - listitem [ref=f59e214]:
+                  - text: Guarda 100 en
+                  - generic [ref=f59e215]: menor
+                  - text: .
+                - listitem [ref=f59e216]:
+                  - text: "Para cada precio: si es menor que"
+                  - generic [ref=f59e217]: menor
+                  - text: ", guárdalo en"
+                  - generic [ref=f59e218]: menor
+                  - text: .
+            - textbox "Respuesta del ejercicio 10" [ref=f59e221]:
+              - /placeholder: ""
+        - generic [ref=f59e222]:
+          - button "Enviar" [ref=f59e224] [cursor=pointer]
+          - paragraph [ref=f59e225]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f59e226]:
+    - generic [ref=f59e227]:
+      - paragraph [ref=f59e228]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f59e229]:
+        - link "Aviso de privacidad" [ref=f59e230] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f59e231] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

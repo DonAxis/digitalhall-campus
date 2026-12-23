@@ -1,0 +1,111 @@
+- generic [ref=f30e3]:
+  - banner [ref=f30e4]:
+    - generic [ref=f30e5]:
+      - link [ref=f30e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f30e7]
+        - generic [ref=f30e8]:
+          - paragraph [ref=f30e9]: HALL
+          - paragraph [ref=f30e10]: Campus
+      - navigation [ref=f30e11]:
+        - link "Cursos" [ref=f30e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f30e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f30e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f30e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f30e16]:
+    - generic [ref=f30e17]:
+      - paragraph [ref=f30e18]: Prueba del motor · matematicas-2-fracciones-decimales-porcentajes · lección 06
+      - region "Ejercicios" [ref=f30e19]:
+        - heading "Ejercicios" [level=2] [ref=f30e21]
+        - paragraph [ref=f30e22]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f30e23]:
+          - generic [ref=f30e24]: Modo profe
+          - generic [ref=f30e25]: Semilla 51874
+          - button "Ver respuestas" [ref=f30e26] [cursor=pointer]
+          - button "Otra semilla" [ref=f30e27] [cursor=pointer]
+        - list [ref=f30e28]:
+          - listitem [ref=f30e29]:
+            - paragraph [ref=f30e30]: 1. Precio con descuento
+            - paragraph [ref=f30e32]: Una chamarra de $160 tiene 10 % de descuento. ¿Cuánto pagas?
+            - generic [ref=f30e34]:
+              - generic [ref=f30e35]: $
+              - textbox "Respuesta del ejercicio 1" [ref=f30e36]:
+                - /placeholder: ""
+          - listitem [ref=f30e37]:
+            - paragraph [ref=f30e38]: 2. Precio con descuento
+            - paragraph [ref=f30e40]: Una chamarra de $850 tiene 20 % de descuento. ¿Cuánto pagas?
+            - generic [ref=f30e42]:
+              - generic [ref=f30e43]: $
+              - textbox "Respuesta del ejercicio 2" [ref=f30e44]:
+                - /placeholder: ""
+          - listitem [ref=f30e45]:
+            - paragraph [ref=f30e46]: 3. Paga lo que queda
+            - paragraph [ref=f30e48]: Algo de $1,200 tiene 25 % de descuento. ¿Cuánto pagas?
+            - generic [ref=f30e50]:
+              - generic [ref=f30e51]: $
+              - textbox "Respuesta del ejercicio 3" [ref=f30e52]:
+                - /placeholder: ""
+          - listitem [ref=f30e53]:
+            - paragraph [ref=f30e54]: 4. La propina
+            - paragraph [ref=f30e56]: La cuenta es de $1,540. ¿Cuánto es una propina del 10 %?
+            - generic [ref=f30e58]:
+              - generic [ref=f30e59]: $
+              - textbox "Respuesta del ejercicio 4" [ref=f30e60]:
+                - /placeholder: ""
+          - listitem [ref=f30e61]:
+            - paragraph [ref=f30e62]: 5. La propina
+            - paragraph [ref=f30e64]: La cuenta es de $760. ¿Cuánto es una propina del 20 %?
+            - generic [ref=f30e66]:
+              - generic [ref=f30e67]: $
+              - textbox "Respuesta del ejercicio 5" [ref=f30e68]:
+                - /placeholder: ""
+          - listitem [ref=f30e69]:
+            - paragraph [ref=f30e70]: 6. El IVA
+            - paragraph [ref=f30e72]: ¿Cuánto es el IVA (16 %) de $2,900?
+            - generic [ref=f30e74]:
+              - generic [ref=f30e75]: $
+              - textbox "Respuesta del ejercicio 6" [ref=f30e76]:
+                - /placeholder: ""
+          - listitem [ref=f30e77]:
+            - paragraph [ref=f30e78]: 7. Total con IVA
+            - paragraph [ref=f30e80]: Una cotización dice $500 más IVA. ¿Cuánto pagas en total?
+            - generic [ref=f30e82]:
+              - generic [ref=f30e83]: $
+              - textbox "Respuesta del ejercicio 7" [ref=f30e84]:
+                - /placeholder: ""
+          - listitem [ref=f30e85]:
+            - paragraph [ref=f30e86]: 8. Problema de la vida real
+            - paragraph [ref=f30e88]: Una playera de $300 tiene 10 % de descuento y un pantalón de $420 tiene 50 %. ¿Cuánto pagas por los dos?
+            - generic [ref=f30e90]:
+              - generic [ref=f30e91]: $
+              - textbox "Respuesta del ejercicio 8" [ref=f30e92]:
+                - /placeholder: ""
+          - listitem [ref=f30e93]:
+            - paragraph [ref=f30e94]: "9. Repaso: porcentajes (lección 5)"
+            - paragraph [ref=f30e96]: 25 % de 760 =
+            - textbox "Respuesta del ejercicio 9" [ref=f30e99]:
+              - /placeholder: ""
+          - listitem [ref=f30e100]:
+            - paragraph [ref=f30e101]: "10. Repaso: decimales (lección 4)"
+            - paragraph [ref=f30e103]:
+              - generic [ref=f30e104]:
+                - generic [ref=f30e105]: "2"
+                - generic [ref=f30e106]: "5"
+              - text: =
+            - textbox "Respuesta del ejercicio 10" [ref=f30e109]:
+              - /placeholder: en decimal
+        - generic [ref=f30e110]:
+          - button "Enviar" [ref=f30e112] [cursor=pointer]
+          - paragraph [ref=f30e113]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f30e114]:
+    - generic [ref=f30e115]:
+      - paragraph [ref=f30e116]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f30e117]:
+        - link "Aviso de privacidad" [ref=f30e118] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f30e119] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

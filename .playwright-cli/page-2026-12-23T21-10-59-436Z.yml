@@ -1,0 +1,87 @@
+- generic [ref=f5e3]:
+  - banner [ref=f5e4]:
+    - generic [ref=f5e5]:
+      - link [ref=f5e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f5e7]
+        - generic [ref=f5e8]:
+          - paragraph [ref=f5e9]: HALL
+          - paragraph [ref=f5e10]: Campus
+      - navigation [ref=f5e11]:
+        - link "Cursos" [ref=f5e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f5e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f5e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f5e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f5e16]:
+    - generic [ref=f5e17]:
+      - paragraph [ref=f5e18]: Prueba del motor · matematicas-1-calculo-mental · lección 06
+      - region "Ejercicios" [ref=f5e19]:
+        - heading "Ejercicios" [level=2] [ref=f5e21]
+        - paragraph [ref=f5e22]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f5e23]:
+          - generic [ref=f5e24]: Modo profe
+          - generic [ref=f5e25]: Semilla 537138
+          - button "Ver respuestas" [ref=f5e26] [cursor=pointer]
+          - button "Otra semilla" [ref=f5e27] [cursor=pointer]
+        - list [ref=f5e28]:
+          - listitem [ref=f5e29]:
+            - paragraph [ref=f5e30]: 1. Estima antes de calcular
+            - paragraph [ref=f5e32]: "Estima 77 × 16: redondea cada número a la decena más cercana y multiplica. ¿Cuánto da la estimación?"
+            - textbox "Respuesta del ejercicio 1" [ref=f5e34]
+          - listitem [ref=f5e35]:
+            - paragraph [ref=f5e36]: 2. Estima antes de calcular
+            - paragraph [ref=f5e38]: "Estima 32 × 28: redondea cada número a la decena más cercana y multiplica. ¿Cuánto da la estimación?"
+            - textbox "Respuesta del ejercicio 2" [ref=f5e40]
+          - listitem [ref=f5e41]:
+            - paragraph [ref=f5e42]: 3. ¿Cuál tiene sentido?
+            - generic [ref=f5e43]:
+              - paragraph [ref=f5e44]: 430 ÷ 5. ¿Cuál de estos resultados tiene sentido? Escribe el número.
+              - paragraph [ref=f5e45]: a) 9 b) 860 c) 86
+            - textbox "Respuesta del ejercicio 3" [ref=f5e47]
+          - listitem [ref=f5e48]:
+            - paragraph [ref=f5e49]: 4. ¿Cuál tiene sentido?
+            - generic [ref=f5e50]:
+              - paragraph [ref=f5e51]: 171 ÷ 9. ¿Cuál de estos resultados tiene sentido? Escribe el número.
+              - paragraph [ref=f5e52]: a) 19 b) 190 c) 2
+            - textbox "Respuesta del ejercicio 4" [ref=f5e54]
+          - listitem [ref=f5e55]:
+            - paragraph [ref=f5e56]: 5. El orden de las operaciones
+            - paragraph [ref=f5e58]: (7 + 7) × 7 =
+            - textbox "Respuesta del ejercicio 5" [ref=f5e60]
+          - listitem [ref=f5e61]:
+            - paragraph [ref=f5e62]: 6. El orden de las operaciones
+            - paragraph [ref=f5e64]: 2 + 9 × 8 =
+            - textbox "Respuesta del ejercicio 6" [ref=f5e66]
+          - listitem [ref=f5e67]:
+            - paragraph [ref=f5e68]: 7. Problema de la vida real
+            - paragraph [ref=f5e70]: Compras 2 cosas de $28 y 2 de $11. ¿Cuánto pagas en total? (Estima primero para revisar.)
+            - generic [ref=f5e71]:
+              - generic [ref=f5e72]: $
+              - textbox "Respuesta del ejercicio 7" [ref=f5e73]
+          - listitem [ref=f5e74]:
+            - paragraph [ref=f5e75]: 8. La calculadora "se equivocó"
+            - paragraph [ref=f5e77]: Tecleaste 46 × 4 y la pantalla dice 1,840. ¿Cuál es el resultado correcto?
+            - textbox "Respuesta del ejercicio 8" [ref=f5e79]
+          - listitem [ref=f5e80]:
+            - paragraph [ref=f5e81]: "9. Repaso: lección 5"
+            - paragraph [ref=f5e83]: 20 ÷ 5 =
+            - textbox "Respuesta del ejercicio 9" [ref=f5e85]
+          - listitem [ref=f5e86]:
+            - paragraph [ref=f5e87]: "10. Repaso: lección 4"
+            - paragraph [ref=f5e89]: 57 × 3 =
+            - textbox "Respuesta del ejercicio 10" [ref=f5e91]
+        - generic [ref=f5e92]:
+          - button "Enviar" [ref=f5e94] [cursor=pointer]
+          - paragraph [ref=f5e95]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f5e96]:
+    - generic [ref=f5e97]:
+      - paragraph [ref=f5e98]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f5e99]:
+        - link "Aviso de privacidad" [ref=f5e100] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f5e101] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

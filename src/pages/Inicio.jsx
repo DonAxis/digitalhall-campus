@@ -77,7 +77,7 @@ export default function Inicio() {
       <section id="rutas" className="max-w-6xl mx-auto px-4 py-16 sm:py-20 scroll-mt-4">
         <h2 className="font-serif text-3xl sm:text-4xl font-bold text-hall-navy mb-2">Nuestros cursos</h2>
         <p className="text-hall-dark/70 mb-12 max-w-2xl">
-          {LINEAS.reduce((n, l) => n + l.cursos.length, 0)} cursos en preparación: rutas completas por niveles y cursos de una sola pieza.
+          {LINEAS.reduce((n, l) => n + l.cursos.length, 0)} rutas y cursos: rutas completas por niveles y cursos de una sola pieza.
           El avance que ves es real, al {FECHA_AVANCE}.
         </p>
         {LINEAS.map((linea) => (
@@ -167,11 +167,14 @@ const Avance = ({ conVideo, total }) => (
   </div>
 )
 
+// Clases fijas para que Tailwind las incluya.
+const COLUMNAS = { 2: 'lg:grid-cols-2', 3: 'lg:grid-cols-3', 4: 'lg:grid-cols-4' }
+
 // Los niveles de una ruta como líneas de metro: cada nivel es una estación.
 // En celular la línea va hacia abajo; en pantalla grande, de izquierda a derecha.
 function Metro({ niveles }) {
   return (
-    <ol className="relative grid gap-8 lg:gap-4 lg:grid-cols-4">
+    <ol className={`relative grid gap-8 lg:gap-4 ${COLUMNAS[niveles.length] ?? 'lg:grid-cols-4'}`}>
       {niveles.map((nivel, i) => {
         const enMarcha = nivel.estado !== 'planeado'
         const ultimo = i === niveles.length - 1

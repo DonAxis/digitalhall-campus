@@ -1,0 +1,30 @@
+- generic [ref=f40e3]:
+  - banner [ref=f40e4]:
+    - generic [ref=f40e5]:
+      - link [ref=f40e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f40e7]
+        - generic [ref=f40e8]:
+          - paragraph [ref=f40e9]: HALL
+          - paragraph [ref=f40e10]: Campus
+      - navigation [ref=f40e11]:
+        - link "Cursos" [ref=f40e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f40e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f40e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f40e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f40e16]:
+    - generic [ref=f40e17]:
+      - paragraph [ref=f40e18]: Prueba del motor · matematicas-4-algebra-basica · lección 04
+      - paragraph [ref=f40e19]: Cargando los ejercicios…
+  - contentinfo [ref=f40e20]:
+    - generic [ref=f40e21]:
+      - paragraph [ref=f40e22]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f40e23]:
+        - link "Aviso de privacidad" [ref=f40e24] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f40e25] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

@@ -1,0 +1,57 @@
+/* GENERADO por scripts/importar-ejercicios.mjs: estilos del contenido de los prototipos, aislados en .paq-logica-4-python */
+.paq-logica-4-python{--azul:#13294b; --oro:#c9a227; --gris:#6b7280; --borde:#e5e7eb; --verde:#16a34a; --rojo:#dc2626;}
+.paq-logica-4-python .intro{font-size: 15px; color: #374151; background: #fff; border: 1px solid var(--borde); border-radius: 10px; padding: 12px 18px;}
+.paq-logica-4-python h2{font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--gris); margin: 0 0 6px;}
+.paq-logica-4-python p.preg{font-size: 17px; margin: 0 0 14px; font-weight: 600;}
+.paq-logica-4-python .cuerpo{display: flex; gap: 22px; flex-wrap: wrap; align-items: flex-start;}
+.paq-logica-4-python .proceso{font-size: 17px; background: #fff8e6; border-left: 4px solid var(--oro); border-radius: 6px; padding: 10px 16px; margin: 0; min-width: 300px;}
+.paq-logica-4-python .proceso ol{margin: 0; padding-left: 26px; line-height: 1.9;}
+.paq-logica-4-python .proceso .dentro{margin-left: 22px;}
+.paq-logica-4-python .proceso .titulo{font-weight: 700; color: var(--azul); margin-bottom: 2px;}
+.paq-logica-4-python .objetivo{font-size: 16px; margin: 0 0 10px;}
+.paq-logica-4-python .caja{display: inline-block; border: 2px solid var(--azul); border-radius: 5px; padding: 0 6px; line-height: 1.35; font-weight: 700; color: var(--azul); background: #fff;}
+.paq-logica-4-python .parte{display: inline-block; border-radius: 5px; padding: 0 7px; line-height: 1.5; font-weight: 700; color: #fff; background: #7c3aed; font-size: .92em; letter-spacing: .02em;}
+.paq-logica-4-python .num{font-weight: 700;}
+.paq-logica-4-python .lista{display: inline-flex; gap: 6px; flex-wrap: wrap; margin: 4px 0;}
+.paq-logica-4-python .lista span{min-width: 38px; text-align: center; border: 2px solid #cbd5e1; border-radius: 7px; padding: 4px 8px; font-weight: 700; background: #fff;}
+.paq-logica-4-python .lista span.ord{border-color: var(--verde); background: #ecfdf3;}
+.paq-logica-4-python .lista.chica span{min-width: 30px; padding: 2px 6px; font-size: 15px;}
+.paq-logica-4-python .ficha{display: inline-flex; gap: 16px; flex-wrap: wrap; background: #f3f4f6; border-radius: 8px; padding: 10px 14px; font-size: 16px; margin-top: 10px;}
+.paq-logica-4-python .ficha .rojo{color: var(--rojo); font-weight: 700;}
+.paq-logica-4-python table.datos{border-collapse: collapse; font-size: 15px; margin-top: 6px;}
+.paq-logica-4-python table.datos th, .paq-logica-4-python table.datos td{border: 1px solid #d1d5db; padding: 5px 12px; text-align: center;}
+.paq-logica-4-python table.datos th{background: #f3f4f6;}
+.paq-logica-4-python table.datos td.mal{color: var(--rojo); font-weight: 700;}
+.paq-logica-4-python details.borr{font-size: 14px; color: var(--gris);}
+.paq-logica-4-python details.borr summary{cursor: pointer; font-weight: 600; margin-bottom: 6px;}
+.paq-logica-4-python .borr table{border-collapse: collapse;}
+.paq-logica-4-python .borr th, .paq-logica-4-python .borr td{border: 1px solid #d1d5db; padding: 0; text-align: center;}
+.paq-logica-4-python .borr th{background: #f3f4f6; padding: 4px 10px; font-size: 13px; color: #374151;}
+.paq-logica-4-python .borr td.et{padding: 2px 10px; background: #f9fafb; font-size: 13px;}
+.paq-logica-4-python .borr input{width: 64px; border: 0; padding: 5px 4px; font: inherit; text-align: center; background: transparent;}
+.paq-logica-4-python .borr input:focus{outline: 2px solid var(--oro);}
+.paq-logica-4-python .pseudo{font-family: Consolas, "Cascadia Mono", monospace; font-size: 16px; line-height: 1.75; background: #f8fafc; border: 1px solid #d8dee8; border-left: 4px solid var(--azul); border-radius: 6px; padding: 10px 16px; min-width: 260px; white-space: pre;}
+.paq-logica-4-python .pseudo b{color: var(--azul);}
+.paq-logica-4-python .pseudo .txt{color: #9a3412;}
+.paq-logica-4-python .pseudo .nl{display: inline-block; width: 2.2em; color: #9ca3af; user-select: none;}
+.paq-logica-4-python .pseudo .ln.marca{background: #fef3c7; margin: 0 -16px; padding: 0 16px;}
+.paq-logica-4-python .diagrama{max-width: 100%; height: auto;}
+.paq-logica-4-python .salida{font-family: Consolas, monospace; background: #111827; color: #e5e7eb; border-radius: 6px; padding: 8px 14px; white-space: pre; display: inline-block; min-width: 160px;}
+.paq-logica-4-python .entrada{font-size: 15px; color: #374151; margin-top: 8px;}
+@media (max-width: 600px){
+.paq-logica-4-python .proceso{min-width: 0;}
+}
+.paq-logica-4-python .pseudo.py b{color: #7c2d12;}
+.paq-logica-4-python .pseudo.py .fn{color: #1d4ed8;}
+.paq-logica-4-python .pseudo.py .com{color: #6b7280; font-style: italic;}
+.paq-logica-4-python .err{color: #fca5a5;}
+@media (max-width: 600px){
+}
+@media (max-width: 600px){
+}
+@media (max-width: 600px){
+}
+@media (max-width: 600px){
+}
+@media (max-width: 600px){
+}

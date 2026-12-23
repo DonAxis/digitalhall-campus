@@ -1,0 +1,119 @@
+- generic [ref=f92e3]:
+  - banner [ref=f92e4]:
+    - generic [ref=f92e5]:
+      - link [ref=f92e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f92e7]
+        - generic [ref=f92e8]:
+          - paragraph [ref=f92e9]: HALL
+          - paragraph [ref=f92e10]: Campus
+      - navigation [ref=f92e11]:
+        - link "Cursos" [ref=f92e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f92e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f92e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f92e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f92e16]:
+    - generic [ref=f92e17]:
+      - paragraph [ref=f92e18]: Prueba del motor · matematicas-4-algebra-basica · lección 03
+      - region "Ejercicios" [ref=f92e19]:
+        - generic [ref=f92e20]:
+          - heading "Ejercicios" [level=2] [ref=f92e21]
+          - paragraph [ref=f92e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f92e23]: 9 de 10
+        - paragraph [ref=f92e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f92e25]:
+          - generic [ref=f92e26]: Modo profe
+          - generic [ref=f92e27]: Semilla 292710
+          - button "Ver respuestas" [ref=f92e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f92e29] [cursor=pointer]
+        - list [ref=f92e30]:
+          - listitem [ref=f92e31]:
+            - paragraph [ref=f92e32]: 1. Multiplica y suma
+            - paragraph [ref=f92e34]: 5x + 3 = 33
+            - generic [ref=f92e36]:
+              - generic [ref=f92e37]: x =
+              - textbox "Respuesta del ejercicio 1" [ref=f92e38]:
+                - /placeholder: ""
+          - listitem [ref=f92e39]:
+            - paragraph [ref=f92e40]: 2. Multiplica y suma
+            - paragraph [ref=f92e42]: 6x + 8 = 56
+            - generic [ref=f92e44]:
+              - generic [ref=f92e45]: x =
+              - textbox "Respuesta del ejercicio 2" [ref=f92e46]:
+                - /placeholder: ""
+          - listitem [ref=f92e47]:
+            - paragraph [ref=f92e48]: 3. Multiplica y resta
+            - paragraph [ref=f92e50]: 9x − 1 = 107
+            - generic [ref=f92e52]:
+              - generic [ref=f92e53]: x =
+              - textbox "Respuesta del ejercicio 3" [ref=f92e54]:
+                - /placeholder: ""
+          - listitem [ref=f92e55]:
+            - paragraph [ref=f92e56]: 4. Multiplica y resta
+            - paragraph [ref=f92e58]: 6x − 10 = 14
+            - generic [ref=f92e60]:
+              - generic [ref=f92e61]: x =
+              - textbox "Respuesta del ejercicio 4" [ref=f92e62]:
+                - /placeholder: ""
+          - listitem [ref=f92e63]:
+            - paragraph [ref=f92e64]: 5. Divide y suma
+            - paragraph [ref=f92e66]:
+              - generic [ref=f92e67]:
+                - generic [ref=f92e68]: x
+                - generic [ref=f92e69]: "6"
+              - text: + 4 = 14
+            - generic [ref=f92e71]:
+              - generic [ref=f92e72]: x =
+              - textbox "Respuesta del ejercicio 5" [ref=f92e73]:
+                - /placeholder: ""
+          - listitem [ref=f92e74]:
+            - paragraph [ref=f92e75]: 6. Con números grandes
+            - paragraph [ref=f92e77]: 5x + 90 = 180
+            - generic [ref=f92e79]:
+              - generic [ref=f92e80]: x =
+              - textbox "Respuesta del ejercicio 6" [ref=f92e81]:
+                - /placeholder: ""
+          - listitem [ref=f92e82]:
+            - paragraph [ref=f92e83]: 7. Comprueba
+            - paragraph [ref=f92e85]: Si x = 7, ¿cuánto vale 7x + 15?
+            - textbox "Respuesta del ejercicio 7" [ref=f92e88]:
+              - /placeholder: ""
+          - listitem [ref=f92e89]:
+            - paragraph [ref=f92e90]: 8. Problema de la vida real
+            - paragraph [ref=f92e92]: Un técnico cobra $60 por ir a tu casa más $40 por hora (precios de ejemplo). Pagaste $220. ¿Cuántas horas trabajó? (60 + 40x = 220)
+            - generic [ref=f92e94]:
+              - textbox "Respuesta del ejercicio 8" [ref=f92e95]:
+                - /placeholder: ""
+              - generic [ref=f92e96]: horas
+          - listitem [ref=f92e97]:
+            - paragraph [ref=f92e98]: "9. Repaso: despejar (lección 2)"
+            - paragraph [ref=f92e100]:
+              - generic [ref=f92e101]:
+                - generic [ref=f92e102]: x
+                - generic [ref=f92e103]: "7"
+              - text: = 4
+            - generic [ref=f92e105]:
+              - generic [ref=f92e106]: x =
+              - textbox "Respuesta del ejercicio 9" [ref=f92e107]:
+                - /placeholder: ""
+          - listitem [ref=f92e108]:
+            - paragraph [ref=f92e109]: "10. Repaso: porcentajes (Nivel 2)"
+            - paragraph [ref=f92e111]: 50 % de 280 =
+            - textbox "Respuesta del ejercicio 10" [ref=f92e114]:
+              - /placeholder: ""
+        - generic [ref=f92e115]:
+          - button "Enviar" [ref=f92e117] [cursor=pointer]
+          - paragraph [ref=f92e118]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f92e119]:
+    - generic [ref=f92e120]:
+      - paragraph [ref=f92e121]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f92e122]:
+        - link "Aviso de privacidad" [ref=f92e123] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f92e124] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

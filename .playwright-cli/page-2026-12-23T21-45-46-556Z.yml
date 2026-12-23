@@ -1,0 +1,124 @@
+- generic [ref=f101e3]:
+  - banner [ref=f101e4]:
+    - generic [ref=f101e5]:
+      - link [ref=f101e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f101e7]
+        - generic [ref=f101e8]:
+          - paragraph [ref=f101e9]: HALL
+          - paragraph [ref=f101e10]: Campus
+      - navigation [ref=f101e11]:
+        - link "Cursos" [ref=f101e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f101e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f101e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f101e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f101e16]:
+    - generic [ref=f101e17]:
+      - paragraph [ref=f101e18]: Prueba del motor · ponle-precio · lección 06
+      - region "Ejercicios" [ref=f101e19]:
+        - generic [ref=f101e20]:
+          - heading "Ejercicios" [level=2] [ref=f101e21]
+          - paragraph [ref=f101e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f101e23]: 10 de 10
+        - paragraph [ref=f101e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f101e25]:
+          - generic [ref=f101e26]: Modo profe
+          - generic [ref=f101e27]: Semilla 962286
+          - button "Ver respuestas" [ref=f101e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f101e29] [cursor=pointer]
+        - generic [ref=f101e30]: Puedes usar calculadora, pero estima antes cuánto debe dar. Escribe las cantidades con punto decimal (por ejemplo, 12.50); el signo $ es opcional.
+        - list [ref=f101e31]:
+          - listitem [ref=f101e32]:
+            - paragraph [ref=f101e33]: 1. Lo que te queda
+            - paragraph [ref=f101e35]: Vendes en $195 y el costo variable de cada pieza es $145. ¿Cuánto te queda por pieza para pagar los fijos?
+            - generic [ref=f101e37]:
+              - generic [ref=f101e38]: $
+              - textbox "Respuesta del ejercicio 1" [ref=f101e39]:
+                - /placeholder: ""
+          - listitem [ref=f101e40]:
+            - paragraph [ref=f101e41]: 2. Punto de equilibrio
+            - paragraph [ref=f101e43]: Tus fijos son $4,000 al mes y te quedan $62 por pieza. ¿Cuántas piezas necesitas vender para no perder?
+            - generic [ref=f101e45]:
+              - textbox "Respuesta del ejercicio 2" [ref=f101e46]:
+                - /placeholder: ""
+              - generic [ref=f101e47]: piezas
+          - listitem [ref=f101e48]:
+            - paragraph [ref=f101e49]: 3. Punto de equilibrio
+            - paragraph [ref=f101e51]: Tus fijos son $2,100 al mes y te quedan $16 por pieza. ¿Cuántas piezas necesitas vender para no perder?
+            - generic [ref=f101e53]:
+              - textbox "Respuesta del ejercicio 3" [ref=f101e54]:
+                - /placeholder: ""
+              - generic [ref=f101e55]: piezas
+          - listitem [ref=f101e56]:
+            - paragraph [ref=f101e57]: 4. Para la ganancia que quieres
+            - paragraph [ref=f101e59]: Fijos de $1,700, quieres que el negocio gane $2,500 al mes y te quedan $10 por pieza. ¿Cuántas piezas necesitas vender?
+            - generic [ref=f101e61]:
+              - textbox "Respuesta del ejercicio 4" [ref=f101e62]:
+                - /placeholder: ""
+              - generic [ref=f101e63]: piezas
+          - listitem [ref=f101e64]:
+            - paragraph [ref=f101e65]: 5. ¿Es posible?
+            - paragraph [ref=f101e67]: Necesitas vender 305 piezas al mes y vendes 26 días al mes. ¿Cuántas al día, redondeando hacia arriba?
+            - generic [ref=f101e69]:
+              - textbox "Respuesta del ejercicio 5" [ref=f101e70]:
+                - /placeholder: ""
+              - generic [ref=f101e71]: piezas
+          - listitem [ref=f101e72]:
+            - paragraph [ref=f101e73]: 6. Precio para no perder
+            - paragraph [ref=f101e75]: Costo variable $110, fijos $4,000 al mes, y calculas vender 200 piezas. ¿Cuál es el precio mínimo para no perder?
+            - generic [ref=f101e77]:
+              - generic [ref=f101e78]: $
+              - textbox "Respuesta del ejercicio 6" [ref=f101e79]:
+                - /placeholder: ""
+          - listitem [ref=f101e80]:
+            - paragraph [ref=f101e81]: 7. Encuentra el error
+            - paragraph [ref=f101e83]: "Fijos $1,800, precio $120, costo variable $100. Calcularon: $1,800 ÷ $120 = 15 piezas. ¿Qué está mal?"
+            - radiogroup "Opciones del ejercicio 7" [ref=f101e84]:
+              - 'radio "Nada: está bien" [ref=f101e85] [cursor=pointer]'
+              - radio "Debió sumar los fijos y el precio" [ref=f101e86] [cursor=pointer]
+              - radio "Debió dividir entre lo que queda ($20), no entre el precio" [ref=f101e87] [cursor=pointer]
+              - radio "Debió multiplicar los fijos por el precio" [ref=f101e88] [cursor=pointer]
+          - listitem [ref=f101e89]:
+            - paragraph [ref=f101e90]: 8. Lo que usaste · repaso de la lección 1
+            - paragraph [ref=f101e92]: Compras un litro de resina en $420. Un lote usa 150 ml. ¿Cuánto cuesta el resina del lote?
+            - generic [ref=f101e94]:
+              - generic [ref=f101e95]: $
+              - textbox "Respuesta del ejercicio 8" [ref=f101e96]:
+                - /placeholder: ""
+          - listitem [ref=f101e97]:
+            - paragraph [ref=f101e98]: 9. Precio desde el margen · repaso de la lección 5
+            - paragraph [ref=f101e100]: Te cuesta $118 y quieres un margen de 50 %. ¿En cuánto la vendes?
+            - generic [ref=f101e102]:
+              - generic [ref=f101e103]: $
+              - textbox "Respuesta del ejercicio 9" [ref=f101e104]:
+                - /placeholder: ""
+          - listitem [ref=f101e105]:
+            - paragraph [ref=f101e106]: "10. Caso: los tamales de Lupita"
+            - paragraph [ref=f101e108]: Lupita (caso inventado) vende cada tamal en $23; su costo variable es $18. Sus fijos son $1,000 al mes y quiere que el negocio gane $3,500.
+            - generic [ref=f101e109]:
+              - generic [ref=f101e110]:
+                - generic [ref=f101e111]: Tamales para no perder
+                - textbox "Tamales para no perder, ejercicio 10" [ref=f101e112]:
+                  - /placeholder: ""
+                - generic [ref=f101e113]: piezas
+              - generic [ref=f101e114]:
+                - generic [ref=f101e115]: Tamales para la ganancia que quiere
+                - textbox "Tamales para la ganancia que quiere, ejercicio 10" [ref=f101e116]:
+                  - /placeholder: ""
+                - generic [ref=f101e117]: piezas
+        - generic [ref=f101e118]:
+          - button "Enviar" [ref=f101e120] [cursor=pointer]
+          - paragraph [ref=f101e121]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f101e122]:
+    - generic [ref=f101e123]:
+      - paragraph [ref=f101e124]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f101e125]:
+        - link "Aviso de privacidad" [ref=f101e126] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f101e127] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

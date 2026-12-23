@@ -1,0 +1,46 @@
+- generic [ref=f8e3]:
+  - banner [ref=f8e4]:
+    - generic [ref=f8e5]:
+      - link [ref=f8e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f8e7]
+        - generic [ref=f8e8]:
+          - paragraph [ref=f8e9]: HALL
+          - paragraph [ref=f8e10]: Campus
+      - navigation [ref=f8e11]:
+        - link "Cursos" [ref=f8e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f8e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f8e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f8e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f8e16]:
+    - generic [ref=f8e17]:
+      - paragraph [ref=f8e18]: Prueba del motor · hidroponia · lección 08
+      - region "Ejercicios" [ref=f8e19]:
+        - heading "Ejercicios" [level=2] [ref=f8e21]
+        - generic [ref=f8e22]:
+          - generic [ref=f8e23]: Modo profe
+          - generic [ref=f8e24]: Semilla 25454
+          - button "Ver respuestas" [ref=f8e25] [cursor=pointer]
+          - button "Otra semilla" [ref=f8e26] [cursor=pointer]
+        - generic [ref=f8e27]:
+          - list [ref=f8e28]:
+            - listitem [ref=f8e29]: 10 preguntas, una a la vez. No puedes regresar.
+            - listitem [ref=f8e30]: "Cada pregunta tiene su tiempo: de 35 a 60 segundos. Si se acaba, pasa a la siguiente."
+            - listitem [ref=f8e31]:
+              - text: Para aprobar necesitas
+              - generic [ref=f8e32]: 9 de 10
+              - text: (90 %).
+          - button "Empezar" [ref=f8e33] [cursor=pointer]
+        - paragraph [ref=f8e34]: "Tu mejor calificación se guarda en tu cuenta. Estos ejercicios son práctica: todavía no cuentan para el certificado."
+  - contentinfo [ref=f8e35]:
+    - generic [ref=f8e36]:
+      - paragraph [ref=f8e37]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f8e38]:
+        - link "Aviso de privacidad" [ref=f8e39] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f8e40] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx

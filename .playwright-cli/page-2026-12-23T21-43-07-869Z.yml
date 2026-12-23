@@ -1,0 +1,295 @@
+- generic [ref=f62e3]:
+  - banner [ref=f62e4]:
+    - generic [ref=f62e5]:
+      - link [ref=f62e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=f62e7]
+        - generic [ref=f62e8]:
+          - paragraph [ref=f62e9]: HALL
+          - paragraph [ref=f62e10]: Campus
+      - navigation [ref=f62e11]:
+        - link "Cursos" [ref=f62e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=f62e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=f62e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=f62e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=f62e16]:
+    - generic [ref=f62e17]:
+      - paragraph [ref=f62e18]: Prueba del motor · logica-3-pseudocodigo · lección 03
+      - region "Ejercicios" [ref=f62e19]:
+        - generic [ref=f62e20]:
+          - heading "Ejercicios" [level=2] [ref=f62e21]
+          - paragraph [ref=f62e22]:
+            - text: "Tu mejor calificación:"
+            - generic [ref=f62e23]: 10 de 10
+        - paragraph [ref=f62e24]: 10 ejercicios. Se aprueba con 9 de 10. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        - generic [ref=f62e25]:
+          - generic [ref=f62e26]: Modo profe
+          - generic [ref=f62e27]: Semilla 508074
+          - button "Ver respuestas" [ref=f62e28] [cursor=pointer]
+          - button "Otra semilla" [ref=f62e29] [cursor=pointer]
+        - list [ref=f62e30]:
+          - listitem [ref=f62e31]:
+            - paragraph [ref=f62e32]: 1. Elige el diagrama
+            - generic [ref=f62e33]:
+              - paragraph [ref=f62e34]: ¿Cuál diagrama corresponde a este pseudocódigo?
+              - generic [ref=f62e35]:
+                - generic [ref=f62e36]: Algoritmo Descuento
+                - generic [ref=f62e38]: Leer compra
+                - generic [ref=f62e40]: Si compra > 500 Entonces
+                - generic [ref=f62e42]: Escribir "Tienes descuento"
+                - generic [ref=f62e44]: SiNo
+                - generic [ref=f62e46]: Escribir "Sin descuento"
+                - generic [ref=f62e48]: FinSi
+                - generic [ref=f62e50]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 1" [ref=f62e52]:
+              - radio [ref=f62e53] [cursor=pointer]:
+                - img [ref=f62e55]:
+                  - generic [ref=f62e57]: Inicio
+                  - generic [ref=f62e60]: Leer compra
+                  - generic [ref=f62e63]: compra > 500
+                  - generic [ref=f62e64]: Sí
+                  - generic [ref=f62e65]: "No"
+                  - generic [ref=f62e69]: Escribir "Sin descuento"
+                  - generic [ref=f62e73]: Escribir "Tienes descuento"
+                  - generic [ref=f62e79]: Fin
+              - radio [ref=f62e80] [cursor=pointer]:
+                - img [ref=f62e82]:
+                  - generic [ref=f62e84]: Inicio
+                  - generic [ref=f62e87]: Leer compra
+                  - generic [ref=f62e90]: compra > 500
+                  - generic [ref=f62e91]: Sí
+                  - generic [ref=f62e92]: "No"
+                  - generic [ref=f62e96]: Escribir "Tienes descuento"
+                  - generic [ref=f62e103]: Fin
+              - radio [ref=f62e104] [cursor=pointer]:
+                - img [ref=f62e106]:
+                  - generic [ref=f62e108]: Inicio
+                  - generic [ref=f62e111]: Leer compra
+                  - generic [ref=f62e114]: compra > 500
+                  - generic [ref=f62e115]: Sí
+                  - generic [ref=f62e116]: "No"
+                  - generic [ref=f62e120]: Escribir "Tienes descuento"
+                  - generic [ref=f62e124]: Escribir "Sin descuento"
+                  - generic [ref=f62e130]: Fin
+              - radio [ref=f62e131] [cursor=pointer]:
+                - img [ref=f62e133]:
+                  - generic [ref=f62e135]: Inicio
+                  - generic [ref=f62e138]: Leer compra
+                  - generic [ref=f62e141]: compra >= 500
+                  - generic [ref=f62e142]: Sí
+                  - generic [ref=f62e143]: "No"
+                  - generic [ref=f62e147]: Escribir "Tienes descuento"
+                  - generic [ref=f62e151]: Escribir "Sin descuento"
+                  - generic [ref=f62e157]: Fin
+          - listitem [ref=f62e158]:
+            - paragraph [ref=f62e159]: 2. ¿Qué escribe?
+            - generic [ref=f62e160]:
+              - paragraph [ref=f62e161]: La persona escribe 232. ¿Qué aparece en la pantalla?
+              - generic [ref=f62e162]:
+                - generic [ref=f62e163]: Algoritmo Descuento
+                - generic [ref=f62e165]: Leer compra
+                - generic [ref=f62e167]: Si compra > 500 Entonces
+                - generic [ref=f62e169]: Escribir "Tienes descuento"
+                - generic [ref=f62e171]: SiNo
+                - generic [ref=f62e173]: Escribir "Sin descuento"
+                - generic [ref=f62e175]: FinSi
+                - generic [ref=f62e177]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 2" [ref=f62e179]:
+              - radio "Sin descuento" [ref=f62e180] [cursor=pointer]
+              - radio "Tienes descuento" [ref=f62e181] [cursor=pointer]
+              - radio "Tienes descuento y Sin descuento" [ref=f62e182] [cursor=pointer]
+              - radio "(no escribe nada)" [ref=f62e183] [cursor=pointer]
+          - listitem [ref=f62e184]:
+            - paragraph [ref=f62e185]: 3. Elige el diagrama
+            - generic [ref=f62e186]:
+              - paragraph [ref=f62e187]: ¿Cuál diagrama corresponde a este pseudocódigo?
+              - generic [ref=f62e188]:
+                - generic [ref=f62e189]: Algoritmo Descuento
+                - generic [ref=f62e191]: Leer compra
+                - generic [ref=f62e193]: Si compra > 500 Entonces
+                - generic [ref=f62e195]: Escribir "Tienes descuento"
+                - generic [ref=f62e197]: SiNo
+                - generic [ref=f62e199]: Escribir "Sin descuento"
+                - generic [ref=f62e201]: FinSi
+                - generic [ref=f62e203]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 3" [ref=f62e205]:
+              - radio [ref=f62e206] [cursor=pointer]:
+                - img [ref=f62e208]:
+                  - generic [ref=f62e210]: Inicio
+                  - generic [ref=f62e213]: Leer compra
+                  - generic [ref=f62e216]: compra > 500
+                  - generic [ref=f62e217]: Sí
+                  - generic [ref=f62e218]: "No"
+                  - generic [ref=f62e222]: Escribir "Tienes descuento"
+                  - generic [ref=f62e229]: Fin
+              - radio [ref=f62e230] [cursor=pointer]:
+                - img [ref=f62e232]:
+                  - generic [ref=f62e234]: Inicio
+                  - generic [ref=f62e237]: Leer compra
+                  - generic [ref=f62e240]: compra > 500
+                  - generic [ref=f62e241]: Sí
+                  - generic [ref=f62e242]: "No"
+                  - generic [ref=f62e246]: Escribir "Tienes descuento"
+                  - generic [ref=f62e250]: Escribir "Sin descuento"
+                  - generic [ref=f62e256]: Fin
+              - radio [ref=f62e257] [cursor=pointer]:
+                - img [ref=f62e259]:
+                  - generic [ref=f62e261]: Inicio
+                  - generic [ref=f62e264]: Leer compra
+                  - generic [ref=f62e267]: compra > 500
+                  - generic [ref=f62e268]: Sí
+                  - generic [ref=f62e269]: "No"
+                  - generic [ref=f62e273]: Escribir "Sin descuento"
+                  - generic [ref=f62e277]: Escribir "Tienes descuento"
+                  - generic [ref=f62e283]: Fin
+              - radio [ref=f62e284] [cursor=pointer]:
+                - img [ref=f62e286]:
+                  - generic [ref=f62e288]: Inicio
+                  - generic [ref=f62e291]: Leer compra
+                  - generic [ref=f62e294]: compra >= 500
+                  - generic [ref=f62e295]: Sí
+                  - generic [ref=f62e296]: "No"
+                  - generic [ref=f62e300]: Escribir "Tienes descuento"
+                  - generic [ref=f62e304]: Escribir "Sin descuento"
+                  - generic [ref=f62e310]: Fin
+          - listitem [ref=f62e311]:
+            - paragraph [ref=f62e312]: 4. ¿Qué escribe?
+            - generic [ref=f62e313]:
+              - paragraph [ref=f62e314]: La persona escribe 117. ¿Qué aparece en la pantalla?
+              - generic [ref=f62e315]:
+                - generic [ref=f62e316]: Algoritmo Velocidad
+                - generic [ref=f62e318]: Leer km
+                - generic [ref=f62e320]: Si km > 80 Entonces
+                - generic [ref=f62e322]: Escribir "Vas muy rápido"
+                - generic [ref=f62e324]: SiNo
+                - generic [ref=f62e326]: Escribir "Velocidad correcta"
+                - generic [ref=f62e328]: FinSi
+                - generic [ref=f62e330]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 4" [ref=f62e332]:
+              - radio "Vas muy rápido" [ref=f62e333] [cursor=pointer]
+              - radio "(no escribe nada)" [ref=f62e334] [cursor=pointer]
+              - radio "Velocidad correcta" [ref=f62e335] [cursor=pointer]
+              - radio "Vas muy rápido y Velocidad correcta" [ref=f62e336] [cursor=pointer]
+          - listitem [ref=f62e337]:
+            - paragraph [ref=f62e338]: 5. Completa la condición
+            - generic [ref=f62e339]:
+              - paragraph [ref=f62e340]: ¿Qué condición va en el hueco para que el algoritmo escriba Tienes descuento si la compra es de más de 500?
+              - generic [ref=f62e341]:
+                - generic [ref=f62e342]: Algoritmo Descuento
+                - generic [ref=f62e344]: Leer compra
+                - generic [ref=f62e346]: Si ? Entonces
+                - generic [ref=f62e348]: Escribir "Tienes descuento"
+                - generic [ref=f62e350]: SiNo
+                - generic [ref=f62e352]: Escribir "Sin descuento"
+                - generic [ref=f62e354]: FinSi
+                - generic [ref=f62e356]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 5" [ref=f62e358]:
+              - radio "compra < 500" [ref=f62e359] [cursor=pointer]
+              - radio "compra > 500" [ref=f62e360] [cursor=pointer]
+              - radio "compra = 500" [ref=f62e361] [cursor=pointer]
+              - radio "compra >= 500" [ref=f62e362] [cursor=pointer]
+          - listitem [ref=f62e363]:
+            - paragraph [ref=f62e364]: 6. Y y O
+            - generic [ref=f62e365]:
+              - paragraph [ref=f62e366]: La persona escribe 6. ¿Qué aparece en la pantalla?
+              - generic [ref=f62e367]:
+                - generic [ref=f62e368]: Algoritmo Examen
+                - generic [ref=f62e370]: Leer cal
+                - generic [ref=f62e372]: Si cal >= 6 Y cal < 9 Entonces
+                - generic [ref=f62e374]: Escribir "Aprobado"
+                - generic [ref=f62e376]: SiNo
+                - generic [ref=f62e378]: Escribir "Revisa tu calificación"
+                - generic [ref=f62e380]: FinSi
+                - generic [ref=f62e382]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 6" [ref=f62e384]:
+              - radio "(no escribe nada)" [ref=f62e385] [cursor=pointer]
+              - radio "Aprobado" [ref=f62e386] [cursor=pointer]
+              - radio "Revisa tu calificación" [ref=f62e387] [cursor=pointer]
+              - radio "Aprobado y Revisa tu calificación" [ref=f62e388] [cursor=pointer]
+          - listitem [ref=f62e389]:
+            - paragraph [ref=f62e390]: 7. ¿Qué dato?
+            - generic [ref=f62e391]:
+              - paragraph [ref=f62e392]: ¿Con cuál de estos datos el algoritmo escribe Todavía no?
+              - generic [ref=f62e393]:
+                - generic [ref=f62e394]: Algoritmo Edad
+                - generic [ref=f62e396]: Leer edad
+                - generic [ref=f62e398]: Si edad >= 18 Entonces
+                - generic [ref=f62e400]: Escribir "Puede votar"
+                - generic [ref=f62e402]: SiNo
+                - generic [ref=f62e404]: Escribir "Todavía no"
+                - generic [ref=f62e406]: FinSi
+                - generic [ref=f62e408]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 7" [ref=f62e410]:
+              - radio "6" [ref=f62e411] [cursor=pointer]
+              - radio "18" [ref=f62e412] [cursor=pointer]
+              - radio "29" [ref=f62e413] [cursor=pointer]
+              - radio "38" [ref=f62e414] [cursor=pointer]
+          - listitem [ref=f62e415]:
+            - paragraph [ref=f62e416]: 8. ¿Qué dato?
+            - generic [ref=f62e417]:
+              - paragraph [ref=f62e418]: ¿Con cuál de estos datos el algoritmo escribe Par?
+              - generic [ref=f62e419]:
+                - generic [ref=f62e420]: Algoritmo Paridad
+                - generic [ref=f62e422]: Leer n
+                - generic [ref=f62e424]: Si n MOD 2 = 0 Entonces
+                - generic [ref=f62e426]: Escribir "Par"
+                - generic [ref=f62e428]: SiNo
+                - generic [ref=f62e430]: Escribir "Impar"
+                - generic [ref=f62e432]: FinSi
+                - generic [ref=f62e434]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 8" [ref=f62e436]:
+              - radio "32" [ref=f62e437] [cursor=pointer]
+              - radio "3" [ref=f62e438] [cursor=pointer]
+              - radio "13" [ref=f62e439] [cursor=pointer]
+              - radio "27" [ref=f62e440] [cursor=pointer]
+          - listitem [ref=f62e441]:
+            - paragraph [ref=f62e442]: 9. Completa la condición
+            - generic [ref=f62e443]:
+              - paragraph [ref=f62e444]: ¿Qué condición va en el hueco para que el algoritmo escriba Hace calor si hay más de 30 grados?
+              - generic [ref=f62e445]:
+                - generic [ref=f62e446]: Algoritmo Temperatura
+                - generic [ref=f62e448]: Leer grados
+                - generic [ref=f62e450]: Si ? Entonces
+                - generic [ref=f62e452]: Escribir "Hace calor"
+                - generic [ref=f62e454]: SiNo
+                - generic [ref=f62e456]: Escribir "Está agradable"
+                - generic [ref=f62e458]: FinSi
+                - generic [ref=f62e460]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 9" [ref=f62e462]:
+              - radio "grados >= 30" [ref=f62e463] [cursor=pointer]
+              - radio "grados < 30" [ref=f62e464] [cursor=pointer]
+              - radio "grados = 30" [ref=f62e465] [cursor=pointer]
+              - radio "grados > 30" [ref=f62e466] [cursor=pointer]
+          - listitem [ref=f62e467]:
+            - paragraph [ref=f62e468]: 10. ¿Qué escribe?
+            - generic [ref=f62e469]:
+              - paragraph [ref=f62e470]: La persona escribe 82. ¿Qué aparece en la pantalla?
+              - generic [ref=f62e471]:
+                - generic [ref=f62e472]: Algoritmo Velocidad
+                - generic [ref=f62e474]: Leer km
+                - generic [ref=f62e476]: Si km > 80 Entonces
+                - generic [ref=f62e478]: Escribir "Vas muy rápido"
+                - generic [ref=f62e480]: SiNo
+                - generic [ref=f62e482]: Escribir "Velocidad correcta"
+                - generic [ref=f62e484]: FinSi
+                - generic [ref=f62e486]: FinAlgoritmo
+            - radiogroup "Opciones del ejercicio 10" [ref=f62e488]:
+              - radio "Vas muy rápido" [ref=f62e489] [cursor=pointer]
+              - radio "Velocidad correcta" [ref=f62e490] [cursor=pointer]
+              - radio "(no escribe nada)" [ref=f62e491] [cursor=pointer]
+              - radio "Vas muy rápido y Velocidad correcta" [ref=f62e492] [cursor=pointer]
+        - generic [ref=f62e493]:
+          - button "Enviar" [ref=f62e495] [cursor=pointer]
+          - paragraph [ref=f62e496]: Por ahora tu calificación se guarda solo en este dispositivo. Pronto quedará en tu cuenta y contará para tu certificado.
+  - contentinfo [ref=f62e497]:
+    - generic [ref=f62e498]:
+      - paragraph [ref=f62e499]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=f62e500]:
+        - link "Aviso de privacidad" [ref=f62e501] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=f62e502] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
