@@ -19,21 +19,27 @@ export const TALLER_CURSOS = resolve(raiz, '..', 'cursos')
 export const CURSOS = [
   // Rutas por niveles
   { id: 'logica-1-razonamiento', carpeta: 'logica-1-razonamiento', ruta: 'logica', rutaTitulo: 'Lógica para pensar mejor', nivel: 1, titulo: 'Lógica y razonamiento' },
-  { id: 'logica-2-algoritmos', carpeta: 'logica-2-algoritmos', ruta: 'logica', rutaTitulo: 'Lógica para pensar mejor', nivel: 2, titulo: 'Algoritmos y resolución de problemas', borrador: true },
+  { id: 'logica-2-algoritmos', carpeta: 'logica-2-algoritmos', ruta: 'logica', rutaTitulo: 'Lógica para pensar mejor', nivel: 2, titulo: 'Algoritmos y resolución de problemas' },
+  { id: 'logica-3-pseudocodigo', carpeta: 'logica-3-pseudocodigo', ruta: 'logica', rutaTitulo: 'Lógica para pensar mejor', nivel: 3, titulo: 'Pseudocódigo y diagramas de flujo' },
+  { id: 'logica-4-python', carpeta: 'logica-4-python', ruta: 'logica', rutaTitulo: 'Lógica para pensar mejor', nivel: 4, titulo: 'Programación en Python y depuración' },
   { id: 'matematicas-1-calculo-mental', carpeta: 'matematicas-1-calculo-mental', ruta: 'matematicas', rutaTitulo: 'Matemáticas Fundamentales', nivel: 1, titulo: 'Cálculo mental y tablas' },
-  { id: 'dibujo-1-fundamentos', carpeta: 'dibujo/1-fundamentos', ruta: 'dibujo', rutaTitulo: 'Dibujo', nivel: 1, titulo: 'Fundamentos', borrador: true },
-  { id: 'dibujo-2-paisaje', carpeta: 'dibujo/2-paisaje', ruta: 'dibujo', rutaTitulo: 'Dibujo', nivel: 2, titulo: 'Paisaje', borrador: true },
-  { id: 'dibujo-3-rostros', carpeta: 'dibujo/3-rostros', ruta: 'dibujo', rutaTitulo: 'Dibujo', nivel: 3, titulo: 'Rostros', borrador: true },
+  { id: 'matematicas-2-fracciones-decimales-porcentajes', carpeta: 'matematicas-2-fracciones-decimales-porcentajes', ruta: 'matematicas', rutaTitulo: 'Matemáticas Fundamentales', nivel: 2, titulo: 'Fracciones, decimales y porcentajes' },
+  { id: 'matematicas-3-proporciones-y-graficas', carpeta: 'matematicas-3-proporciones-y-graficas', ruta: 'matematicas', rutaTitulo: 'Matemáticas Fundamentales', nivel: 3, titulo: 'Proporciones, regla de tres y gráficas' },
+  { id: 'matematicas-4-algebra-basica', carpeta: 'matematicas-4-algebra-basica', ruta: 'matematicas', rutaTitulo: 'Matemáticas Fundamentales', nivel: 4, titulo: 'Álgebra básica' },
+  { id: 'dibujo-1-fundamentos', carpeta: 'dibujo/1-fundamentos', ruta: 'dibujo', rutaTitulo: 'Dibujo', nivel: 1, titulo: 'Fundamentos' },
+  { id: 'dibujo-2-paisaje', carpeta: 'dibujo/2-paisaje', ruta: 'dibujo', rutaTitulo: 'Dibujo', nivel: 2, titulo: 'Paisaje' },
+  { id: 'dibujo-3-rostros', carpeta: 'dibujo/3-rostros', ruta: 'dibujo', rutaTitulo: 'Dibujo', nivel: 3, titulo: 'Rostros' },
   { id: 'caligrafia-1-cursiva', carpeta: 'caligrafia/1-cursiva', ruta: 'caligrafia', rutaTitulo: 'Caligrafía', nivel: 1, titulo: 'Letra cursiva' },
   { id: 'caligrafia-2-gotica', carpeta: 'caligrafia/2-gotica', ruta: 'caligrafia', rutaTitulo: 'Caligrafía', nivel: 2, titulo: 'Letra gótica' },
   { id: 'caligrafia-3-lettering', carpeta: 'caligrafia/3-lettering', ruta: 'caligrafia', rutaTitulo: 'Caligrafía', nivel: 3, titulo: 'Lettering con plumón de pincel' },
   // Cursos de una pieza
-  { id: 'comprension-lectora', carpeta: 'comprension-lectora', titulo: 'Comprensión lectora' },
+  { id: 'comprension-lectora', carpeta: 'comprension-lectora', ruta: 'comprension', rutaTitulo: 'Comprensión lectora', nivel: 1, titulo: 'Comprensión lectora' },
+  { id: 'comprension-lectora-2', carpeta: 'comprension-lectora/nivel-2', ruta: 'comprension', rutaTitulo: 'Comprensión lectora', nivel: 2, titulo: 'Lectura académica' },
   { id: 'gramatica-y-ortografia', carpeta: 'gramatica-y-ortografia', titulo: 'Escribe sin errores' },
   { id: 'tecnicas-de-estudio', carpeta: 'tecnicas-de-estudio', titulo: 'Primero tú, luego la IA' },
-  { id: 'hidroponia', carpeta: 'hidroponia', titulo: 'Huerto sin tierra', borrador: true },
-  { id: 'microverdes', carpeta: 'microverdes', titulo: 'Microverdes en tu ventana', borrador: true },
-  { id: 'ponle-precio', carpeta: 'ponle-precio', titulo: 'Ponle precio a lo que haces', borrador: true },
+  { id: 'hidroponia', carpeta: 'hidroponia', titulo: 'Huertos en tu ventana' },
+  { id: 'microverdes', carpeta: 'microverdes', titulo: 'Microverdes en tu ventana' },
+  { id: 'ponle-precio', carpeta: 'ponle-precio', titulo: 'Ponle precio a lo que haces' },
 ]
 
 // Archivos de la carpeta entrega/ que Campus muestra (el resto se ignora).

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22",
+ "generado": "2026-12-23",
  "cursos": [
   {
    "id": "logica-1-razonamiento",
@@ -76,7 +76,6 @@
    "rutaTitulo": "Lógica para pensar mejor",
    "nivel": 2,
    "titulo": "Algoritmos y resolución de problemas",
-   "borrador": true,
    "lecciones": [
     {
      "n": "01",
@@ -131,6 +130,144 @@
     {
      "n": "06",
      "titulo": "Probar y corregir",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "logica-3-pseudocodigo",
+   "ruta": "logica",
+   "rutaTitulo": "Lógica para pensar mejor",
+   "nivel": 3,
+   "titulo": "Pseudocódigo y diagramas de flujo",
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "De pasos a pseudocódigo",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "Variables y prueba de escritorio",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "Decidir: Si, Entonces, SiNo",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "Repetir: Mientras y Para",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "Recorrer listas",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "06",
+     "titulo": "Partes y errores",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "logica-4-python",
+   "ruta": "logica",
+   "rutaTitulo": "Lógica para pensar mejor",
+   "nivel": 4,
+   "titulo": "Programación en Python y depuración",
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "De pseudocódigo a Python",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "Decidir: if, elif y else",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "Repetir: while y for",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "Listas",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "Funciones",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "06",
+     "titulo": "Depurar: encontrar y arreglar errores",
      "archivos": [
       "video.mp4",
       "portada.jpg",
@@ -210,12 +347,218 @@
    ]
   },
   {
+   "id": "matematicas-2-fracciones-decimales-porcentajes",
+   "ruta": "matematicas",
+   "rutaTitulo": "Matemáticas Fundamentales",
+   "nivel": 2,
+   "titulo": "Fracciones, decimales y porcentajes",
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "¿Qué es una fracción?",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "Fracciones equivalentes",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "Sumar y restar fracciones",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "Decimales: el punto que asusta",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "Porcentajes mentalmente",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "06",
+     "titulo": "Descuentos, propinas e IVA",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "matematicas-3-proporciones-y-graficas",
+   "ruta": "matematicas",
+   "rutaTitulo": "Matemáticas Fundamentales",
+   "nivel": 3,
+   "titulo": "Proporciones, regla de tres y gráficas",
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "Razones y proporciones",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "Regla de tres directa",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "Regla de tres inversa",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "Precio por unidad y tipo de cambio",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "Gráficas de barras y de líneas",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "06",
+     "titulo": "Gráficas de pastel y promedios",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "matematicas-4-algebra-basica",
+   "ruta": "matematicas",
+   "rutaTitulo": "Matemáticas Fundamentales",
+   "nivel": 4,
+   "titulo": "Álgebra básica",
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "La incógnita es una caja",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "Despejar la x",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "Ecuaciones de dos pasos",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "Juntar términos y paréntesis",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "Del problema a la ecuación",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "06",
+     "titulo": "Fórmulas de la vida diaria",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    }
+   ]
+  },
+  {
    "id": "dibujo-1-fundamentos",
    "ruta": "dibujo",
    "rutaTitulo": "Dibujo",
    "nivel": 1,
    "titulo": "Fundamentos",
-   "borrador": true,
    "lecciones": [
     {
      "n": "01",
@@ -305,7 +648,6 @@
    "rutaTitulo": "Dibujo",
    "nivel": 2,
    "titulo": "Paisaje",
-   "borrador": true,
    "lecciones": [
     {
      "n": "01",
@@ -385,7 +727,6 @@
    "rutaTitulo": "Dibujo",
    "nivel": 3,
    "titulo": "Rostros",
-   "borrador": true,
    "lecciones": [
     {
      "n": "01",
@@ -728,6 +1069,9 @@
   },
   {
    "id": "comprension-lectora",
+   "ruta": "comprension",
+   "rutaTitulo": "Comprensión lectora",
+   "nivel": 1,
    "titulo": "Comprensión lectora",
    "lecciones": [
     {
@@ -788,6 +1132,81 @@
     {
      "n": "06",
      "titulo": "Lectura crítica",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf",
+      "hoja-practica.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comprension-lectora-2",
+   "ruta": "comprension",
+   "rutaTitulo": "Comprensión lectora",
+   "nivel": 2,
+   "titulo": "Lectura académica",
+   "lecciones": [
+    {
+     "n": "01",
+     "titulo": "Cómo está hecho un texto académico",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf",
+      "hoja-practica.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "La tesis y el hilo del autor",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf",
+      "hoja-practica.pdf"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "Resumir sin copiar",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf",
+      "hoja-practica.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "Comparar fuentes",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf",
+      "hoja-practica.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "¿Quién lo dice? Citas y evidencia",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf",
+      "hoja-practica.pdf"
+     ]
+    },
+    {
+     "n": "06",
+     "titulo": "Leer con IA sin que lea por ti",
      "archivos": [
       "video.mp4",
       "portada.jpg",
@@ -963,8 +1382,7 @@
   },
   {
    "id": "hidroponia",
-   "titulo": "Huerto sin tierra",
-   "borrador": true,
+   "titulo": "Huertos en tu ventana",
    "lecciones": [
     {
      "n": "01",
@@ -1061,7 +1479,6 @@
   {
    "id": "microverdes",
    "titulo": "Microverdes en tu ventana",
-   "borrador": true,
    "lecciones": [
     {
      "n": "01",
@@ -1118,52 +1535,87 @@
   {
    "id": "ponle-precio",
    "titulo": "Ponle precio a lo que haces",
-   "borrador": true,
    "lecciones": [
     {
      "n": "01",
      "titulo": "¿Cuánto te cuesta una pieza?",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "02",
      "titulo": "Lo que se tira también se paga",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "03",
      "titulo": "Tu hora también cuesta",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "04",
      "titulo": "Los gastos que no se ven",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "05",
      "titulo": "Margen no es lo mismo que sobreprecio",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "06",
      "titulo": "¿Cuántas tienes que vender?",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "07",
      "titulo": "Mirar a la competencia sin copiarla",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "08",
      "titulo": "Descuentos, mayoreo y paquetes",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "09",
      "titulo": "Cotizar trabajos a la medida",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     }
    ]
   }
