@@ -24,9 +24,9 @@ export const CURSOS = [
   { id: 'dibujo-1-fundamentos', carpeta: 'dibujo/1-fundamentos', ruta: 'dibujo', rutaTitulo: 'Dibujo', nivel: 1, titulo: 'Fundamentos', borrador: true },
   { id: 'dibujo-2-paisaje', carpeta: 'dibujo/2-paisaje', ruta: 'dibujo', rutaTitulo: 'Dibujo', nivel: 2, titulo: 'Paisaje', borrador: true },
   { id: 'dibujo-3-rostros', carpeta: 'dibujo/3-rostros', ruta: 'dibujo', rutaTitulo: 'Dibujo', nivel: 3, titulo: 'Rostros', borrador: true },
-  { id: 'caligrafia-1-cursiva', carpeta: 'caligrafia/1-cursiva', ruta: 'caligrafia', rutaTitulo: 'Caligrafía', nivel: 1, titulo: 'Letra cursiva', borrador: true },
-  { id: 'caligrafia-2-gotica', carpeta: 'caligrafia/2-gotica', ruta: 'caligrafia', rutaTitulo: 'Caligrafía', nivel: 2, titulo: 'Letra gótica', borrador: true },
-  { id: 'caligrafia-3-lettering', carpeta: 'caligrafia/3-lettering', ruta: 'caligrafia', rutaTitulo: 'Caligrafía', nivel: 3, titulo: 'Lettering con plumón de pincel', borrador: true },
+  { id: 'caligrafia-1-cursiva', carpeta: 'caligrafia/1-cursiva', ruta: 'caligrafia', rutaTitulo: 'Caligrafía', nivel: 1, titulo: 'Letra cursiva' },
+  { id: 'caligrafia-2-gotica', carpeta: 'caligrafia/2-gotica', ruta: 'caligrafia', rutaTitulo: 'Caligrafía', nivel: 2, titulo: 'Letra gótica' },
+  { id: 'caligrafia-3-lettering', carpeta: 'caligrafia/3-lettering', ruta: 'caligrafia', rutaTitulo: 'Caligrafía', nivel: 3, titulo: 'Lettering con plumón de pincel' },
   // Cursos de una pieza
   { id: 'comprension-lectora', carpeta: 'comprension-lectora', titulo: 'Comprensión lectora' },
   { id: 'gramatica-y-ortografia', carpeta: 'gramatica-y-ortografia', titulo: 'Escribe sin errores' },

@@ -81,7 +81,62 @@
     {
      "n": "01",
      "titulo": "¿Qué es un algoritmo?",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "02",
+     "titulo": "Partir el problema en partes",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "03",
+     "titulo": "Recorrer una lista",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "04",
+     "titulo": "Buscar: uno por uno o a la mitad",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "05",
+     "titulo": "Ordenar",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
+    },
+    {
+     "n": "06",
+     "titulo": "Probar y corregir",
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     }
    ]
   },
@@ -410,7 +465,6 @@
    "rutaTitulo": "Caligrafía",
    "nivel": 1,
    "titulo": "Letra cursiva",
-   "borrador": true,
    "lecciones": [
     {
      "n": "01",
@@ -425,37 +479,72 @@
     {
      "n": "02",
      "titulo": "Inclinación y movimiento",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "03",
      "titulo": "Las letras del óvalo",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "04",
      "titulo": "Puentes y subidas",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "05",
      "titulo": "Altas y colas",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "06",
      "titulo": "Uniones y espaciado",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "07",
      "titulo": "Mayúsculas y números",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "08",
      "titulo": "Rápida y legible: proyecto final",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     }
    ]
   },
@@ -465,7 +554,6 @@
    "rutaTitulo": "Caligrafía",
    "nivel": 2,
    "titulo": "Letra gótica",
-   "borrador": true,
    "lecciones": [
     {
      "n": "01",
@@ -480,37 +568,72 @@
     {
      "n": "02",
      "titulo": "El asta y el ritmo",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "03",
      "titulo": "Minúsculas rectas",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "04",
      "titulo": "Minúsculas con curva quebrada",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "05",
      "titulo": "Versales",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "06",
      "titulo": "Números y signos del español",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "07",
      "titulo": "Espaciado y texto",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "08",
      "titulo": "Proyecto final: una pieza útil",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     }
    ]
   },
@@ -520,7 +643,6 @@
    "rutaTitulo": "Caligrafía",
    "nivel": 3,
    "titulo": "Lettering con plumón de pincel",
-   "borrador": true,
    "lecciones": [
     {
      "n": "01",
@@ -535,37 +657,72 @@
     {
      "n": "02",
      "titulo": "Los trazos básicos",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "03",
      "titulo": "Minúsculas, trazo por trazo",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "04",
      "titulo": "Palabras",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "05",
      "titulo": "Mayúsculas y variaciones",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "06",
      "titulo": "Falsa caligrafía",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "07",
      "titulo": "Composición",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     },
     {
      "n": "08",
      "titulo": "Proyecto final",
-     "archivos": []
+     "archivos": [
+      "video.mp4",
+      "portada.jpg",
+      "guia-carta.pdf",
+      "guia-celular.pdf"
+     ]
     }
    ]
   },
