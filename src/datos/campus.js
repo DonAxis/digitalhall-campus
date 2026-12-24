@@ -36,12 +36,13 @@ export function useAvisos(uid) {
   useEffect(() => {
     if (!uid) return
     const q = query(collection(db, 'campus_avisos'), where('uid', '==', uid))
-    return onSnapshot(q, (s) => setAvisos(s.docs.map((d) => ({ id: d.id, ...d.data() })).sort(porFecha)), () => setAvisos([]))
+    return onSnapshot(q, (s) => setAvisos(s.docs.map((d) => ({ id: d.id, ...d.data() })).sort(porFechaYTexto)), () => setAvisos([]))
   }, [uid])
   return avisos
 }
 export const marcarLeido = (id) => updateDoc(doc(db, 'campus_avisos', id), { leido: true })
 const porFecha = (a, b) => (b.fecha?.seconds ?? 0) - (a.fecha?.seconds ?? 0)
+const porFechaYTexto = (a, b) => porFecha(a, b) || (a.texto || '').localeCompare(b.texto || '', 'es', { numeric: true })
 
 // ---------- Panel de administración ----------
 export async function listarUsuarios() {
@@ -64,6 +65,8 @@ export async function pagosDe(uid) {
 const avisar = (batch, uid, texto) =>
   batch.set(doc(collection(db, 'campus_avisos')), { uid, texto, fecha: serverTimestamp(), leido: false })
 
+const avisoDeAcceso = (titulo) => `Ya tienes acceso a: ${titulo}`
+
 // Da acceso a un curso; si hay datos del depósito, los guarda aparte (solo admin los ve).
 export async function darAcceso({ uid, cursoId, titulo, porUid, pago }) {
   const batch = writeBatch(db)
@@ -78,7 +81,7 @@ export async function darAcceso({ uid, cursoId, titulo, porUid, pago }) {
       fechaDeposito: pago.fecha || '', nota: pago.nota || '', fecha: serverTimestamp(), por: porUid,
     })
   }
-  avisar(batch, uid, `Se activó tu curso «${titulo}». Ya puedes entrar a sus lecciones.`)
+  avisar(batch, uid, avisoDeAcceso(titulo))
   await batch.commit()
 }
 
@@ -96,7 +99,7 @@ export async function cambiarAccesos({ uid, dar, quitar, porUid, pago }) {
       referencia: pago.referencia, fechaDeposito: pago.fecha, nota: '', fecha: serverTimestamp(), por: porUid,
     })
   }
-  if (dar.length) avisar(batch, uid, `Ya tienes acceso a: ${dar.map((c) => c.titulo).join('; ')}.`)
+  dar.forEach((c) => avisar(batch, uid, avisoDeAcceso(c.titulo))) // un aviso por curso o nivel
   await batch.commit()
 }
 

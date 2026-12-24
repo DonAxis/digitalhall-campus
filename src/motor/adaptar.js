@@ -172,7 +172,45 @@ function huerto(mod) {
   }
 }
 
-const ADAPTADORES = { receta, logica, precio, huerto }
+// Lógica 1, lección 1: opciones, verdadero o falso, ordenar pasos y casilla de la cuadrícula.
+function pasos(mod) {
+  const api = mod.crear()
+  const sinRespuesta = (t) => String(t).replace(/^[^<]*<b>.*?<\/b>\.\s*/, '')
+  return {
+    aprueba: mod.APRUEBA,
+    columnas: 1,
+    intento(semilla) {
+      return api.intento(semilla).map((e) => {
+        const base = { tema: e.tipo, original: e }
+        if (e.orden) {
+          const fichas = [...e.html.matchAll(/<button class="op ficha">([\s\S]*?)<\/button>/g)].map((m) => m[1])
+          return {
+            ...base, tipo: 'orden', fichas, valor: e.orden, explica: '',
+            html: e.html.slice(0, e.html.indexOf('</p>') + 4),
+            solucion: e.orden.join(' → '),
+            revisa: (v) => Array.isArray(v) && v.join('|') === e.orden.join('|'),
+          }
+        }
+        if (e.casilla) {
+          return {
+            ...base, tipo: 'numero', html: e.html.replace(/<input[^>]*>/, ''), explica: sinRespuesta(e.resp), solucion: e.casilla,
+            campos: [{ etiqueta: 'Casilla final', texto: true, largo: 2, pista: 'Ej. B3', valor: e.casilla }],
+            revisa: (v) => String(v?.[0] ?? '').trim().toUpperCase() === e.casilla,
+          }
+        }
+        const ops = e.ops || ['Verdadero', 'Falso']
+        return {
+          ...base, tipo: 'opciones', ops, correcta: e.ok, solucion: ops[e.ok],
+          html: e.html.replace(/<div class="vf">[\s\S]*$/, ''), explica: e.explica ?? sinRespuesta(e.resp),
+          revisa: (i) => i === e.ok,
+        }
+      })
+    },
+    repaso: repasoPorTema,
+  }
+}
+
+const ADAPTADORES = { receta, logica, precio, huerto, pasos }
 
 export function adaptar(mod) {
   const a = ADAPTADORES[mod.formato]

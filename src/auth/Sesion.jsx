@@ -15,7 +15,7 @@ async function registrarInicio(usuario) {
   try {
     const actual = await getDoc(ref)
     if (actual.exists()) await updateDoc(ref, datos)
-    else await setDoc(ref, { ...datos, creado: serverTimestamp() })
+    else await setDoc(ref, { ...datos, creado: serverTimestamp() }, { merge: true })
   } catch (err) {
     console.warn('No se pudo guardar el inicio de sesión', err)
   }

@@ -1,16 +1,16 @@
 import { useState } from 'react'
 import { Link, Navigate, useNavigate } from 'react-router-dom'
 import { createUserWithEmailAndPassword, updateProfile } from 'firebase/auth'
-import { auth } from '../firebase.js'
+import { doc, serverTimestamp, setDoc } from 'firebase/firestore'
+import { auth, db } from '../firebase.js'
 import { useSesion } from '../auth/Sesion.jsx'
 import { mensajeDeError } from '../auth/errores.js'
 import { Tarjeta, Campo, Boton, Aviso } from '../auth/Formulario.jsx'
 import { CUENTAS } from '../config/cuentas.js'
 
-// PENDIENTE (cuando exista la base de Firestore de Campus):
-// guardar en el perfil aceptaPromos, avisoVersion, fecha de aceptación y,
-// si es menor de 18, el nombre y el correo del tutor + correo de autorización.
-// Ver "PARA-LA-PLATAFORMA" en administracion/aviso-de-privacidad.md.
+// Al crear la cuenta se guarda en el perfil (campus_usuarios) si acepta promociones
+// y qué versión del aviso de privacidad aceptó, con la hora del servidor.
+// Sin filtro de tutores para menores (decisión del usuario, 2026-12-23).
 
 export default function Registro() {
   const { usuario } = useSesion()
@@ -45,6 +45,15 @@ export default function Registro() {
     try {
       const { user } = await createUserWithEmailAndPassword(auth, f.correo.trim(), f.contrasena)
       await updateProfile(user, { displayName: f.nombre.trim() })
+      try {
+        await setDoc(
+          doc(db, 'campus_usuarios', user.uid),
+          { nombre: f.nombre.trim(), correo: user.email, aceptaPromos: f.promos, avisoVersion: CUENTAS.avisoVersion, avisoFecha: serverTimestamp() },
+          { merge: true },
+        )
+      } catch (err) {
+        console.warn('No se pudo guardar la aceptación del aviso', err)
+      }
       navigate('/mi-cuenta', { replace: true, state: { nueva: true } })
     } catch (err) {
       setError(mensajeDeError(err))

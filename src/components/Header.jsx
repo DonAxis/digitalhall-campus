@@ -1,9 +1,10 @@
 import { Link } from 'react-router-dom'
 import { MARCA } from '../config/marca.js'
 import { useSesion } from '../auth/Sesion.jsx'
+import { Campana } from './Campana.jsx'
 
 export const Header = () => (
-  <header className="bg-hall-navy text-white shadow-md">
+  <header className="relative bg-hall-navy text-white shadow-md">
     <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
       <Link to="/" className="flex items-center gap-3">
         <img src={MARCA.logo} alt={MARCA.nombre} className="h-12 w-auto" />
@@ -16,11 +17,17 @@ export const Header = () => (
         <Link to="/cursos" className="text-gray-300 hover:text-hall-gold transition-colors">Cursos</Link>
         <a href="/#como-funciona" className="text-gray-300 hover:text-hall-gold transition-colors hidden sm:inline">Cómo funciona</a>
         <a href={MARCA.biblioteca} className="text-gray-300 hover:text-hall-gold transition-colors hidden sm:inline">Biblioteca</a>
+        <CampanaSiHaySesion />
         <BotonCuenta />
       </nav>
     </div>
   </header>
 )
+
+const CampanaSiHaySesion = () => {
+  const { usuario } = useSesion()
+  return usuario ? <Campana key={usuario.uid} uid={usuario.uid} /> : null
+}
 
 const BotonCuenta = () => {
   const { usuario, cargando } = useSesion()

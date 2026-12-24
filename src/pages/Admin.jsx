@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { CURSOS, nombreCompleto } from '../config/cursos.js'
+import { CURSOS, nombreCompleto, nombreCorto } from '../config/cursos.js'
 import { useSesion } from '../auth/Sesion.jsx'
 import {
   listarUsuarios, pagosDe, darAcceso, quitarAcceso, marcarPrueba, suspender, guardarNota,
@@ -38,7 +38,7 @@ export default function Admin() {
 
   const guardarAccesos = async ({ u, dar, quitar, pago }) => {
     await cambiarAccesos({
-      uid: u.uid, dar: dar.map((c) => ({ id: c.id, titulo: nombreCompleto(c) })), quitar, porUid: yo.uid, pago,
+      uid: u.uid, dar: dar.map((c) => ({ id: c.id, titulo: nombreCorto(c) })), quitar, porUid: yo.uid, pago,
     })
     await recargar()
   }
@@ -146,7 +146,7 @@ function Ficha({ u, recargar }) {
     const c = CURSOS.find((x) => x.id === nuevo.cursoId)
     if (!c) return
     hacer(
-      () => darAcceso({ uid: u.uid, cursoId: c.id, titulo: nombreCompleto(c), porUid: yo.uid, pago: nuevo }),
+      () => darAcceso({ uid: u.uid, cursoId: c.id, titulo: nombreCorto(c), porUid: yo.uid, pago: nuevo }),
       `Listo: ${nombreCompleto(c)} quedó activo y se le dejó un aviso.`,
     ).then(() => setNuevo({ cursoId: '', monto: '', referencia: '', fecha: '', nota: '' }))
   }
@@ -254,7 +254,7 @@ function Ficha({ u, recargar }) {
       {/* Aviso */}
       <div>
         <label className="block text-sm">
-          <span className="block font-semibold text-hall-navy mb-1">Dejarle un aviso (lo ve en Mi cuenta)</span>
+          <span className="block font-semibold text-hall-navy mb-1">Dejarle un aviso (lo ve en su campana)</span>
           <textarea rows={2} className={claseInput} value={aviso} onChange={(e) => setAviso(e.target.value)} />
         </label>
         <BotonChico disabled={ocupado || !aviso.trim()} onClick={() => hacer(() => enviarAviso(u.uid, aviso.trim()), 'Aviso enviado.').then(() => setAviso(''))}>Enviar aviso</BotonChico>

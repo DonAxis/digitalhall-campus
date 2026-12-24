@@ -10,6 +10,9 @@ export const cursoPorId = (id) => CURSOS.find((c) => c.id === id)
 
 export const nombreCompleto = (c) => (c.rutaTitulo ? `${c.rutaTitulo} · Nivel ${c.nivel}: ${c.titulo}` : c.titulo)
 
+// Para avisos: sin el título del nivel.
+export const nombreCorto = (c) => (c.rutaTitulo ? `${c.rutaTitulo} Nivel ${c.nivel}` : c.titulo)
+
 export const etiquetaLeccion = (n) => (n === 'guia' ? 'Anexo' : `Lección ${Number(n)}`)
 
 // Lección con contenido listo para ver (al menos el video o una guía).

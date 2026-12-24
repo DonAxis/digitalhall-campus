@@ -8,15 +8,16 @@ import { semillaNueva } from './azar.js'
 import { cargador } from './paquetes.js'
 import { adaptar } from './adaptar.js'
 import { leerMejor, guardarIntento } from '../datos/calificaciones.js'
-import { EjerciciosReloj } from './EjerciciosReloj.jsx'
+import { EjerciciosReloj, Orden } from './EjerciciosReloj.jsx'
 
 export const tieneEjercicios = (cursoId, n, archivos) => Boolean(cargador(cursoId, n, archivos))
 
 const claveMejor = (uid, cursoId, n) => `campus-mejor:${uid || 'anon'}:${cursoId}:${n}`
-const vacio = (p) => (p.tipo === 'numero' ? [] : p.tipo === 'codigo' ? p.inicial : p.tipo === 'tabla' ? [] : null)
+const vacio = (p) => (p.tipo === 'numero' ? [] : p.tipo === 'codigo' ? p.inicial : p.tipo === 'tabla' || p.tipo === 'orden' ? [] : null)
 const contestada = (p, v) =>
   p.tipo === 'numero' ? p.campos.every((_, k) => String(v?.[k] ?? '').trim() !== '')
   : p.tipo === 'opciones' ? v !== null && v !== undefined
+  : p.tipo === 'orden' ? v?.length === p.fichas.length
   : p.tipo === 'tabla' ? (v || []).filter((f) => f?.length).length >= Math.min(3, p.filas)
   : String(v ?? '').trim() !== '' && v !== p.inicial
 const okDe = (r) => (typeof r === 'object' && r !== null ? r.ok : Boolean(r))
@@ -109,9 +110,9 @@ export function Ejercicios({ cursoId, n, uid, esAdmin, archivos = [], local = fa
   const paq = `paq-${cursoId}`
 
   return (
-    <section ref={arriba} className="mt-12 scroll-mt-4" aria-labelledby="titulo-ejercicios">
+    <section ref={arriba} className="mt-6 scroll-mt-4" aria-labelledby="titulo-ejercicios">
       <div className="flex flex-wrap items-end justify-between gap-3 mb-2">
-        <h2 id="titulo-ejercicios" className="font-serif text-2xl font-bold text-hall-navy">Ejercicios</h2>
+        <h2 id="titulo-ejercicios" className="sr-only">Ejercicios</h2>
         {mejor !== null && <p className="text-sm text-hall-dark/70 tabular-nums">Tu mejor calificación: <b className="text-hall-navy">{mejor} de {total}</b></p>}
       </div>
       <p className="text-hall-dark/70 mb-6">
@@ -146,6 +147,7 @@ export function Ejercicios({ cursoId, n, uid, esAdmin, archivos = [], local = fa
               />
               {p.tipo === 'numero' && <Campos p={p} i={i} valor={valores[i]} fijar={fijar} enviado={enviado} ok={ok} profe={verRespuestas} />}
               {p.tipo === 'opciones' && <Opciones p={p} i={i} valor={valores[i]} fijar={fijar} enviado={enviado} marcar={enviado || verRespuestas} />}
+              {p.tipo === 'orden' && <Orden p={p} valor={valores[i]} setValor={(v) => fijar(i, v)} enviado={enviado} />}
               {p.tipo === 'codigo' && <Codigo p={p} i={i} valor={valores[i]} fijar={fijar} enviado={enviado} ok={ok} profe={verRespuestas} />}
               {enviado && <p className={`mt-2 text-sm font-semibold ${ok ? 'text-emerald-700' : 'text-red-700'}`}>{ok ? 'Bien' : 'Revisa'}</p>}
               {enviado && typeof r === 'object' && r?.detalle && <div className="mt-2 text-sm" dangerouslySetInnerHTML={{ __html: (r.ok ? '✓ ' : '✕ ') + r.detalle }} />}
@@ -208,7 +210,9 @@ export function Campos({ p, i, valor, fijar, enviado, ok, profe }) {
             value={valor?.[k] ?? ''}
             onChange={(ev) => { const v = [...(valor || [])]; v[k] = ev.target.value; fijar(i, v) }}
             disabled={enviado}
-            inputMode="decimal"
+            inputMode={c.texto ? 'text' : 'decimal'}
+            autoCapitalize={c.texto ? 'characters' : undefined}
+            maxLength={c.largo}
             autoComplete="off"
             placeholder={c.pista || ''}
             data-sol={profe ? String(c.valor) : undefined}

@@ -1,5 +1,6 @@
 import { Routes, Route } from 'react-router-dom'
 import { Header } from './components/Header.jsx'
+import { IrArriba } from './components/IrArriba.jsx'
 import { Footer } from './components/Footer.jsx'
 import { SesionProvider, SoloConSesion, SoloAdmin } from './auth/Sesion.jsx'
 import Inicio from './pages/Inicio.jsx'
@@ -23,6 +24,7 @@ const verEjemplos = import.meta.env.DEV || import.meta.env.MODE === 'pruebas'
 export default function App() {
   return (
     <SesionProvider>
+      <IrArriba />
       <div className="min-h-[100dvh] flex flex-col">
         <Header />
         <main className="flex-1">

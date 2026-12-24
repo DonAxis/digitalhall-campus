@@ -4,7 +4,6 @@ import { sendPasswordResetEmail, signOut } from 'firebase/auth'
 import { auth } from '../firebase.js'
 import { useSesion, puedeVer } from '../auth/Sesion.jsx'
 import { CURSOS, nombreCompleto } from '../config/cursos.js'
-import { useAvisos, marcarLeido } from '../datos/campus.js'
 import { mensajeDeError } from '../auth/errores.js'
 import { Tarjeta, Aviso, ajustesDeCorreo } from '../auth/Formulario.jsx'
 import { VitrinaEjemplo } from '../components/VitrinaEjemplo.jsx'
@@ -18,7 +17,6 @@ const BotonSecundario = (props) => (
 
 export default function MiCuenta() {
   const { usuario, accesos, rol } = useSesion()
-  const avisos = useAvisos(usuario.uid)
   const mios = CURSOS.filter((c) => accesos?.cursos?.[c.id])
   const navigate = useNavigate()
   const nueva = useLocation().state?.nueva
@@ -56,20 +54,6 @@ export default function MiCuenta() {
           Cambiar contraseña
         </BotonSecundario>
       </div>
-
-      {avisos.length > 0 && (
-        <div className="mb-6">
-          <h2 className="font-semibold text-hall-navy mb-2">Avisos</h2>
-          <ul className="space-y-2">
-            {avisos.slice(0, 8).map((a) => (
-              <li key={a.id} className={`text-sm rounded px-3 py-2 flex items-start justify-between gap-3 ${a.leido ? 'bg-hall-cream/60 text-hall-dark/70' : 'bg-hall-gold/20 text-hall-dark'}`}>
-                <span>{a.texto}</span>
-                {!a.leido && <button onClick={() => marcarLeido(a.id).catch(() => {})} className="shrink-0 text-xs underline text-hall-navy">Leído</button>}
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
 
       <div className="mb-6">
         <h2 className="font-semibold text-hall-navy mb-2">Mis cursos</h2>

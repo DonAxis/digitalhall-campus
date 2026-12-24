@@ -10,6 +10,7 @@
 //   logica  · Lógica 2 a 4: base.html con intento(semilla) (+ pseudo.js y py.js)
 //   precio  · Ponle precio: herramientas/ejercicios.js (window.PRECIO_EJ)
 //   logica1 · Lógica 1: cada lección arma su intento dentro de generar() (se rescata ese armado)
+//   pasos   · Lógica 1, lección 1: opciones, ordenar pasos y casilla de la cuadrícula (protegido)
 //   huerto  · Hidroponía y Microverdes: banco + herramientas/huerto/ejercicios/motor.html (una a la vez, con reloj)
 //
 // Los paquetes con `protegido: true` llevan respuestas escritas: se escriben en
@@ -31,8 +32,9 @@ const IMPORTAR = [
   { id: 'logica-3-pseudocodigo', formato: 'logica' },
   { id: 'logica-4-python', formato: 'logica' },
   { id: 'ponle-precio', formato: 'precio' },
-  // Lección 1: sus ejercicios fijos llevan respuestas escritas y no van en el código público (esperan el banco protegido).
+  // Lección 1: sus ejercicios fijos llevan respuestas escritas, así que va aparte y protegida.
   { id: 'logica-1-razonamiento', formato: 'logica1', saltar: ['01'] },
+  { id: 'logica-1-razonamiento', formato: 'pasos', solo: ['01'], protegido: true },
   // Bancos con respuestas escritas: van protegidos (protegido/ → Storage), nunca en el código público.
   { id: 'hidroponia', formato: 'huerto', protegido: true },
   { id: 'microverdes', formato: 'huerto', protegido: true },
@@ -117,7 +119,18 @@ function moduloHuerto(script, origen) {
   return `export const formato = 'huerto'\n\nexport function crear() {\n${script.slice(0, fin)}\n  function intento(semilla) {\n    rnd = mulberry32(semilla)\n    const lista = []\n    const vistos = new Set()\n    for (const g of receta()) { let e; let k = 0; do { e = hazPregunta(g); k++ } while (vistos.has(e.p) && k < 30); vistos.add(e.p); lista.push(e) }\n    return lista\n  }\n  return { intento, fmt, leeNum, CONF }\n}\n`
 }
 
-for (const { id, formato, saltar = [], protegido = false } of IMPORTAR) {
+// Lógica 1, lección 1. "malla", "reglas" y "cmds" cambian de nombre: las lecciones 2 a 6 usan
+// .malla para otra cosa y sus estilos siguen cargados al pasar de una lección a otra.
+const renombrarPasos = (t) => t.replace(/\b(malla|reglas|cmds|lado)\b(?=[^;{}\n]*[{">])/g, 'cuadri-$1')
+function moduloPasos(script, origen) {
+  const fin = script.indexOf('let actuales = [];')
+  if (fin < 0 || !/const RECETA/.test(script) || !/\nfunction mc\(/.test(script)) throw new Error(`${origen}: no tiene el patrón pasos`)
+  // mc() original dibuja los botones; aquí devuelve los datos y los botones los pone el motor.
+  const cuerpo = script.slice(0, fin).replace('\nfunction mc(', '\nfunction mcPrototipo(')
+  return `export const formato = 'pasos'\nexport const APRUEBA = ${aprueba(script)}\n\nexport function crear() {\n${renombrarPasos(cuerpo)}\n  function mc(tipo, pregunta, ops, ok, explica, extra = '') { return { tipo, ops, ok, explica, html: '<p class="preg">' + pregunta + '</p>' + extra } }\n  function intento(semilla) {\n    rnd = mulberry32(semilla)\n    const vistos = new Set()\n    const clave = (e) => (e.orden ? e.orden.join() : e.html) // el mismo procedimiento revuelto cuenta como repetido\n    return RECETA.map((f) => { let e; let k = 0; do { e = f(); k++ } while (vistos.has(clave(e)) && k < 30); vistos.add(clave(e)); return e })\n  }\n  return { intento, simula, autoprueba }\n}\n`
+}
+
+for (const { id, formato, saltar = [], solo = null, protegido = false } of IMPORTAR) {
   const dirCurso = join(CURSOS, id)
   const dirLecciones = join(dirCurso, 'lecciones')
   const salida = join(RAIZ, protegido ? 'protegido' : join('src', 'paquetes'), id)
@@ -137,13 +150,19 @@ for (const { id, formato, saltar = [], protegido = false } of IMPORTAR) {
     const dirEj = join(dirLecciones, d, 'ejercicios')
     const nombre = existsSync(join(dirEj, 'ejercicios.html')) ? 'ejercicios.html' : existsSync(dirEj) && readdirSync(dirEj).find((f) => f.endsWith('.html'))
     const n = d.slice(0, 2)
-    if (!/^\d\d-/.test(d) || !nombre || saltar.includes(n)) continue
+    if (!/^\d\d-/.test(d) || !nombre || saltar.includes(n) || (solo && !solo.includes(n))) continue
     const html = join(dirEj, nombre)
     const origen = `cursos/${id}/lecciones/${d}/ejercicios/${nombre}`
     const fuente = readFileSync(html, 'utf8')
     const script = scriptEnLinea(fuente)
     const cssLeccion = aislarCss(estilos(fuente), scope)
     css += `/* ${d} */\n` + cssLeccion
+    if (formato === 'pasos') {
+      const suyos = cssLeccion.split('\n').filter((l) => /^\.paq-\S+\{|\.(malla|reglas|cmds|preg)\b/.test(l)).join('\n')
+      writeFileSync(join(salida, `${n}.js`), ENCABEZADO(origen) + conEstilos(`${id}-${n}`, renombrarPasos(suyos), moduloPasos(script, origen)))
+      hechas.push(n)
+      continue
+    }
     if (protegido) {
       writeFileSync(join(salida, `${n}.js`), ENCABEZADO(origen) + conEstilos(id, cssLeccion, moduloHuerto(script, origen)))
       hechas.push(n)

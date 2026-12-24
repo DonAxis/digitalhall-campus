@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23",
+ "generado": "2026-12-24",
  "cursos": [
   {
    "id": "logica-1-razonamiento",
@@ -15,7 +15,8 @@
       "video.mp4",
       "portada.jpg",
       "guia-carta.pdf",
-      "guia-celular.pdf"
+      "guia-celular.pdf",
+      "ejercicios.js"
      ]
     },
     {

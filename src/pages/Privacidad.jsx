@@ -1,7 +1,7 @@
 // Aviso de privacidad. El texto está en src/config/aviso.md y los datos del
 // responsable en src/config/responsable.js. Original con notas: administracion/aviso-de-privacidad.md.
 import texto from '../config/aviso.md?raw'
-import { RESPONSABLE } from '../config/responsable.js'
+import { RESPONSABLE, avisoCompleto } from '../config/responsable.js'
 
 const DATOS = { NOMBRE: 'nombre', DOMICILIO: 'domicilio', CORREO: 'correo', FECHA: 'fecha' }
 
@@ -48,6 +48,17 @@ function bloques(md) {
   })
 }
 
+// En el sitio real no se muestra con huecos: hasta tener los datos sale el aviso provisional.
+const verBorrador = import.meta.env.DEV || import.meta.env.MODE === 'pruebas'
+
 export default function Privacidad() {
+  if (!avisoCompleto() && !verBorrador) {
+    return (
+      <section className="max-w-3xl mx-auto px-4 py-16">
+        <h1 className="font-serif text-3xl font-bold text-hall-navy mb-4">Aviso de privacidad</h1>
+        <p className="text-hall-dark/70">Estamos terminando el aviso de privacidad. Se publicará aquí muy pronto.</p>
+      </section>
+    )
+  }
   return <article className="max-w-3xl mx-auto px-4 py-12 sm:py-16 text-hall-dark/90">{bloques(texto)}</article>
 }

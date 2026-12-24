@@ -66,13 +66,39 @@ function Contenido({ curso, leccion, uid, esAdmin }) {
       )}
 
       {tieneEjercicios(curso.id, leccion.n, leccion.archivos) ? (
-        <Ejercicios cursoId={curso.id} n={leccion.n} uid={uid} esAdmin={esAdmin} archivos={leccion.archivos} />
+        <Plegable titulo="Ejercicios">
+          <Ejercicios cursoId={curso.id} n={leccion.n} uid={uid} esAdmin={esAdmin} archivos={leccion.archivos} />
+        </Plegable>
       ) : leccion.n !== 'guia' && (
         <p className="mt-10 bg-white border border-hall-navy/10 rounded-lg p-5 text-sm text-hall-dark/70">
           <span className="font-semibold text-hall-navy">Ejercicios en línea:</span> llegan en la siguiente etapa de Campus. Mientras, practica con la guía.
         </p>
       )}
     </>
+  )
+}
+
+// Los ejercicios empiezan cerrados. Se cargan al abrirlos la primera vez (ahí empieza a
+// contar el tiempo) y al cerrarlos solo se ocultan: lo contestado no se pierde.
+function Plegable({ titulo, children }) {
+  const [abierto, setAbierto] = useState(false)
+  const [cargado, setCargado] = useState(false)
+  return (
+    <div className="mt-10">
+      <button
+        type="button"
+        aria-expanded={abierto}
+        aria-controls="ejercicios-leccion"
+        onClick={() => { setAbierto((v) => !v); setCargado(true) }}
+        className="w-full flex items-center justify-between gap-4 text-left bg-white border border-hall-navy/15 rounded-lg px-5 py-4 hover:border-hall-gold"
+      >
+        <span className="font-serif text-2xl font-bold text-hall-navy">{titulo} <span className="font-sans text-base font-normal text-hall-dark/70">{abierto ? '(ocultar)' : '(clic aquí)'}</span></span>
+        <svg aria-hidden="true" viewBox="0 0 24 24" className={`w-6 h-6 shrink-0 text-hall-navy transition-transform motion-reduce:transition-none ${abierto ? 'rotate-90' : ''}`} fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M9 5l7 7-7 7" />
+        </svg>
+      </button>
+      <div id="ejercicios-leccion" hidden={!abierto}>{cargado && children}</div>
+    </div>
   )
 }
 

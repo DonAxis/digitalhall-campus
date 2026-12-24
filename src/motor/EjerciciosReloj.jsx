@@ -70,9 +70,9 @@ export function EjerciciosReloj({ gen, cursoId, esAdmin, mejor, registrar, pie }
   const bien = respuestas.filter((r) => r.bien).length
 
   return (
-    <section ref={arriba} className="mt-12 scroll-mt-4" aria-labelledby="titulo-ejercicios">
+    <section ref={arriba} className="mt-6 scroll-mt-4" aria-labelledby="titulo-ejercicios">
       <div className="flex flex-wrap items-end justify-between gap-3 mb-4">
-        <h2 id="titulo-ejercicios" className="font-serif text-2xl font-bold text-hall-navy">Ejercicios</h2>
+        <h2 id="titulo-ejercicios" className="sr-only">Ejercicios</h2>
         {mejor !== null && <p className="text-sm text-hall-dark/70 tabular-nums">Tu mejor calificación: <b className="text-hall-navy">{mejor} de {total}</b></p>}
       </div>
 
@@ -174,7 +174,7 @@ function textoRespuesta(q, v) {
 }
 
 // Ordenar pasos: se tocan las fichas en el orden correcto; "Borrar orden" empieza de nuevo.
-function Orden({ p, valor, setValor }) {
+export function Orden({ p, valor, setValor, enviado = false }) {
   const elegido = valor || []
   return (
     <div className="mt-2">
@@ -186,7 +186,7 @@ function Orden({ p, valor, setValor }) {
             <button
               key={k}
               type="button"
-              disabled={usada}
+              disabled={usada || enviado}
               onClick={() => setValor([...elegido, f])}
               className={`text-left rounded border px-3 py-2 ${usada ? 'border-hall-navy/10 bg-hall-cream/60 text-hall-dark/40' : 'border-hall-navy/20 bg-white hover:border-hall-gold'}`}
             >
@@ -198,7 +198,7 @@ function Orden({ p, valor, setValor }) {
       <div className="mt-3 rounded border border-dashed border-hall-navy/25 px-3 py-2 min-h-[2.75rem] text-sm">
         {elegido.length ? <ol className="list-decimal pl-5 space-y-0.5">{elegido.map((f, k) => <li key={k}>{f}</li>)}</ol> : <em className="text-hall-dark/50">Aquí aparece tu orden…</em>}
       </div>
-      {elegido.length > 0 && <button type="button" onClick={() => setValor([])} className="mt-2 text-sm underline">Borrar orden</button>}
+      {elegido.length > 0 && !enviado && <button type="button" onClick={() => setValor([])} className="mt-2 text-sm underline">Borrar orden</button>}
     </div>
   )
 }
