@@ -57,11 +57,11 @@ export default function MiCuenta() {
 
       <div className="flex flex-wrap gap-3 mb-8">
         {!usuario.emailVerified && (
-          <BotonSecundario onClick={() => intentar(() => sendEmailVerification(usuario, ajustesDeCorreo()), 'Te reenviamos el correo de confirmación.')}>
+          <BotonSecundario onClick={() => intentar(() => sendEmailVerification(usuario, ajustesDeCorreo()).catch(() => sendEmailVerification(usuario)), 'Te reenviamos el correo de confirmación.')}>
             Reenviar confirmación
           </BotonSecundario>
         )}
-        <BotonSecundario onClick={() => intentar(() => sendPasswordResetEmail(auth, usuario.email, ajustesDeCorreo()), 'Te enviamos un enlace para cambiar tu contraseña.')}>
+        <BotonSecundario onClick={() => intentar(() => sendPasswordResetEmail(auth, usuario.email, ajustesDeCorreo()).catch(() => sendPasswordResetEmail(auth, usuario.email)), 'Te enviamos un enlace para cambiar tu contraseña.')}>
           Cambiar contraseña
         </BotonSecundario>
       </div>

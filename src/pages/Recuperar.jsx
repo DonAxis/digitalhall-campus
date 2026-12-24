@@ -16,7 +16,7 @@ export default function Recuperar() {
     setError('')
     setOcupado(true)
     try {
-      await sendPasswordResetEmail(auth, correo.trim(), ajustesDeCorreo())
+      await sendPasswordResetEmail(auth, correo.trim(), ajustesDeCorreo()).catch((e) => (e?.code === 'auth/unauthorized-continue-uri' ? sendPasswordResetEmail(auth, correo.trim()) : Promise.reject(e)))
       setEnviado(true)
     } catch (err) {
       // Por seguridad no decimos si el correo tiene cuenta: solo avisamos de errores de forma.

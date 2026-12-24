@@ -57,7 +57,7 @@ export default function Registro() {
   return (
     <Tarjeta titulo="Crear cuenta" subtitulo="Con esta cuenta también entras a la Biblioteca HALL.">
       {(import.meta.env.DEV || import.meta.env.MODE === 'pruebas') && (
-        <Aviso tipo="ok">Página de prueba: en el sitio público el registro sigue cerrado.</Aviso>
+        <Aviso tipo="ok">Página de prueba: las cuentas que crees aquí también sirven en el sitio real.</Aviso>
       )}
       <form onSubmit={registrar} noValidate>
         <Aviso>{error}</Aviso>
