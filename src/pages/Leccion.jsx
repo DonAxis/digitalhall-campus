@@ -76,16 +76,22 @@ function Contenido({ curso, leccion, uid, esAdmin }) {
   )
 }
 
+// Explica por qué falló un archivo: sin permiso no es lo mismo que sin conexión.
+const textoDeError = (err) =>
+  err?.code === 'storage/unauthorized' ? 'Campus no reconoció tu acceso a este archivo. Recarga la página; si sigue igual, avísanos.'
+  : err?.code === 'storage/object-not-found' ? 'Este archivo todavía no está disponible. Avísanos para revisarlo.'
+  : 'No se pudo cargar. Revisa tu conexión y vuelve a abrir la página.'
+
 // Carga un archivo protegido con la sesión y lo libera al salir de la página.
 function useArchivo(ruta) {
-  const [estado, setEstado] = useState({ url: null, error: false })
+  const [estado, setEstado] = useState({ url: null, error: '' })
   useEffect(() => {
     if (!ruta) return
     let url = null
     let vivo = true
     urlProtegida(ruta)
-      .then((u) => { url = u; if (vivo) setEstado({ url: u, error: false }); else URL.revokeObjectURL(u) })
-      .catch((err) => { console.warn(ruta, err); if (vivo) setEstado({ url: null, error: true }) })
+      .then((u) => { url = u; if (vivo) setEstado({ url: u, error: '' }); else URL.revokeObjectURL(u) })
+      .catch((err) => { console.warn(ruta, err); if (vivo) setEstado({ url: null, error: textoDeError(err) }) })
     return () => { vivo = false; if (url) URL.revokeObjectURL(url) }
   }, [ruta])
   return estado
@@ -100,7 +106,7 @@ function Video({ ruta, portada }) {
         <video src={video.url} poster={imagen.url || undefined} controls playsInline className="w-full h-full" />
       ) : (
         <p className="text-gray-300 text-sm px-4 text-center">
-          {video.error ? 'No se pudo cargar el video. Revisa tu conexión y vuelve a abrir la página.' : 'Cargando el video…'}
+          {video.error || 'Cargando el video…'}
         </p>
       )}
     </div>
@@ -109,10 +115,10 @@ function Video({ ruta, portada }) {
 
 function Descarga({ ruta, nombre, texto }) {
   const [ocupado, setOcupado] = useState(false)
-  const [error, setError] = useState(false)
+  const [error, setError] = useState('')
   const bajar = async () => {
     setOcupado(true)
-    setError(false)
+    setError('')
     try {
       const url = await urlProtegida(ruta)
       const a = document.createElement('a')
@@ -124,7 +130,7 @@ function Descarga({ ruta, nombre, texto }) {
       setTimeout(() => URL.revokeObjectURL(url), 60000)
     } catch (err) {
       console.warn(ruta, err)
-      setError(true)
+      setError(textoDeError(err))
     }
     setOcupado(false)
   }
@@ -135,7 +141,7 @@ function Descarga({ ruta, nombre, texto }) {
       className="text-left bg-white border border-hall-navy/15 rounded-lg px-4 py-3 hover:border-hall-gold disabled:opacity-60"
     >
       <span className="block font-semibold text-hall-navy">{ocupado ? 'Descargando…' : texto}</span>
-      <span className="block text-xs text-hall-dark/60">{error ? 'No se pudo descargar; inténtalo de nuevo.' : 'PDF'}</span>
+      <span className="block text-xs text-hall-dark/60">{error || 'PDF'}</span>
     </button>
   )
 }
