@@ -74,16 +74,6 @@
 }
 
 @layer components {
-  /* Vía del mapa de metro para niveles que aún no empiezan */
-  .via-punteada-v {
-    background: repeating-linear-gradient(180deg, rgb(26 39 68 / 0.18) 0 10px, transparent 10px 16px);
-  }
-  .via-punteada-h {
-    background: repeating-linear-gradient(90deg, rgb(26 39 68 / 0.18) 0 10px, transparent 10px 16px);
-  }
-}
-
-@layer components {
   /* "Conoce a los profesores": las 5 tarjetas son ventanas de una misma foto.
      El reflector y los rayos salen del pecho de Levi (tarjeta 0) y siguen en las
      demás: cada tarjeta corre el centro según su lugar (--i) y el hueco entre

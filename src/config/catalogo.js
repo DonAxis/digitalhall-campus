@@ -5,14 +5,9 @@
 //   - cursos cortos: temas sencillos de una sola pieza (nombre de la línea por decidir).
 import datos from './cursos.generado.json'
 
-// Avance real: sale de cursos.generado.json (scripts/armar-catalogo.mjs), así no se queda atrás.
 const GEN = Object.fromEntries(datos.cursos.map((c) => [c.id, c]))
-const avance = (id) => {
-  const c = GEN[id]
-  return c ? { conVideo: c.lecciones.filter((l) => l.archivos.includes('video.mp4')).length, total: c.lecciones.length } : undefined
-}
-const nivel = (n, id, titulo) => ({ n, titulo, estado: GEN[id] ? 'proximamente' : 'planeado', avance: avance(id) })
-const corto = (id, extra) => ({ id, lecciones: GEN[id]?.lecciones.length, avance: avance(id), estado: 'proximamente', ...extra })
+const nivel = (n, id, titulo) => ({ n, id, titulo })
+const corto = (id, extra) => ({ id, lecciones: GEN[id]?.lecciones.length, ...extra })
 
 export const LINEAS = [
   {
@@ -108,12 +103,17 @@ export const LINEAS = [
   },
 ]
 
-const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
-const [a, m, d] = datos.generado.split('-').map(Number)
-export const FECHA_AVANCE = `${d} de ${MESES[m - 1]} de ${a}`
-
-export const ESTADOS = {
-  disponible: 'Disponible',
-  proximamente: 'Próximamente',
-  planeado: 'En preparación',
+// Áreas del salón de la portada: agrupan todos los cursos. Un curso nuevo se agrega aquí a su área.
+const TODOS = Object.fromEntries(LINEAS.flatMap((l) => l.cursos).map((c) => [c.id, c]))
+const area = (id, titulo, ids) => {
+  const cursos = ids.map((i) => TODOS[i])
+  const rutas = cursos.filter((c) => c.niveles)
+  const sueltos = cursos.filter((c) => !c.niveles)
+  return { id, titulo, rutas, sueltos, total: rutas.reduce((n, r) => n + r.niveles.length, sueltos.length) }
 }
+export const AREAS = [
+  area('pensar', 'Pensar y calcular', ['logica', 'matematicas']),
+  area('leer', 'Leer y estudiar', ['comprension-lectora', 'gramatica-y-ortografia', 'tecnicas-de-estudio']),
+  area('dibujo', 'Dibujo y letra', ['dibujo', 'caligrafia']),
+  area('casa', 'Casa y negocio', ['hidroponia', 'microverdes', 'ponle-precio']),
+]

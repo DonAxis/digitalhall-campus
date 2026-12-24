@@ -8,9 +8,9 @@ export function MiniRetos({ activo, setActivo }) {
     <section id="pruebalo" className="bg-hall-dark text-hall-cream scroll-mt-4">
       <div className="max-w-6xl mx-auto px-4 py-16 sm:py-20 grid lg:grid-cols-[minmax(0,22rem)_1fr] gap-10 lg:gap-16 items-start">
         <div>
-          <h2 className="font-serif text-3xl sm:text-4xl font-bold mb-4 text-balance">Pruébalo ahora, sin cuenta</h2>
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold mb-4 text-balance">Un reto en el pizarrón</h2>
           <p className="text-hall-cream/75 text-lg mb-8 max-w-prose">
-            Una pregunta de muestra de cada curso. Así se siente practicar aquí: contestas y al momento sabes si vas bien.
+            Una pregunta de muestra, sin cuenta. Contestas y al momento sabes si vas bien.
           </p>
           <div role="tablist" aria-label="Elige un curso" className="flex flex-wrap gap-2">
             {ORDEN_MUESTRAS.map((id) => (
@@ -79,9 +79,9 @@ function Reto({ id }) {
     <div
       id="panel-reto"
       role="tabpanel"
-      className="relative rounded-xl bg-hall-navy border border-hall-cream/10 shadow-[0_24px_48px_-16px_rgba(0,0,0,0.6)] p-6 sm:p-10 min-h-[22rem] flex flex-col"
+      className="relative rounded bg-[#1f3d38] border-[10px] border-[#a8763c] shadow-[0_24px_48px_-16px_rgba(0,0,0,0.6)] p-6 sm:p-10 min-h-[22rem] flex flex-col"
     >
-      <p className="text-sm text-hall-cream/60 mb-6">
+      <p className="text-sm text-hall-cream/80 mb-6">
         {muestra.curso} · {muestra.instruccion}
       </p>
 
