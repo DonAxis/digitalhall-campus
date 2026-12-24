@@ -41,7 +41,7 @@ export default function MiCuenta() {
   return (
     <>
     <Tarjeta titulo="Mi cuenta" subtitulo={usuario.displayName ? `Hola, ${usuario.displayName}.` : 'Hola.'}>
-      {nueva && <Aviso tipo="ok">¡Listo! Tu cuenta quedó creada. Te enviamos un correo para confirmar tu dirección.</Aviso>}
+      {nueva && <Aviso tipo="ok">¡Listo! Tu cuenta quedó creada.</Aviso>}
       <Aviso tipo={mensaje.tipo}>{mensaje.texto}</Aviso>
 
       <dl className="text-sm mb-6 space-y-2">
@@ -51,17 +51,17 @@ export default function MiCuenta() {
         </div>
         <div>
           <dt className="font-semibold text-hall-navy">Estado del correo</dt>
-          <dd>{usuario.emailVerified ? '✓ Confirmado' : 'Sin confirmar: revisa tu bandeja y el correo no deseado.'}</dd>
+          <dd>{usuario.emailVerified ? '✓ Confirmado' : 'Sin confirmar (es opcional).'}</dd>
         </div>
       </dl>
 
       <div className="flex flex-wrap gap-3 mb-8">
         {!usuario.emailVerified && (
-          <BotonSecundario onClick={() => intentar(() => sendEmailVerification(usuario, ajustesDeCorreo()).catch(() => sendEmailVerification(usuario)), 'Te reenviamos el correo de confirmación.')}>
-            Reenviar confirmación
+          <BotonSecundario onClick={() => intentar(() => sendEmailVerification(usuario, ajustesDeCorreo()).catch(() => sendEmailVerification(usuario)), 'Te enviamos el correo de confirmación. Si no lo ves, revisa la carpeta de spam o correo no deseado.')}>
+            Confirmar correo
           </BotonSecundario>
         )}
-        <BotonSecundario onClick={() => intentar(() => sendPasswordResetEmail(auth, usuario.email, ajustesDeCorreo()).catch(() => sendPasswordResetEmail(auth, usuario.email)), 'Te enviamos un enlace para cambiar tu contraseña.')}>
+        <BotonSecundario onClick={() => intentar(() => sendPasswordResetEmail(auth, usuario.email, ajustesDeCorreo()).catch(() => sendPasswordResetEmail(auth, usuario.email)), 'Te enviamos un enlace para cambiar tu contraseña. Si no lo ves, revisa la carpeta de spam o correo no deseado.')}>
           Cambiar contraseña
         </BotonSecundario>
       </div>

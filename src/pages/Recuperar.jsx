@@ -34,8 +34,8 @@ export default function Recuperar() {
       {enviado ? (
         <>
           <Aviso tipo="ok">
-            Si hay una cuenta con <strong className="break-words [overflow-wrap:anywhere]">{correo.trim()}</strong>, ya te llegó el correo. Revisa también la carpeta de
-            correo no deseado. El enlace vence en una hora.
+            Si hay una cuenta con <strong className="break-words [overflow-wrap:anywhere]">{correo.trim()}</strong>, te llegará en unos minutos.
+            Si no lo ves, <strong>revisa la carpeta de spam o correo no deseado</strong> y márcalo como «No es spam». El enlace vence en una hora.
           </Aviso>
           <Link to="/entrar" className="block text-center text-hall-navy underline hover:text-hall-gold">
             Volver a entrar

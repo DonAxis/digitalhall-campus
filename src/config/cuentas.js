@@ -6,6 +6,6 @@
 export const CUENTAS = {
   registroAbierto: true,
   // Versión del aviso que acepta quien se registra (se guardará en su perfil).
-  avisoVersion: '2026-11-15',
+  avisoVersion: '2026-12-23',
   largoMinimoContrasena: 8,
 }

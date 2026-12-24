@@ -1,10 +1,10 @@
 import { useState } from 'react'
 import { Link, Navigate, useNavigate } from 'react-router-dom'
-import { createUserWithEmailAndPassword, sendEmailVerification, updateProfile } from 'firebase/auth'
+import { createUserWithEmailAndPassword, updateProfile } from 'firebase/auth'
 import { auth } from '../firebase.js'
 import { useSesion } from '../auth/Sesion.jsx'
 import { mensajeDeError } from '../auth/errores.js'
-import { Tarjeta, Campo, Boton, Aviso, ajustesDeCorreo } from '../auth/Formulario.jsx'
+import { Tarjeta, Campo, Boton, Aviso } from '../auth/Formulario.jsx'
 import { CUENTAS } from '../config/cuentas.js'
 
 // PENDIENTE (cuando exista la base de Firestore de Campus):
@@ -15,7 +15,7 @@ import { CUENTAS } from '../config/cuentas.js'
 export default function Registro() {
   const { usuario } = useSesion()
   const navigate = useNavigate()
-  const [f, setF] = useState({ nombre: '', correo: '', contrasena: '', repetir: '', acepta: false, promos: false })
+  const [f, setF] = useState({ nombre: '', correo: '', correo2: '', contrasena: '', repetir: '', acepta: false, promos: false })
   const [error, setError] = useState('')
   const [ocupado, setOcupado] = useState(false)
   const cambiar = (campo) => (e) =>
@@ -34,6 +34,9 @@ export default function Registro() {
     e.preventDefault()
     setError('')
     if (!f.nombre.trim()) return setError('Escribe tu nombre.')
+    // No se manda correo de confirmación: escribirlo dos veces evita que un error de dedo
+    // deje al alumno sin poder recuperar su contraseña. Puede confirmarlo en Mi cuenta.
+    if (f.correo.trim().toLowerCase() !== f.correo2.trim().toLowerCase()) return setError('Los dos correos no son iguales.')
     if (f.contrasena.length < CUENTAS.largoMinimoContrasena)
       return setError(`La contraseña debe tener al menos ${CUENTAS.largoMinimoContrasena} caracteres.`)
     if (f.contrasena !== f.repetir) return setError('Las dos contraseñas no son iguales.')
@@ -42,11 +45,6 @@ export default function Registro() {
     try {
       const { user } = await createUserWithEmailAndPassword(auth, f.correo.trim(), f.contrasena)
       await updateProfile(user, { displayName: f.nombre.trim() })
-      try {
-        await sendEmailVerification(user, ajustesDeCorreo())
-      } catch {
-        await sendEmailVerification(user) // si el dominio aún no está autorizado, sin enlace de regreso
-      }
       navigate('/mi-cuenta', { replace: true, state: { nueva: true } })
     } catch (err) {
       setError(mensajeDeError(err))
@@ -63,6 +61,7 @@ export default function Registro() {
         <Aviso>{error}</Aviso>
         <Campo etiqueta="Nombre completo (así saldrá en tu certificado)" autoComplete="name" required value={f.nombre} onChange={cambiar('nombre')} />
         <Campo etiqueta="Correo" type="email" autoComplete="email" required value={f.correo} onChange={cambiar('correo')} />
+        <Campo etiqueta="Repite el correo" type="email" autoComplete="off" required value={f.correo2} onChange={cambiar('correo2')} />
         <Campo etiqueta={`Contraseña (mínimo ${CUENTAS.largoMinimoContrasena} caracteres)`} type="password" autoComplete="new-password" required value={f.contrasena} onChange={cambiar('contrasena')} />
         <Campo etiqueta="Repite la contraseña" type="password" autoComplete="new-password" required value={f.repetir} onChange={cambiar('repetir')} />
         <label className="flex gap-2 items-start text-sm mb-3">
