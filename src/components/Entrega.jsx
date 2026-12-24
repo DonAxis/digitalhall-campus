@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import { cargador } from '../motor/paquetes.js'
 import { codigoAlumno, enviarEntrega, useMiEntrega, abrirFoto } from '../datos/entregas.js'
+import { requisitoDe } from '../config/requisitos.js'
 
 export const tieneEntrega = (cursoId) => /^(dibujo|caligrafia)-/.test(cursoId)
 
@@ -29,6 +30,7 @@ export function Entrega({ curso, leccion, usuario }) {
       <div>
         <h3 className="font-semibold text-hall-navy text-lg">{e.titulo}</h3>
         <ol className="list-decimal pl-5 mt-2 space-y-1">{pasos.map((p, i) => <li key={i}>{p}</li>)}</ol>
+        {requisitoDe(curso.id)?.n === leccion.n && <p className="mt-2 text-sm font-semibold text-hall-navy">Esta entrega cuenta para tu certificado, junto con el examen final.</p>}
         {e.natural && <p className="mt-2 text-sm">Sube también una foto de lo que dibujaste del natural (el objeto o la referencia).</p>}
       </div>
 

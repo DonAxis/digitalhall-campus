@@ -7,6 +7,7 @@ import { collection, doc, getDoc, getDocs, onSnapshot, query, serverTimestamp, s
 import { getBlob, ref, uploadBytes } from 'firebase/storage'
 import { db, storage } from '../firebase.js'
 import { enviarAviso } from './campus.js'
+import { requisitoDe } from '../config/requisitos.js'
 
 const COL = 'campus_entregas'
 const MAX = 5 * 1024 * 1024
@@ -75,7 +76,8 @@ export async function entregasPendientes() {
 export async function revisar(e, { aprobada, criterios, comentario, por }) {
   await updateDoc(doc(db, COL, e.id), { estado: aprobada ? 'aprobada' : 'rehacer', criterios, comentario, por, revisada: serverTimestamp() })
   const lec = `lección ${Number(e.n)} (${e.titulo})`
-  await enviarAviso(e.uid, aprobada ? `Tu entrega de la ${lec} quedó aprobada.` : `Revisamos tu entrega de la ${lec}: hay que rehacerla. Entra a la lección para ver qué falta.`)
+  const cuenta = requisitoDe(e.curso)?.n === e.n ? ' Si ya aprobaste el examen final, entra a él por tu certificado.' : ''
+  await enviarAviso(e.uid, aprobada ? `Tu entrega de la ${lec} quedó aprobada.${cuenta}` : `Revisamos tu entrega de la ${lec}: hay que rehacerla. Entra a la lección para ver qué falta.`)
 }
 
 export const leerEntrega = async (id) => { const d = await getDoc(doc(db, COL, id)); return d.exists() ? d.data() : null }

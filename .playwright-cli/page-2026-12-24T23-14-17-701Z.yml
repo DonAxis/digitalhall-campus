@@ -1,0 +1,101 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "HALL" [ref=e7]
+        - generic [ref=e8]:
+          - paragraph [ref=e9]: HALL
+          - paragraph [ref=e10]: Campus
+      - navigation [ref=e11]:
+        - link "Cursos" [ref=e12] [cursor=pointer]:
+          - /url: /cursos
+        - link "Cómo funciona" [ref=e13] [cursor=pointer]:
+          - /url: /#como-funciona
+        - link "Biblioteca" [ref=e14] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
+        - link "Entrar" [ref=e15] [cursor=pointer]:
+          - /url: /entrar
+  - main [ref=e16]:
+    - generic [ref=e17]:
+      - link "← Todos los cursos" [ref=e18] [cursor=pointer]:
+        - /url: /cursos
+      - paragraph [ref=e19]: Caligrafía · Nivel 1
+      - heading "Letra cursiva" [level=1] [ref=e20]
+      - paragraph [ref=e21]:
+        - text: "Costo: $1 MXN. Para comprarlo y entrar a las lecciones,"
+        - link "inicia sesión" [ref=e22] [cursor=pointer]:
+          - /url: /entrar
+        - text: .
+      - list [ref=e23]:
+        - listitem [ref=e24]:
+          - link "Lección 1 Tu letra hoy Requiere acceso" [ref=e25] [cursor=pointer]:
+            - /url: /cursos/caligrafia-1-cursiva/01
+            - generic [ref=e26]:
+              - generic [ref=e27]: Lección 1
+              - text: Tu letra hoy
+            - generic [ref=e28]: Requiere acceso
+        - listitem [ref=e29]:
+          - link "Lección 2 Inclinación y movimiento Requiere acceso" [ref=e30] [cursor=pointer]:
+            - /url: /cursos/caligrafia-1-cursiva/02
+            - generic [ref=e31]:
+              - generic [ref=e32]: Lección 2
+              - text: Inclinación y movimiento
+            - generic [ref=e33]: Requiere acceso
+        - listitem [ref=e34]:
+          - link "Lección 3 Las letras del óvalo Requiere acceso" [ref=e35] [cursor=pointer]:
+            - /url: /cursos/caligrafia-1-cursiva/03
+            - generic [ref=e36]:
+              - generic [ref=e37]: Lección 3
+              - text: Las letras del óvalo
+            - generic [ref=e38]: Requiere acceso
+        - listitem [ref=e39]:
+          - link "Lección 4 Puentes y subidas Requiere acceso" [ref=e40] [cursor=pointer]:
+            - /url: /cursos/caligrafia-1-cursiva/04
+            - generic [ref=e41]:
+              - generic [ref=e42]: Lección 4
+              - text: Puentes y subidas
+            - generic [ref=e43]: Requiere acceso
+        - listitem [ref=e44]:
+          - link "Lección 5 Altas y colas Requiere acceso" [ref=e45] [cursor=pointer]:
+            - /url: /cursos/caligrafia-1-cursiva/05
+            - generic [ref=e46]:
+              - generic [ref=e47]: Lección 5
+              - text: Altas y colas
+            - generic [ref=e48]: Requiere acceso
+        - listitem [ref=e49]:
+          - link "Lección 6 Uniones y espaciado Requiere acceso" [ref=e50] [cursor=pointer]:
+            - /url: /cursos/caligrafia-1-cursiva/06
+            - generic [ref=e51]:
+              - generic [ref=e52]: Lección 6
+              - text: Uniones y espaciado
+            - generic [ref=e53]: Requiere acceso
+        - listitem [ref=e54]:
+          - link "Lección 7 Mayúsculas y números Requiere acceso" [ref=e55] [cursor=pointer]:
+            - /url: /cursos/caligrafia-1-cursiva/07
+            - generic [ref=e56]:
+              - generic [ref=e57]: Lección 7
+              - text: Mayúsculas y números
+            - generic [ref=e58]: Requiere acceso
+        - listitem [ref=e59]:
+          - 'link "Lección 8 Rápida y legible: proyecto final Requiere acceso" [ref=e60] [cursor=pointer]':
+            - /url: /cursos/caligrafia-1-cursiva/08
+            - generic [ref=e61]:
+              - generic [ref=e62]: Lección 8
+              - text: "Rápida y legible: proyecto final"
+            - generic [ref=e63]: Requiere acceso
+      - link "Examen final abierto Preséntalo cuando quieras y obtén tu certificado Requiere acceso" [ref=e64] [cursor=pointer]:
+        - /url: /cursos/caligrafia-1-cursiva/examen
+        - generic [ref=e65]:
+          - generic [ref=e66]: Examen final abierto
+          - text: Preséntalo cuando quieras y obtén tu certificado
+        - generic [ref=e67]: Requiere acceso
+      - paragraph [ref=e68]: "Caligrafía · Nivel 1: Letra cursiva"
+  - contentinfo [ref=e69]:
+    - generic [ref=e70]:
+      - paragraph [ref=e71]: © 2026 HALL Campus. Todos los derechos reservados.
+      - generic [ref=e72]:
+        - link "Aviso de privacidad" [ref=e73] [cursor=pointer]:
+          - /url: /privacidad
+        - link "Biblioteca Digital" [ref=e74] [cursor=pointer]:
+          - /url: https://digitalhall.com.mx
