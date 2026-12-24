@@ -35,7 +35,7 @@ export default function Registro() {
     setError('')
     if (!f.nombre.trim()) return setError('Escribe tu nombre.')
     // No se manda correo de confirmación: escribirlo dos veces evita que un error de dedo
-    // deje al alumno sin poder recuperar su contraseña. Puede confirmarlo en Mi cuenta.
+    // deje al alumno sin poder recuperar su contraseña.
     if (f.correo.trim().toLowerCase() !== f.correo2.trim().toLowerCase()) return setError('Los dos correos no son iguales.')
     if (f.contrasena.length < CUENTAS.largoMinimoContrasena)
       return setError(`La contraseña debe tener al menos ${CUENTAS.largoMinimoContrasena} caracteres.`)

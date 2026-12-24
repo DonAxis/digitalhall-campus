@@ -87,7 +87,7 @@ function TarjetaCurso({ curso, activo, total }) {
         <span className="block text-center rounded-lg bg-hall-navy text-white font-semibold py-2.5 group-hover:bg-hall-gold group-hover:text-hall-navy transition-colors">
           {activo ? 'Entrar al curso' : 'Ver curso'}
         </span>
-        {curso.borrador && <p className="mt-2 text-xs text-amber-800">Borrador: solo lo ven administradores y probadores.</p>}
+        {curso.borrador && <p className="mt-2 text-xs text-amber-800">Borrador: solo lo ven managers y probadores.</p>}
       </div>
     </Link>
   )

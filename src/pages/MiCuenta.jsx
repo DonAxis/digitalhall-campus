@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
-import { sendEmailVerification, sendPasswordResetEmail, signOut } from 'firebase/auth'
+import { sendPasswordResetEmail, signOut } from 'firebase/auth'
 import { auth } from '../firebase.js'
 import { useSesion, puedeVer } from '../auth/Sesion.jsx'
 import { CURSOS, nombreCompleto } from '../config/cursos.js'
@@ -49,18 +49,9 @@ export default function MiCuenta() {
           <dt className="font-semibold text-hall-navy">Correo</dt>
           <dd className="break-words [overflow-wrap:anywhere]">{usuario.email}</dd>
         </div>
-        <div>
-          <dt className="font-semibold text-hall-navy">Estado del correo</dt>
-          <dd>{usuario.emailVerified ? '✓ Confirmado' : 'Sin confirmar (es opcional).'}</dd>
-        </div>
       </dl>
 
       <div className="flex flex-wrap gap-3 mb-8">
-        {!usuario.emailVerified && (
-          <BotonSecundario onClick={() => intentar(() => sendEmailVerification(usuario, ajustesDeCorreo()).catch(() => sendEmailVerification(usuario)), 'Te enviamos el correo de confirmación. Si no lo ves, revisa la carpeta de spam o correo no deseado.')}>
-            Confirmar correo
-          </BotonSecundario>
-        )}
         <BotonSecundario onClick={() => intentar(() => sendPasswordResetEmail(auth, usuario.email, ajustesDeCorreo()).catch(() => sendPasswordResetEmail(auth, usuario.email)), 'Te enviamos un enlace para cambiar tu contraseña. Si no lo ves, revisa la carpeta de spam o correo no deseado.')}>
           Cambiar contraseña
         </BotonSecundario>
@@ -95,7 +86,7 @@ export default function MiCuenta() {
         ) : (
           <p className="text-sm text-hall-dark/70">Aún no tienes cursos activos. <Link to="/cursos" className="underline text-hall-navy">Ver los cursos</Link>.</p>
         )}
-        {rol === 'admin' && <p className="text-sm mt-3"><Link to="/admin" className="font-semibold text-hall-navy underline">Panel de administración</Link></p>}
+        {rol === 'admin' && <p className="text-sm mt-3"><Link to="/admin" className="font-semibold text-hall-navy underline">Panel del manager</Link></p>}
       </div>
 
       <button onClick={salir} className="w-full bg-hall-navy text-white font-semibold py-3 rounded hover:bg-hall-dark transition-colors">

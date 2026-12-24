@@ -82,6 +82,30 @@ export async function darAcceso({ uid, cursoId, titulo, porUid, pago }) {
   await batch.commit()
 }
 
+// Tabla de accesos: da y quita varios cursos de un alumno en una sola operación.
+// Solo toca los cursos que cambian, así dos managers pueden trabajar a la vez.
+export async function cambiarAccesos({ uid, dar, quitar, porUid, pago }) {
+  const batch = writeBatch(db)
+  const cursos = {}
+  dar.forEach((c) => { cursos[c.id] = { desde: serverTimestamp(), por: porUid } })
+  quitar.forEach((c) => { cursos[c.id] = deleteField() })
+  batch.set(doc(db, 'campus_accesos', uid), { cursos }, { merge: true })
+  if (dar.length && pago && (pago.forma || pago.monto || pago.referencia || pago.fecha)) {
+    batch.set(doc(collection(db, 'campus_pagos')), {
+      uid, curso: dar[0].id, cursos: dar.map((c) => c.id), forma: pago.forma, monto: pago.monto,
+      referencia: pago.referencia, fechaDeposito: pago.fecha, nota: '', fecha: serverTimestamp(), por: porUid,
+    })
+  }
+  if (dar.length) avisar(batch, uid, `Ya tienes acceso a: ${dar.map((c) => c.titulo).join('; ')}.`)
+  await batch.commit()
+}
+
+// ¿Ese folio ya está en otro depósito? Ayuda a detectar recibos repetidos.
+export async function referenciaUsada(referencia) {
+  const s = await getDocs(query(collection(db, 'campus_pagos'), where('referencia', '==', referencia)))
+  return !s.empty
+}
+
 export const quitarAcceso = (uid, cursoId) =>
   updateDoc(doc(db, 'campus_accesos', uid), { [`cursos.${cursoId}`]: deleteField() })
 

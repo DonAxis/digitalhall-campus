@@ -3,8 +3,9 @@ import { CURSOS, nombreCompleto } from '../config/cursos.js'
 import { useSesion } from '../auth/Sesion.jsx'
 import {
   listarUsuarios, pagosDe, darAcceso, quitarAcceso, marcarPrueba, suspender, guardarNota,
-  cambiarRol, borrarDatos, enviarAviso, useGratis, cambiarGratis,
+  cambiarRol, borrarDatos, enviarAviso, useGratis, cambiarGratis, cambiarAccesos, referenciaUsada,
 } from '../datos/campus.js'
+import AdminAccesos from './AdminAccesos.jsx'
 
 const fecha = (t) => (t?.seconds ? new Date(t.seconds * 1000).toLocaleDateString('es-MX', { day: 'numeric', month: 'short', year: 'numeric' }) : '—')
 const claseInput = 'w-full rounded border border-hall-navy/20 bg-white px-3 py-2 text-base focus:outline-none focus:ring-2 focus:ring-hall-gold'
@@ -22,7 +23,9 @@ export default function Admin() {
   const [error, setError] = useState('')
   const [buscar, setBuscar] = useState('')
   const [elegido, setElegido] = useState(null)
-  const [pestana, setPestana] = useState('usuarios')
+  const [pestana, setPestana] = useState('accesos')
+  const [borrador, setBorrador] = useState({}) // cambios sin guardar de la tabla de accesos
+  const { usuario: yo } = useSesion()
 
   const recargar = () =>
     listarUsuarios().then(setUsuarios).catch((e) => { console.warn(e); setError('No se pudieron cargar los usuarios.') })
@@ -33,19 +36,26 @@ export default function Admin() {
     return (usuarios || []).filter((u) => !q || `${u.nombre} ${u.correo}`.toLowerCase().includes(q))
   }, [usuarios, buscar])
 
+  const guardarAccesos = async ({ u, dar, quitar, pago }) => {
+    await cambiarAccesos({
+      uid: u.uid, dar: dar.map((c) => ({ id: c.id, titulo: nombreCompleto(c) })), quitar, porUid: yo.uid, pago,
+    })
+    await recargar()
+  }
+
   const reales = (usuarios || []).filter((u) => u.etiqueta !== 'prueba' && !u.rol)
   const conCurso = reales.filter((u) => Object.keys(u.accesos?.cursos || {}).length > 0)
   const actual = usuarios?.find((u) => u.uid === elegido)
 
   return (
     <section className="max-w-6xl mx-auto px-4 py-10">
-      <h1 className="font-serif text-3xl font-bold text-hall-navy mb-1">Panel de administración</h1>
+      <h1 className="font-serif text-3xl font-bold text-hall-navy mb-1">Panel del manager</h1>
       <p className="text-sm text-hall-dark/60 mb-6">
         {usuarios ? `${reales.length} alumnos (sin contar pruebas ni equipo) · ${conCurso.length} con algún curso` : 'Cargando…'}
       </p>
 
       <div className="flex gap-2 mb-6" role="tablist">
-        {[['usuarios', 'Usuarios y accesos'], ['gratis', 'Lecciones gratis']].map(([id, t]) => (
+        {[['accesos', 'Accesos'], ['usuarios', 'Fichas de usuarios'], ['gratis', 'Lecciones gratis']].map(([id, t]) => (
           <button key={id} role="tab" aria-selected={pestana === id} onClick={() => setPestana(id)}
             className={`px-4 py-2 rounded text-sm font-semibold ${pestana === id ? 'bg-hall-navy text-white' : 'bg-white text-hall-navy border border-hall-navy/15'}`}>
             {t}
@@ -55,7 +65,9 @@ export default function Admin() {
 
       {error && <p role="alert" className="text-sm bg-red-50 text-red-800 rounded px-3 py-2 mb-4">{error}</p>}
 
-      {pestana === 'gratis' ? <Gratis /> : (
+      {pestana === 'accesos' ? (
+        <AdminAccesos usuarios={usuarios} borrador={borrador} setBorrador={setBorrador} guardar={guardarAccesos} referenciaUsada={referenciaUsada} />
+      ) : pestana === 'gratis' ? <Gratis /> : (
         <div className="grid lg:grid-cols-[22rem_1fr] gap-6 items-start">
           <div className="bg-white rounded-lg border border-hall-navy/10">
             <div className="p-3 border-b border-hall-navy/10">
@@ -88,7 +100,7 @@ export default function Admin() {
 const Etiquetas = ({ u }) => {
   const n = Object.keys(u.accesos?.cursos || {}).length
   const chips = [
-    u.rol && [u.rol === 'admin' ? 'Administrador' : 'Profesor', 'bg-hall-navy text-white'],
+    u.rol && [u.rol === 'admin' ? 'Manager' : 'Profesor', 'bg-hall-navy text-white'],
     u.etiqueta === 'prueba' && ['Prueba', 'bg-sky-100 text-sky-900'],
     u.accesos?.suspendido && ['Suspendida', 'bg-red-100 text-red-800'],
     n > 0 && [`${n} curso${n > 1 ? 's' : ''}`, 'bg-hall-gold/30 text-hall-navy'],
@@ -200,8 +212,8 @@ function Ficha({ u, recargar }) {
         {pagos.length === 0 ? <p className="text-sm text-hall-dark/60">Ninguno.</p> : (
           <ul className="text-sm space-y-1">
             {pagos.map((p) => {
-              const c = CURSOS.find((x) => x.id === p.curso)
-              return <li key={p.id}>{fecha(p.fecha)} · {c ? nombreCompleto(c) : p.curso} · {p.monto && `$${p.monto}`} {p.fechaDeposito && `· depositó ${p.fechaDeposito}`} {p.referencia && `· ref. ${p.referencia}`} {p.nota && `· ${p.nota}`}</li>
+              const titulos = (p.cursos || [p.curso]).map((id) => { const c = CURSOS.find((x) => x.id === id); return c ? nombreCompleto(c) : id }).join('; ')
+              return <li key={p.id}>{fecha(p.fecha)} · {titulos} · {p.forma && `${p.forma} ·`} {p.monto && `$${p.monto}`} {p.fechaDeposito && `· depositó ${p.fechaDeposito}`} {p.referencia && `· ref. ${p.referencia}`} {p.nota && `· ${p.nota}`}</li>
             })}
           </ul>
         )}
@@ -226,7 +238,7 @@ function Ficha({ u, recargar }) {
               onChange={(e) => hacer(() => cambiarRol(u.uid, e.target.value), 'Rol cambiado.')}>
               <option value="">Alumno</option>
               <option value="profesor">Profesor (revisa tareas; todavía sin funciones)</option>
-              <option value="admin">Administrador</option>
+              <option value="admin">Manager (da accesos y roles)</option>
             </select>
           </label>
         </div>
