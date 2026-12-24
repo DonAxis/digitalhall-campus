@@ -9,3 +9,6 @@ dist/
 avances-build/
 # Ejercicios con respuestas escritas: van a Storage, nunca al repo público
 protegido/
+
+# Reglas de Firebase: nunca a GitHub (2026-12-23)
+*.rules
