@@ -15,11 +15,7 @@ import Cursos from './pages/Cursos.jsx'
 import Curso from './pages/Curso.jsx'
 import Leccion from './pages/Leccion.jsx'
 import Admin from './pages/Admin.jsx'
-import { VitrinaEjemplo } from './components/VitrinaEjemplo.jsx'
 import { PruebaMotor } from './motor/PruebaMotor.jsx'
-
-// Vista de la vitrina sin iniciar sesión: solo en la página de prueba y en local.
-const verEjemplos = import.meta.env.DEV || import.meta.env.MODE === 'pruebas'
 
 export default function App() {
   return (
@@ -42,7 +38,6 @@ export default function App() {
             <Route path="/cursos/:id/:n" element={<SoloConSesion><Leccion /></SoloConSesion>} />
             <Route path="/admin" element={<SoloConSesion><SoloAdmin><Admin /></SoloAdmin></SoloConSesion>} />
             {import.meta.env.DEV && <Route path="/prueba-motor/:id/:n" element={<PruebaMotor />} />}
-            {verEjemplos && <Route path="/ejemplo-vitrina" element={<div className="pt-14"><VitrinaEjemplo /></div>} />}
             <Route path="*" element={<NoEncontrado />} />
           </Routes>
         </main>

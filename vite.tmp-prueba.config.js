@@ -1,2 +1,0 @@
-import react from '@vitejs/plugin-react'
-export default { plugins:[react()], cacheDir:'C:/Users/alexi/AppData/Local/Temp/claude/246b9cb531098ac3/86ffd2ca-62d8-4bf8-b89b-eca96bbad789/scratchpad/vitecache', resolve:{alias:{'firebase/firestore':'C:/Users/alexi/AppData/Local/Temp/claude/246b9cb531098ac3/86ffd2ca-62d8-4bf8-b89b-eca96bbad789/scratchpad/fs-mock.js','firebase/auth':'C:/Users/alexi/AppData/Local/Temp/claude/246b9cb531098ac3/86ffd2ca-62d8-4bf8-b89b-eca96bbad789/scratchpad/auth-mock.js'}}, server:{port:5199,strictPort:true,fs:{strict:false}} }

@@ -13,16 +13,29 @@ export const Header = () => (
           <p className="text-gray-300 text-xs tracking-widest uppercase">{MARCA.plataforma}</p>
         </div>
       </Link>
-      <nav className="flex items-center gap-5 text-sm">
-        <Link to="/cursos" className="text-gray-300 hover:text-hall-gold transition-colors">Cursos</Link>
+      <nav className="flex items-center gap-3 sm:gap-5 text-sm">
+        <EnlaceCursos />
         <a href="/#como-funciona" className="text-gray-300 hover:text-hall-gold transition-colors hidden sm:inline">Cómo funciona</a>
         <a href={MARCA.biblioteca} className="text-gray-300 hover:text-hall-gold transition-colors hidden sm:inline">Biblioteca</a>
+        <EnlaceManager />
         <CampanaSiHaySesion />
         <BotonCuenta />
       </nav>
     </div>
   </header>
 )
+
+// En el celular no caben los dos: el manager ve "Accesos" en lugar de "Cursos".
+const EnlaceCursos = () => {
+  const { rol } = useSesion()
+  return <Link to="/cursos" className={`text-gray-300 hover:text-hall-gold transition-colors ${rol === 'admin' ? 'hidden sm:inline' : ''}`}>Cursos</Link>
+}
+
+// Solo lo ven los managers: lleva a la tabla para activar y desactivar cursos.
+const EnlaceManager = () => {
+  const { rol } = useSesion()
+  return rol === 'admin' ? <Link to="/admin" className="font-semibold text-hall-gold hover:text-white transition-colors">Accesos</Link> : null
+}
 
 const CampanaSiHaySesion = () => {
   const { usuario } = useSesion()
@@ -35,7 +48,7 @@ const BotonCuenta = () => {
   return (
     <Link
       to={usuario ? '/mi-cuenta' : '/entrar'}
-      className="border border-hall-gold text-hall-gold px-3 py-1.5 rounded hover:bg-hall-gold hover:text-hall-navy transition-colors"
+      className="whitespace-nowrap border border-hall-gold text-hall-gold px-3 py-1.5 rounded hover:bg-hall-gold hover:text-hall-navy transition-colors"
     >
       {usuario ? 'Mi cuenta' : 'Entrar'}
     </Link>
