@@ -1,0 +1,86 @@
+{
+ "logica-1-razonamiento": {
+  "portada": true,
+  "minutos": 16
+ },
+ "logica-2-algoritmos": {
+  "portada": true,
+  "minutos": 15
+ },
+ "logica-3-pseudocodigo": {
+  "portada": true,
+  "minutos": 17
+ },
+ "logica-4-python": {
+  "portada": true,
+  "minutos": 17
+ },
+ "matematicas-1-calculo-mental": {
+  "portada": true,
+  "minutos": 12
+ },
+ "matematicas-2-fracciones-decimales-porcentajes": {
+  "portada": true,
+  "minutos": 12
+ },
+ "matematicas-3-proporciones-y-graficas": {
+  "portada": true,
+  "minutos": 12
+ },
+ "matematicas-4-algebra-basica": {
+  "portada": true,
+  "minutos": 11
+ },
+ "dibujo-1-fundamentos": {
+  "portada": true,
+  "minutos": 15
+ },
+ "dibujo-2-paisaje": {
+  "portada": true,
+  "minutos": 13
+ },
+ "dibujo-3-rostros": {
+  "portada": true,
+  "minutos": 14
+ },
+ "caligrafia-1-cursiva": {
+  "portada": true,
+  "minutos": 12
+ },
+ "caligrafia-2-gotica": {
+  "portada": true,
+  "minutos": 11
+ },
+ "caligrafia-3-lettering": {
+  "portada": true,
+  "minutos": 11
+ },
+ "comprension-lectora": {
+  "portada": true,
+  "minutos": 19
+ },
+ "comprension-lectora-2": {
+  "portada": true,
+  "minutos": 18
+ },
+ "gramatica-y-ortografia": {
+  "portada": true,
+  "minutos": 13
+ },
+ "tecnicas-de-estudio": {
+  "portada": true,
+  "minutos": 15
+ },
+ "hidroponia": {
+  "portada": true,
+  "minutos": 22
+ },
+ "microverdes": {
+  "portada": true,
+  "minutos": 12
+ },
+ "ponle-precio": {
+  "portada": true,
+  "minutos": 20
+ }
+}
