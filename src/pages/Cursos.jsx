@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { CURSOS, verBorradores, tieneContenido } from '../config/cursos.js'
 import { useSesion, puedeVer } from '../auth/Sesion.jsx'
+import { precioTexto } from '../config/pago.js'
 import portadas from '../config/portadas.generado.json'
 
 // Quién presenta cada línea (personajes de los cursos).
@@ -84,6 +85,7 @@ function TarjetaCurso({ curso, activo, total }) {
           {listas < curso.lecciones.length && ` · ${listas ? `${listas} listas` : 'en preparación'}`}
           {' · Certificado'}
         </p>
+        {!activo && <p className="font-serif text-xl font-bold text-hall-navy mb-3">{precioTexto(curso.id)}</p>}
         <span className="block text-center rounded-lg bg-hall-navy text-white font-semibold py-2.5 group-hover:bg-hall-gold group-hover:text-hall-navy transition-colors">
           {activo ? 'Entrar al curso' : 'Ver curso'}
         </span>

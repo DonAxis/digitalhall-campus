@@ -8,6 +8,7 @@ import { semillaNueva } from './azar.js'
 import { cargador } from './paquetes.js'
 import { adaptar } from './adaptar.js'
 import { leerMejor, guardarIntento } from '../datos/calificaciones.js'
+import { EjerciciosLectura } from './EjerciciosLectura.jsx'
 import { EjerciciosReloj, Orden } from './EjerciciosReloj.jsx'
 
 export const tieneEjercicios = (cursoId, n, archivos) => Boolean(cargador(cursoId, n, archivos))
@@ -22,7 +23,9 @@ const contestada = (p, v) =>
   : String(v ?? '').trim() !== '' && v !== p.inicial
 const okDe = (r) => (typeof r === 'object' && r !== null ? r.ok : Boolean(r))
 
-export function Ejercicios({ cursoId, n, uid, esAdmin, archivos = [], local = false }) {
+// cargar (opcional): función que devuelve el generador ya armado (el examen final junta varias lecciones).
+// alTerminar (opcional): se llama con { bien, total, aprueba } al terminar cada intento.
+export function Ejercicios({ cursoId, n, uid, esAdmin, archivos = [], local = false, cargar = null, alTerminar = null }) {
   const [gen, setGen] = useState(null)
   const [error, setError] = useState('')
   const [semilla, setSemilla] = useState(semillaNueva)
@@ -38,9 +41,9 @@ export function Ejercicios({ cursoId, n, uid, esAdmin, archivos = [], local = fa
 
   useEffect(() => {
     let vivo = true
-    cargador(cursoId, n, archivos, { local })()
-      .then(async (mod) => {
-        const g = adaptar(mod)
+    const armar = cargar || (async () => adaptar(await cargador(cursoId, n, archivos, { local })()))
+    armar()
+      .then(async (g) => {
         if (g.preparar) await g.preparar()
         if (vivo) setGen(g)
       })
@@ -61,11 +64,12 @@ export function Ejercicios({ cursoId, n, uid, esAdmin, archivos = [], local = fa
     return () => { vivo = false }
   }, [uid, cursoId, n])
 
-  const preguntas = useMemo(() => (gen && gen.flujo !== 'reloj' ? gen.intento(semilla) : null), [gen, semilla])
+  const preguntas = useMemo(() => (gen && !gen.flujo ? gen.intento(semilla) : null), [gen, semilla])
   useEffect(() => { if (preguntas) { setValores(preguntas.map(vacio)); inicio.current = Date.now() } }, [preguntas])
 
   // Guarda un intento terminado: mejor calificación en el dispositivo y en la cuenta.
   const registrar = (bien, total, aprueba) => {
+    alTerminar?.({ bien, total, aprueba })
     const nuevoMejor = Math.max(mejor || 0, bien)
     setMejor(nuevoMejor)
     try { localStorage.setItem(claveMejor(uid, cursoId, n), String(nuevoMejor)) } catch { /* sin espacio: no pasa nada */ }
@@ -76,9 +80,10 @@ export function Ejercicios({ cursoId, n, uid, esAdmin, archivos = [], local = fa
         .catch((err) => { console.warn('No se pudo guardar la calificación', err); setGuardado('error') })
     }
   }
-  const pie = <PieGuardado guardado={guardado} />
+  const pie = <PieGuardado guardado={guardado} examen={n === 'examen'} />
 
   if (error) return <Aviso>{error}</Aviso>
+  if (gen?.flujo === 'lectura') return <EjerciciosLectura gen={gen} cursoId={cursoId} esAdmin={esAdmin} mejor={mejor} registrar={registrar} pie={pie} />
   if (gen?.flujo === 'reloj') return <EjerciciosReloj gen={gen} cursoId={cursoId} esAdmin={esAdmin} mejor={mejor} registrar={registrar} pie={pie} />
   if (!preguntas || !valores) return <Aviso>{gen === null && cursoId.startsWith('logica-4') ? 'Cargando Python… (la primera vez tarda unos segundos)' : 'Cargando los ejercicios…'}</Aviso>
 
@@ -116,7 +121,7 @@ export function Ejercicios({ cursoId, n, uid, esAdmin, archivos = [], local = fa
         {mejor !== null && <p className="text-sm text-hall-dark/70 tabular-nums">Tu mejor calificación: <b className="text-hall-navy">{mejor} de {total}</b></p>}
       </div>
       <p className="text-hall-dark/70 mb-6">
-        {total} ejercicios. Se aprueba con {aprueba} de {total}. Puedes intentarlo las veces que quieras; cada vez salen ejercicios nuevos.
+        {total} {n === 'examen' ? 'preguntas' : 'ejercicios'}. Se aprueba con {aprueba} de {total}. Puedes intentarlo las veces que quieras; cada vez salen {n === 'examen' ? 'preguntas nuevas' : 'ejercicios nuevos'}.
       </p>
 
       {esAdmin && (
@@ -309,13 +314,14 @@ function tocarCasilla(ev, p, i, enviado, fijar) {
   }
 }
 
-function PieGuardado({ guardado }) {
+function PieGuardado({ guardado, examen }) {
   return (
     <p className="mt-4 text-xs text-hall-dark/55">
       {guardado === 'guardando' ? 'Guardando tu calificación…'
         : guardado === 'ok' ? 'Tu calificación quedó guardada en tu cuenta.'
         : guardado === 'error' ? 'No se pudo guardar en tu cuenta (revisa tu conexión); quedó guardada en este dispositivo.'
-        : 'Tu mejor calificación se guarda en tu cuenta. Estos ejercicios son práctica: todavía no cuentan para el certificado.'}
+        : examen ? 'Tu mejor calificación se guarda en tu cuenta. Si apruebas, tu certificado se emite en ese momento.'
+        : 'Tu mejor calificación se guarda en tu cuenta. Estos ejercicios son práctica: no cuentan para el certificado; el certificado se gana en el examen final.'}
     </p>
   )
 }

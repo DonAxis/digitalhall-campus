@@ -1,8 +1,10 @@
 // Vitrina de premios del alumno en "Mi cuenta": una repisa por curso, con el lugar
 // de cada medalla vacío hasta que la gana. Los cursos en sí van en "Mis cursos".
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { CURSOS, nombreCorto, etiquetaLeccion } from '../config/cursos.js'
 import { leerCalificaciones } from '../datos/calificaciones.js'
+import { misCertificados, fechaLarga } from '../datos/certificados.js'
 
 const METALES = [
   { desde: 1, nombre: 'Oro', cara: '#e2b84a', borde: '#a9812a' },
@@ -30,8 +32,10 @@ const Medalla = ({ metal }) => (
 export function Vitrina({ uid, accesos }) {
   const [notas, setNotas] = useState(null)
   const [fallo, setFallo] = useState(false)
+  const [certs, setCerts] = useState([])
   useEffect(() => {
     let vivo = true
+    misCertificados(uid).then((c) => vivo && setCerts(c)).catch((e) => console.warn('No se pudieron leer los certificados', e))
     leerCalificaciones(uid)
       .then((n) => vivo && setNotas(n))
       .catch((e) => { console.warn('No se pudieron leer las calificaciones', e); if (vivo) { setNotas({}); setFallo(true) } })
@@ -47,7 +51,7 @@ export function Vitrina({ uid, accesos }) {
   })).filter((r) => accesos?.cursos?.[r.id] || r.lugares.some((l) => l.metal))
   // Sin cursos ni medallas: el mueble se ve igual, con una repisa vacía.
   if (!repisas.length) repisas.push({ id: 'vacia', titulo: 'Medallas', lugares: Array.from({ length: 6 }, (_, i) => ({ id: i })) })
-  const hayPremios = repisas.some((r) => r.lugares.some((l) => l.metal))
+  const hayPremios = certs.length > 0 || repisas.some((r) => r.lugares.some((l) => l.metal))
 
   return (
     <section className="max-w-3xl mx-auto px-4 pb-20 -mt-6">
@@ -57,6 +61,22 @@ export function Vitrina({ uid, accesos }) {
           {notas === null ? 'Cargando…' : hayPremios ? 'Una medalla por cada lección aprobada.' : 'Está vacía por ahora. Aprueba una lección con 90 % o más y gana tu primera medalla.'}
         </p>
         {fallo && <p role="alert" className="text-sm bg-red-50 text-red-800 rounded px-3 py-2 mt-4">No pudimos cargar tus medallas. Recarga la página para intentarlo otra vez.</p>}
+        {certs.length > 0 && (
+          <div className="mt-7">
+            <h3 className="text-sm font-semibold mb-3">Certificados Hall</h3>
+            <ul className="grid sm:grid-cols-2 gap-3 pb-3 border-b-4 border-hall-gold/70">
+              {certs.map((c) => (
+                <li key={c.folio}>
+                  <Link to={`/certificado/${c.folio}`} className="block h-full rounded-lg bg-hall-cream text-hall-navy p-4 border-2 border-hall-gold hover:bg-white">
+                    <span className="block text-xs uppercase tracking-widest text-hall-navy/60">Certificado · {fechaLarga(c.fecha)}</span>
+                    <span className="block font-serif font-bold mt-1">{c.titulo}</span>
+                    <span className="block text-xs mt-1 text-hall-navy/70">Folio {c.folio} · Ver e imprimir →</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
         {repisas.map((r) => (
           <div key={r.id} className="mt-7">
             <h3 className="text-sm font-semibold mb-3">{r.titulo}</h3>

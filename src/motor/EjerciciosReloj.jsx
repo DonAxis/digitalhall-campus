@@ -34,7 +34,7 @@ export function EjerciciosReloj({ gen, cursoId, esAdmin, mejor, registrar, pie }
     arriba.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
 
-  const listo = p && (p.tipo === 'opciones' ? valor !== null : p.tipo === 'orden' ? valor?.length === p.fichas.length : String(valor?.[0] ?? '').trim() !== '')
+  const listo = p && (p.tipo === 'opciones' || p.tipo === 'tocar' ? valor !== null : p.tipo === 'orden' ? valor?.length === p.fichas.length : String(valor?.[0] ?? '').trim() !== '')
 
   const avanzar = (sinTiempo) => {
     const contestada = !sinTiempo || listo
@@ -116,6 +116,7 @@ export function EjerciciosReloj({ gen, cursoId, esAdmin, mejor, registrar, pie }
           {p.tipo === 'opciones' && <Opciones p={p} i={i} valor={valor} fijar={(_, v) => setValor(v)} enviado={false} marcar={verRespuestas} />}
           {p.tipo === 'numero' && <Campos p={p} i={i} valor={valor} fijar={(_, v) => setValor(v)} enviado={false} ok={false} profe={verRespuestas} />}
           {p.tipo === 'orden' && <Orden p={p} valor={valor} setValor={setValor} />}
+          {p.tipo === 'tocar' && <Tocar p={p} valor={valor} setValor={setValor} marcar={verRespuestas} />}
           {verRespuestas && <p className="mt-3 text-sm">Respuesta: <b dangerouslySetInnerHTML={{ __html: p.solucion }} /></p>}
           <div className="mt-5">
             <button
@@ -170,6 +171,7 @@ export function EjerciciosReloj({ gen, cursoId, esAdmin, mejor, registrar, pie }
 function textoRespuesta(q, v) {
   if (q.tipo === 'opciones') return q.ops[v] ?? ''
   if (q.tipo === 'orden') return v.join(' → ')
+  if (q.tipo === 'tocar') return v === 'ninguno' ? 'No hay error' : q.palabras[v] ?? ''
   return `${v[0] ?? ''}${q.campos?.[0]?.sufijo ? ' ' + q.campos[0].sufijo : ''}`
 }
 
@@ -199,6 +201,27 @@ export function Orden({ p, valor, setValor, enviado = false }) {
         {elegido.length ? <ol className="list-decimal pl-5 space-y-0.5">{elegido.map((f, k) => <li key={k}>{f}</li>)}</ol> : <em className="text-hall-dark/50">Aquí aparece tu orden…</em>}
       </div>
       {elegido.length > 0 && !enviado && <button type="button" onClick={() => setValor([])} className="mt-2 text-sm underline">Borrar orden</button>}
+    </div>
+  )
+}
+
+// Tocar el error: cada palabra del texto es un botón; también se puede elegir "No hay error".
+export function Tocar({ p, valor, setValor, marcar = false }) {
+  const clase = (activo, sol) =>
+    `rounded px-1 py-0.5 border transition-colors ${activo ? 'bg-hall-gold/40 border-hall-gold text-hall-navy' : 'border-transparent hover:bg-hall-cream'} ${marcar && sol ? 'ring-2 ring-emerald-600' : ''}`
+  return (
+    <div className="mt-2">
+      <p className="text-lg leading-loose bg-hall-cream/50 rounded-lg px-3 py-2">
+        {p.palabras.map((w, k) => (
+          <span key={k}>
+            <button type="button" aria-pressed={valor === k} onClick={() => setValor(k)} className={clase(valor === k, p.errores[k])}>{w}</button>{' '}
+          </span>
+        ))}
+      </p>
+      <button type="button" aria-pressed={valor === 'ninguno'} onClick={() => setValor('ninguno')}
+        className={`mt-3 text-sm font-semibold px-4 py-2 rounded border ${valor === 'ninguno' ? 'bg-hall-gold/40 border-hall-gold text-hall-navy' : 'border-hall-navy/25 hover:border-hall-gold'} ${marcar && !p.errores.some(Boolean) ? 'ring-2 ring-emerald-600' : ''}`}>
+        No hay error
+      </button>
     </div>
   )
 }

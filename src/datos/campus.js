@@ -77,7 +77,7 @@ export async function darAcceso({ uid, cursoId, titulo, porUid, pago }) {
   )
   if (pago && (pago.monto || pago.referencia || pago.fecha)) {
     batch.set(doc(collection(db, 'campus_pagos')), {
-      uid, curso: cursoId, monto: pago.monto || '', referencia: pago.referencia || '',
+      uid, curso: cursoId, forma: pago.forma || '', monto: pago.monto || '', referencia: pago.referencia || '',
       fechaDeposito: pago.fecha || '', nota: pago.nota || '', fecha: serverTimestamp(), por: porUid,
     })
   }

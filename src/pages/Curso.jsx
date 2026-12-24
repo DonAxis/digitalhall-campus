@@ -2,8 +2,10 @@ import { Link, useParams } from 'react-router-dom'
 import { cursoPorId, nombreCompleto, etiquetaLeccion, tieneContenido } from '../config/cursos.js'
 import { useSesion, puedeVer } from '../auth/Sesion.jsx'
 import { useGratis, esGratis } from '../datos/campus.js'
+import { precioTexto } from '../config/pago.js'
 import NoEncontrado from './NoEncontrado.jsx'
 import { CursoNoActivo } from '../components/CursoNoActivo.jsx'
+import { tieneExamen } from '../motor/examen.js'
 
 export default function Curso() {
   const { id } = useParams()
@@ -22,7 +24,7 @@ export default function Curso() {
       {!cargando && usuario && !activo && <CursoNoActivo curso={curso} />}
       {!cargando && !usuario && (
         <p className="bg-white border border-hall-navy/10 rounded-lg p-4 mb-6 text-sm">
-          Para entrar a las lecciones, <Link to="/entrar" state={{ volverA: `/cursos/${curso.id}` }} className="font-semibold text-hall-navy underline">inicia sesión</Link>.
+          Costo: <b className="text-hall-navy">{precioTexto(curso.id)}</b>. Para comprarlo y entrar a las lecciones, <Link to="/entrar" state={{ volverA: `/cursos/${curso.id}` }} className="font-semibold text-hall-navy underline">inicia sesión</Link>.
         </p>
       )}
 
@@ -49,6 +51,16 @@ export default function Curso() {
           )
         })}
       </ol>
+
+      {tieneExamen(curso) && (
+        <Link to={`/cursos/${curso.id}/examen`} className="mt-4 flex items-center gap-4 px-5 py-4 bg-hall-cream border border-hall-gold/50 rounded-lg hover:border-hall-gold">
+          <span>
+            <span className="block text-xs uppercase tracking-wider text-hall-navy/50">Examen final abierto</span>
+            <span className="font-semibold text-hall-navy">Preséntalo cuando quieras y obtén tu certificado</span>
+          </span>
+          <span className="ml-auto text-xs shrink-0 text-hall-navy/60">{activo ? 'Presentar →' : 'Requiere acceso'}</span>
+        </Link>
+      )}
       <p className="mt-4 text-xs text-hall-dark/50">{nombreCompleto(curso)}</p>
     </section>
   )

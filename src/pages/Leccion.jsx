@@ -6,6 +6,7 @@ import { useGratis, esGratis, urlProtegida } from '../datos/campus.js'
 import NoEncontrado from './NoEncontrado.jsx'
 import { CursoNoActivo } from '../components/CursoNoActivo.jsx'
 import { Ejercicios, tieneEjercicios } from '../motor/Ejercicios.jsx'
+import { Entrega, tieneEntrega } from '../components/Entrega.jsx'
 
 // Lección: pide sesión (la ruta va envuelta en SoloConSesion) y acceso al curso,
 // salvo que la lección esté gratis. La protección real está en storage.rules.
@@ -34,7 +35,7 @@ export default function Leccion() {
       ) : !tieneContenido(leccion) ? (
         <p className="bg-white border border-hall-navy/10 rounded-lg p-5">Esta lección está en preparación.</p>
       ) : (
-        <Contenido key={`${id}/${n}`} curso={curso} leccion={leccion} uid={usuario?.uid} esAdmin={rol === 'admin'} />
+        <Contenido key={`${id}/${n}`} curso={curso} leccion={leccion} usuario={usuario} esAdmin={rol === 'admin'} />
       )}
 
       <nav className="flex justify-between gap-4 mt-10 text-sm">
@@ -45,7 +46,8 @@ export default function Leccion() {
   )
 }
 
-function Contenido({ curso, leccion, uid, esAdmin }) {
+function Contenido({ curso, leccion, usuario, esAdmin }) {
+  const uid = usuario?.uid
   const tiene = (a) => leccion.archivos.includes(a)
   const ruta = (a) => rutaArchivo(curso.id, leccion.n, a)
   return (
@@ -74,13 +76,19 @@ function Contenido({ curso, leccion, uid, esAdmin }) {
           <span className="font-semibold text-hall-navy">Ejercicios en línea:</span> llegan en la siguiente etapa de Campus. Mientras, practica con la guía.
         </p>
       )}
+
+      {tieneEjercicios(curso.id, leccion.n, leccion.archivos) && tieneEntrega(curso.id) && usuario && (
+        <Plegable titulo="Entrega con foto" id="entrega-leccion">
+          <Entrega curso={curso} leccion={leccion} usuario={usuario} />
+        </Plegable>
+      )}
     </>
   )
 }
 
 // Los ejercicios empiezan cerrados. Se cargan al abrirlos la primera vez (ahí empieza a
 // contar el tiempo) y al cerrarlos solo se ocultan: lo contestado no se pierde.
-function Plegable({ titulo, children }) {
+function Plegable({ titulo, children, id = 'ejercicios-leccion' }) {
   const [abierto, setAbierto] = useState(false)
   const [cargado, setCargado] = useState(false)
   return (
@@ -88,7 +96,7 @@ function Plegable({ titulo, children }) {
       <button
         type="button"
         aria-expanded={abierto}
-        aria-controls="ejercicios-leccion"
+        aria-controls={id}
         onClick={() => { setAbierto((v) => !v); setCargado(true) }}
         className="w-full flex items-center justify-between gap-4 text-left bg-white border border-hall-navy/15 rounded-lg px-5 py-4 hover:border-hall-gold"
       >
@@ -97,7 +105,7 @@ function Plegable({ titulo, children }) {
           <path d="M9 5l7 7-7 7" />
         </svg>
       </button>
-      <div id="ejercicios-leccion" hidden={!abierto}>{cargado && children}</div>
+      <div id={id} hidden={!abierto}>{cargado && children}</div>
     </div>
   )
 }

@@ -210,7 +210,152 @@ function pasos(mod) {
   }
 }
 
-const ADAPTADORES = { receta, logica, precio, huerto, pasos }
+// Escribe sin errores: elige la forma, toca el error, ¿está bien escrita? y truco (una a la vez, con reloj).
+function gramatica(mod) {
+  const api = mod.crear()
+  const linea = '<span style="display:inline-block;border-bottom:3px solid #c9a227;min-width:3.5em"></span>'
+  return {
+    flujo: 'reloj',
+    aprueba: api.APRUEBA,
+    intento(semilla) {
+      return api.intento(semilla).map((e) => {
+        const base = { tema: api.NOMBRE[e.t], explica: e.r, seg: api.TIEMPO[e.t], seccion: api.SECCION[e.s], original: e }
+        if (e.t === 'B') {
+          const hay = e.tk.some((x) => x.err)
+          return {
+            ...base, tipo: 'tocar', palabras: e.tk.map((x) => x.w), errores: e.tk.map((x) => x.err),
+            html: `<p class="text-sm text-hall-dark/60">${e.c}</p><p class="preg">${e.ins || api.INS_B}</p>`,
+            solucion: hay ? e.tk.filter((x) => x.err).map((x) => x.w).join(' ') : 'No hay error',
+            revisa: (v) => (v === 'ninguno' ? !hay : Boolean(e.tk[v]?.err)),
+          }
+        }
+        if (e.t === 'C') {
+          const ops = [api.SI_C, api.NO_C], ok = e.ok ? 0 : 1
+          return { ...base, tipo: 'opciones', vf: true, ops, correcta: ok, html: `<p class="preg">“${e.p}”</p>`, solucion: ops[ok], revisa: (i) => i === ok }
+        }
+        return {
+          ...base, tipo: 'opciones', ops: e.ops, correcta: e.ok, solucion: e.ops[e.ok],
+          html: `<p class="preg">${e.t === 'A' ? e.p.replace('___', linea) : e.p}</p>`, revisa: (i) => i === e.ok,
+        }
+      })
+    },
+    repaso(fallidas) {
+      if (!fallidas.length) return ''
+      const n = {}
+      fallidas.forEach((q) => { const k = q.seccion || q.tema; n[k] = (n[k] || 0) + 1 })
+      return `<p><b>Repasa en tu guía:</b> ${Object.entries(n).map(([k, c]) => `${k} (${c} ${c === 1 ? 'error' : 'errores'})`).join(', ')}. Abajo está la explicación de cada pregunta.</p>`
+    },
+  }
+}
+
+// Primero tú, luego la IA: opciones, verdadero o falso y ordenar pasos (una a la vez, con reloj).
+function estudio(mod) {
+  const api = mod.crear()
+  return {
+    flujo: 'reloj',
+    aprueba: api.APRUEBA,
+    intento(semilla) {
+      return api.intento(semilla).map((e) => {
+        const base = { tema: e.tipo, explica: e.e || '', seg: api.SEG, original: e }
+        if (e.orden) {
+          const fichas = [...e.html.matchAll(/<button class="op ficha">([\s\S]*?)<\/button>/g)].map((m) => m[1])
+          return {
+            ...base, tipo: 'orden', fichas, valor: e.orden, html: `<p class="preg">${e.p}</p>`, solucion: e.orden.join(' → '),
+            revisa: (v) => Array.isArray(v) && v.join('|') === e.orden.join('|'),
+          }
+        }
+        return { ...base, tipo: 'opciones', vf: e.ops.length === 2, ops: e.ops, correcta: e.ok, html: `<p class="preg">${e.p}</p>`, solucion: e.ops[e.ok], revisa: (i) => i === e.ok }
+      })
+    },
+    repaso: repasoPorTema,
+  }
+}
+
+// Comprensión lectora: cada texto se lee con reloj, se oculta y luego vienen sus preguntas.
+// Cada respuesta equivocada trae el mensaje de su error (MENSAJES + etiquetaDe del prototipo).
+function lectura(mod) {
+  const api = mod.crear()
+  const etiqueta = (q, v) => { try { return api.etiquetaDe(q, v) } catch { return 'PRISA' } }
+  const pregunta = (q) => {
+    const base = { forma: q.forma, html: q.p, explica: q.e || '', original: q }
+    if (q.forma === 'mc' || q.forma === 'toca' || q.forma === 'ldn') {
+      const ops = q.forma === 'ldn' ? api.LDN : q.ops.map((o) => o[0])
+      return {
+        ...base, tipo: 'opciones', ops, correcta: q.ok, solucion: ops[q.ok],
+        revisa: (v) => v === q.ok, error: (v) => (v === null || v < 0 ? 'PRISA' : etiqueta(q, v)),
+      }
+    }
+    if (q.forma === 'multi') {
+      const clave = [...q.ok].sort().join()
+      return {
+        ...base, tipo: 'multi', ops: q.ops, correctas: q.ok, solucion: q.ok.map((j) => q.ops[j]).join(' · '),
+        revisa: (v) => Array.isArray(v) && [...v].sort().join() === clave, error: () => q.otro || 'PRISA',
+      }
+    }
+    const limpia = (t) => { let v = String(t ?? '').trim(); if (q.mayus) v = v.toUpperCase(); if (q.sinMayus) v = v.toLowerCase(); return v }
+    return {
+      ...base, tipo: q.forma === 'num' ? 'numero' : 'texto', solucion: String(q.ok),
+      revisa: (t) => (q.forma === 'num' ? parseInt(String(t ?? '').trim(), 10) === q.ok : limpia(t) === q.ok),
+      error: (t) => {
+        if (String(t ?? '').trim() === '') return 'PRISA'
+        if (q.forma === 'num') { const v = parseInt(String(t).trim(), 10); return Number.isNaN(v) ? 'PRISA' : etiqueta(q, v) }
+        return etiqueta(q, q.mayus || q.sinMayus ? limpia(t) : String(t).trim())
+      },
+    }
+  }
+  return {
+    flujo: 'lectura',
+    aprueba: api.CFG.aprueba,
+    mensajes: api.MENSAJES,
+    intento(semilla) {
+      return api.intento(semilla).map((f) => ({
+        nombre: f.nombre, lectura: f.lectura.startsWith('<') ? f.lectura : `<p>${f.lectura}</p>`, datos: f.datos || '',
+        seg: Math.ceil(api.tiempoLectura(f)), preguntas: f.preg.map(pregunta),
+      }))
+    },
+  }
+}
+
+// Dibujo (cuestionario de concepto) y Caligrafía (opciones, verdadero o falso, ordenar y "compara" con letras dibujadas).
+// Una a la vez, con reloj. La entrega con foto va aparte.
+function datos(mod) {
+  const D = mod.DATOS
+  const revolver = (rnd, a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } return a }
+  const opciones = (rnd, tema, html, ops, ok, explica, seg = 45, fijas = false) => {
+    const orden = fijas ? ops.map((_, i) => i) : revolver(rnd, ops.map((_, i) => i))
+    const vis = orden.map((i) => ops[i]), c = orden.indexOf(ok)
+    return { tema, tipo: 'opciones', vf: ops.length === 2, html, ops: vis, correcta: c, solucion: vis[c], explica, seg, revisa: (v) => v === c }
+  }
+  const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+  return {
+    flujo: 'reloj',
+    aprueba: 9,
+    intento(semilla) {
+      const rnd = mulberry32(semilla)
+      if (D.quiz) {
+        return revolver(rnd, D.quiz).slice(0, 10).map((q) => opciones(rnd, 'Preguntas de concepto', `<p class="preg">${esc(q.p)}</p>`, q.o.map(esc), q.c, esc(q.e || '')))
+      }
+      const todas = D.preguntas
+      const comp = revolver(rnd, todas.filter((q) => q.t === 'compara')).slice(0, 1)
+      const lista = revolver(rnd, comp.concat(revolver(rnd, todas.filter((q) => !comp.includes(q)))).slice(0, Math.min(D.n || 10, todas.length)))
+      return lista.map((q) => {
+        const html = `<p class="preg">${esc(q.q)}</p>`
+        if (q.t === 'vf') return opciones(rnd, 'Verdadero o falso', html, ['Verdadero', 'Falso'], q.ok ? 0 : 1, '', 30, true)
+        if (q.t === 'om') return opciones(rnd, 'Elige la respuesta', html, q.ops.map(esc), q.ok, '')
+        if (q.t === 'compara') {
+          const dibuja = (m) => { try { return mod.muestra(m) } catch { return esc(m.texto) } }
+          return opciones(rnd, 'Compara', html, [`<b>A</b>${dibuja(q.a)}`, `<b>B</b>${dibuja(q.b)}`], q.ok === 'A' ? 0 : 1, '', 60, true)
+        }
+        const fichas = revolver(rnd, q.pasos)
+        return { tema: 'Ordena', tipo: 'orden', html, fichas, valor: q.pasos, solucion: q.pasos.join(' → '), explica: '', seg: 60,
+          revisa: (v) => Array.isArray(v) && v.join('|') === q.pasos.join('|') }
+      })
+    },
+    repaso: repasoPorTema,
+  }
+}
+
+const ADAPTADORES = { receta, logica, precio, huerto, pasos, gramatica, estudio, lectura, datos }
 
 export function adaptar(mod) {
   const a = ADAPTADORES[mod.formato]

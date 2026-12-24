@@ -6,6 +6,9 @@ import {
   cambiarRol, borrarDatos, enviarAviso, useGratis, cambiarGratis, cambiarAccesos, referenciaUsada,
 } from '../datos/campus.js'
 import AdminAccesos from './AdminAccesos.jsx'
+import { AdminEntregas } from './AdminEntregas.jsx'
+import { usePendientes, aprobar, rechazar, abrirComprobante } from '../datos/solicitudes.js'
+import { PAGO, precioTexto } from '../config/pago.js'
 
 const fecha = (t) => (t?.seconds ? new Date(t.seconds * 1000).toLocaleDateString('es-MX', { day: 'numeric', month: 'short', year: 'numeric' }) : '—')
 const claseInput = 'w-full rounded border border-hall-navy/20 bg-white px-3 py-2 text-base focus:outline-none focus:ring-2 focus:ring-hall-gold'
@@ -23,7 +26,8 @@ export default function Admin() {
   const [error, setError] = useState('')
   const [buscar, setBuscar] = useState('')
   const [elegido, setElegido] = useState(null)
-  const [pestana, setPestana] = useState('accesos')
+  const [pestana, setPestana] = useState('compras')
+  const pendientes = usePendientes()
   const [borrador, setBorrador] = useState({}) // cambios sin guardar de la tabla de accesos
   const { usuario: yo } = useSesion()
 
@@ -57,8 +61,8 @@ export default function Admin() {
         {usuarios ? `${reales.length} alumnos (sin contar pruebas ni equipo) · ${conCurso.length} con algún curso` : 'Cargando…'}
       </p>
 
-      <div className="flex gap-2 mb-6" role="tablist">
-        {[['accesos', 'Accesos'], ['usuarios', 'Fichas de usuarios'], ['gratis', 'Lecciones gratis']].map(([id, t]) => (
+      <div className="flex flex-wrap gap-2 mb-6" role="tablist">
+        {[['compras', `Compras${pendientes?.length ? ` (${pendientes.length})` : ''}`], ['entregas', 'Entregas con foto'], ['accesos', 'Accesos'], ['usuarios', 'Fichas de usuarios'], ['gratis', 'Lecciones gratis']].map(([id, t]) => (
           <button key={id} role="tab" aria-selected={pestana === id} onClick={() => setPestana(id)}
             className={`px-4 py-2 rounded text-sm font-semibold ${pestana === id ? 'bg-hall-navy text-white' : 'bg-white text-hall-navy border border-hall-navy/15'}`}>
             {t}
@@ -68,7 +72,7 @@ export default function Admin() {
 
       {error && <p role="alert" className="text-sm bg-red-50 text-red-800 rounded px-3 py-2 mb-4">{error}</p>}
 
-      {pestana === 'accesos' ? (
+      {pestana === 'compras' ? <Compras pendientes={pendientes} recargar={recargar} /> : pestana === 'entregas' ? <AdminEntregas /> : pestana === 'accesos' ? (
         <AdminAccesos usuarios={usuarios} borrador={borrador} setBorrador={setBorrador} guardar={guardarAccesos} referenciaUsada={referenciaUsada} />
       ) : pestana === 'gratis' ? <Gratis /> : (
         <div className="grid lg:grid-cols-[22rem_1fr] gap-6 items-start">
@@ -313,6 +317,79 @@ function Gratis() {
           )
         })}
       </ul>
+    </div>
+  )
+}
+
+// Se descarga solo al pedirlo: son datos financieros del alumno.
+function Comprobante({ ruta }) {
+  const [url, setUrl] = useState('')
+  const [estado, setEstado] = useState('')
+  useEffect(() => () => { if (url) URL.revokeObjectURL(url) }, [url])
+  const ver = async () => {
+    if (url) return setUrl('')
+    setEstado('Cargando…')
+    try { setUrl(URL.createObjectURL(await abrirComprobante(ruta))); setEstado('') } catch (e) { console.warn(e); setEstado('No se pudo abrir el comprobante.') }
+  }
+  return (
+    <span className="block mt-1">
+      <button type="button" onClick={ver} aria-expanded={Boolean(url)} className="underline font-semibold text-hall-navy hover:text-hall-gold">{url ? 'Ocultar comprobante' : 'Ver comprobante'}</button>
+      {estado && <span role="status" className="ml-2">{estado}</span>}
+      {url && (
+        <a href={url} target="_blank" rel="noreferrer" className="block mt-2 underline text-hall-navy">
+          {ruta.endsWith('.pdf') ? 'Abrir el PDF' : <img src={url} alt="Comprobante de pago" className="max-h-96 max-w-full rounded border border-hall-navy/15" />}
+        </a>
+      )}
+    </span>
+  )
+}
+
+function Compras({ pendientes, recargar }) {
+  const { usuario: yo } = useSesion()
+  const [msg, setMsg] = useState({ tipo: 'ok', texto: '' })
+  const [ocupado, setOcupado] = useState('')
+  if (pendientes === null) return <p className="text-sm text-hall-dark/60">Cargando…</p>
+  const activar = async (s) => {
+    if (await referenciaUsada(s.referencia)
+      && !window.confirm(`El folio ${s.referencia} ya está registrado en otro pago. Podría ser un recibo repetido. ¿Activar de todos modos?`)) return false
+    await aprobar(s, yo.uid, PAGO.modoPrueba)
+  }
+  const hacer = async (s, accion, ok) => {
+    setOcupado(s.id)
+    try { if (await accion() !== false) setMsg({ tipo: 'ok', texto: ok }); recargar() } catch (e) { console.warn(e); setMsg({ tipo: 'error', texto: 'No se pudo guardar. Revisa tu conexión o tus permisos.' }) }
+    setOcupado('')
+  }
+  return (
+    <div className="bg-white rounded-lg border border-hall-navy/10 p-6">
+      <p className="text-sm text-hall-dark/70 mb-4">
+        Cuando un alumno aprieta «Ya pagué», su compra llega aquí. Revisa el depósito y activa el curso: se le abre y le llega un aviso.
+        {PAGO.modoPrueba && ' Sitio en prueba: los pagos son simulados, no hay depósito que revisar.'}
+      </p>
+      {msg.texto && (
+        <p role={msg.tipo === 'error' ? 'alert' : 'status'} className={`text-sm rounded px-3 py-2 mb-4 ${msg.tipo === 'error' ? 'bg-red-50 text-red-800' : 'bg-green-50 text-green-800'}`}>{msg.texto}</p>
+      )}
+      {pendientes.length === 0 ? <p className="text-sm text-hall-dark/60">No hay compras pendientes.</p> : (
+        <ul className="divide-y divide-hall-navy/10">
+          {pendientes.map((s) => (
+            <li key={s.id} className="py-4 flex flex-wrap items-center justify-between gap-3">
+              <span className="text-sm min-w-0">
+                <b className="block text-hall-navy break-words">{s.titulo}</b>
+                <span className="block break-words [overflow-wrap:anywhere]">{s.nombre || 'Sin nombre'} · {s.correo}</span>
+                <span className="block text-hall-dark/60">{precioTexto(s.curso)} · {s.forma && `${s.forma} · `}Referencia: {s.referencia} · {fecha(s.fecha)}</span>
+                {s.comprobante && <Comprobante ruta={s.comprobante} />}
+              </span>
+              <span className="flex gap-2 shrink-0">
+                <button disabled={!!ocupado} onClick={() => hacer(s, () => activar(s), `Activado: ${s.titulo} para ${s.nombre || s.correo}.`)}
+                  className="bg-hall-navy text-white text-sm font-semibold px-4 py-2 rounded hover:bg-hall-dark disabled:opacity-60">Activar</button>
+                <BotonChico peligro disabled={!!ocupado} onClick={() => {
+                  const motivo = window.prompt('¿Por qué se rechaza? (lo verá el alumno)', 'No encontramos tu depósito')
+                  if (motivo !== null) hacer(s, () => rechazar(s, yo.uid, motivo), 'Compra rechazada.')
+                }}>Rechazar</BotonChico>
+              </span>
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   )
 }

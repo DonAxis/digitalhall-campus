@@ -15,6 +15,9 @@ import Cursos from './pages/Cursos.jsx'
 import Curso from './pages/Curso.jsx'
 import Leccion from './pages/Leccion.jsx'
 import Admin from './pages/Admin.jsx'
+import Examen from './pages/Examen.jsx'
+import Certificado from './pages/Certificado.jsx'
+import Verificar from './pages/Verificar.jsx'
 import { PruebaMotor } from './motor/PruebaMotor.jsx'
 
 export default function App() {
@@ -35,6 +38,10 @@ export default function App() {
             <Route path="/privacidad" element={<Privacidad />} />
             <Route path="/cursos" element={<Cursos />} />
             <Route path="/cursos/:id" element={<Curso />} />
+            <Route path="/cursos/:id/examen" element={<SoloConSesion><Examen /></SoloConSesion>} />
+            <Route path="/certificado/:folio" element={<Certificado />} />
+            <Route path="/verificar" element={<Verificar />} />
+            <Route path="/verificar/:folio" element={<Verificar />} />
             <Route path="/cursos/:id/:n" element={<SoloConSesion><Leccion /></SoloConSesion>} />
             <Route path="/admin" element={<SoloConSesion><SoloAdmin><Admin /></SoloAdmin></SoloConSesion>} />
             {import.meta.env.DEV && <Route path="/prueba-motor/:id/:n" element={<PruebaMotor />} />}
