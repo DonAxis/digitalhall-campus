@@ -38,7 +38,8 @@ export default function AdminAccesos({ usuarios, borrador, setBorrador, guardar,
     return (usuarios || []).filter((u) => !q || `${u.nombre} ${u.correo}`.toLowerCase().includes(q))
   }, [usuarios, buscar])
 
-  const tenia = (u, id) => Boolean(u.accesos?.cursos?.[id])
+  // Una cuenta que "ve todo" (prueba o equipo) cuenta como si tuviera cada curso marcado.
+  const tenia = (u, id) => u.accesos?.todo === true || Boolean(u.accesos?.cursos?.[id])
   const tiene = (u, id) => borrador[u.uid]?.[id] ?? tenia(u, id)
 
   const marcar = (u, cursos, si) => {
@@ -136,18 +137,18 @@ export default function AdminAccesos({ usuarios, borrador, setBorrador, guardar,
                   {COLUMNAS.flatMap((col) => {
                     const n = col.cursos.filter((c) => tiene(u, c.id)).length
                     const total = col.cursos.length
-                    const estado = todo || n === total ? 'todos' : n ? 'algunos' : 'ninguno'
+                    const estado = n === total ? 'todos' : n ? 'algunos' : 'ninguno'
                     const clase = 'text-center px-3 py-2 border-b border-hall-navy/10 group-hover:bg-hall-cream/60'
                     return [
                       <td key={col.id} className={`${clase} border-l`}>
-                        <Casilla estado={estado} disabled={todo || ocupado} aria-label={`${nombre(u)}: ${col.titulo}`}
+                        <Casilla estado={estado} disabled={ocupado} aria-label={`${nombre(u)}: ${col.titulo}`}
                           cambiada={col.cursos.some((c) => borrador[u.uid]?.[c.id] !== undefined)}
                           onChange={() => marcar(u, col.cursos, n !== total)} />
-                        {total > 1 && !todo && n > 0 && <span className="block text-[11px] text-hall-dark/60">{n} de {total}</span>}
+                        {total > 1 && n > 0 && n < total && <span className="block text-[11px] text-hall-dark/60">{n} de {total}</span>}
                       </td>,
                       ...(total > 1 && abiertas[col.id] ? col.cursos.map((c) => (
                         <td key={c.id} className={`${clase} bg-hall-cream/30`}>
-                          <Casilla estado={todo || tiene(u, c.id) ? 'todos' : 'ninguno'} disabled={todo || ocupado} aria-label={`${nombre(u)}: ${nombreCompleto(c)}`}
+                          <Casilla estado={tiene(u, c.id) ? 'todos' : 'ninguno'} disabled={ocupado} aria-label={`${nombre(u)}: ${nombreCompleto(c)}`}
                             cambiada={borrador[u.uid]?.[c.id] !== undefined}
                             onChange={() => marcar(u, [c], !tiene(u, c.id))} />
                         </td>
@@ -174,6 +175,7 @@ export default function AdminAccesos({ usuarios, borrador, setBorrador, guardar,
                 <b className="text-hall-navy">{nombre(u)}</b>
                 {dar.length > 0 && <span className="block text-green-800">Dar: {dar.map(nombreCompleto).join('; ')}</span>}
                 {quitar.length > 0 && <span className="block text-red-800">Quitar: {quitar.map(nombreCompleto).join('; ')}</span>}
+                {u.accesos?.todo && <span className="block text-hall-dark/70">Dejará de ver todo: solo verá los cursos que queden marcados.</span>}
               </li>
             ))}
           </ul>

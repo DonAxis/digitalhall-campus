@@ -39,6 +39,9 @@ export default function Admin() {
   const guardarAccesos = async ({ u, dar, quitar, pago }) => {
     await cambiarAccesos({
       uid: u.uid, dar: dar.map((c) => ({ id: c.id, titulo: nombreCorto(c) })), quitar, porUid: yo.uid, pago,
+      conservar: u.accesos?.todo
+        ? CURSOS.filter((c) => !quitar.includes(c) && !u.accesos.cursos?.[c.id]).map((c) => c.id)
+        : undefined,
     })
     await recargar()
   }

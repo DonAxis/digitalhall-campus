@@ -1,11 +1,8 @@
-// Vitrina del alumno en "Mi cuenta": solo muestra lo que ya ganó.
-// Lo primero es el curso habilitado; después, una medalla por cada lección aprobada.
+// Vitrina de premios del alumno en "Mi cuenta": una repisa por curso, con el lugar
+// de cada medalla vacío hasta que la gana. Los cursos en sí van en "Mis cursos".
 import { useEffect, useState } from 'react'
-import { Link } from 'react-router-dom'
 import { CURSOS, nombreCorto, etiquetaLeccion } from '../config/cursos.js'
-import { puedeVer } from '../auth/Sesion.jsx'
 import { leerCalificaciones } from '../datos/calificaciones.js'
-import PORTADAS from '../config/portadas.generado.json'
 
 const METALES = [
   { desde: 1, nombre: 'Oro', cara: '#e2b84a', borde: '#a9812a' },
@@ -16,11 +13,17 @@ const metalDe = (c) => (c?.total > 0 ? METALES.find((m) => c.mejor / c.total >= 
 
 const Medalla = ({ metal }) => (
   <svg viewBox="0 0 64 80" className="w-12 h-auto" aria-hidden="true">
-    <path d="M18 2 L28 28 L36 28 L26 2 Z" fill="#1a2744" />
-    <path d="M46 2 L36 28 L28 28 L38 2 Z" fill="#c9a84c" />
-    <circle cx="32" cy="50" r="24" fill={metal.cara} stroke={metal.borde} strokeWidth="3" />
-    <circle cx="32" cy="50" r="17" fill="none" stroke={metal.borde} strokeOpacity=".55" strokeWidth="1.5" />
-    <path d="M32 39 l3.2 6.6 7.3 1 -5.3 5.1 1.3 7.2 -6.5-3.4 -6.5 3.4 1.3-7.2 -5.3-5.1 7.3-1 z" fill={metal.borde} fillOpacity=".8" />
+    {metal ? (
+      <>
+        <path d="M18 2 L28 28 L36 28 L26 2 Z" fill="#f5f0e8" />
+        <path d="M46 2 L36 28 L28 28 L38 2 Z" fill="#c9a84c" />
+        <circle cx="32" cy="50" r="24" fill={metal.cara} stroke={metal.borde} strokeWidth="3" />
+        <circle cx="32" cy="50" r="17" fill="none" stroke={metal.borde} strokeOpacity=".55" strokeWidth="1.5" />
+        <path d="M32 39 l3.2 6.6 7.3 1 -5.3 5.1 1.3 7.2 -6.5-3.4 -6.5 3.4 1.3-7.2 -5.3-5.1 7.3-1 z" fill={metal.borde} fillOpacity=".8" />
+      </>
+    ) : (
+      <circle cx="32" cy="50" r="24" fill="#0d1424" fillOpacity=".45" stroke="#f5f0e8" strokeOpacity=".4" strokeWidth="2" strokeDasharray="5 5" />
+    )}
   </svg>
 )
 
@@ -35,67 +38,40 @@ export function Vitrina({ uid, accesos }) {
     return () => { vivo = false }
   }, [uid])
 
-  const ganados = CURSOS.map((c) => ({
-    curso: c,
-    habilitado: Boolean(accesos?.cursos?.[c.id]),
-    medallas: c.lecciones
-      .map((l) => ({ leccion: l, metal: metalDe(notas?.[`${c.id}_${l.n}`]) }))
-      .filter((m) => m.metal),
-  })).filter((g) => g.habilitado || g.medallas.length > 0)
+  const repisas = CURSOS.map((c) => ({
+    id: c.id,
+    titulo: nombreCorto(c),
+    lugares: c.lecciones
+      .filter((l) => l.n !== 'guia')
+      .map((l) => ({ id: l.n, nombre: etiquetaLeccion(l.n), metal: metalDe(notas?.[`${c.id}_${l.n}`]) })),
+  })).filter((r) => accesos?.cursos?.[r.id] || r.lugares.some((l) => l.metal))
+  // Sin cursos ni medallas: el mueble se ve igual, con una repisa vacía.
+  if (!repisas.length) repisas.push({ id: 'vacia', titulo: 'Medallas', lugares: Array.from({ length: 6 }, (_, i) => ({ id: i })) })
+  const hayPremios = repisas.some((r) => r.lugares.some((l) => l.metal))
 
   return (
-    <section className="max-w-4xl mx-auto px-4 pb-20 -mt-6">
-      <h2 className="font-serif text-2xl font-bold text-hall-navy mb-4">Tu vitrina</h2>
-      {accesos?.suspendido ? (
-        <p className="text-sm text-red-800">Tu cuenta está suspendida. Si crees que es un error, escríbenos.</p>
-      ) : notas === null ? (
-        <p className="text-sm text-hall-dark/70">Cargando…</p>
-      ) : (
-        <>
-          {fallo && <p role="alert" className="text-sm bg-red-50 text-red-800 rounded px-3 py-2 mb-4">No pudimos cargar tus medallas. Recarga la página para intentarlo otra vez.</p>}
-          {accesos?.todo && <p className="text-sm mb-4">Tu cuenta tiene abiertos <Link to="/cursos" className="font-semibold text-hall-navy underline">todos los cursos</Link>.</p>}
-          {ganados.length > 0 ? (
-            <ul className="grid md:grid-cols-2 gap-5 items-start">
-              {ganados.map((g) => <Curso key={g.curso.id} {...g} abierto={puedeVer(accesos, g.curso.id)} />)}
+    <section className="max-w-3xl mx-auto px-4 pb-20 -mt-6">
+      <div className="bg-hall-navy text-hall-cream rounded-xl border-4 border-hall-gold/70 shadow-lg p-5 sm:p-8">
+        <h2 className="font-serif text-2xl font-bold text-hall-gold">Tu vitrina</h2>
+        <p className="text-sm text-hall-cream/80 mt-1 min-h-[1.25rem]">
+          {notas === null ? 'Cargando…' : hayPremios ? 'Una medalla por cada lección aprobada.' : 'Está vacía por ahora. Aprueba una lección con 90 % o más y gana tu primera medalla.'}
+        </p>
+        {fallo && <p role="alert" className="text-sm bg-red-50 text-red-800 rounded px-3 py-2 mt-4">No pudimos cargar tus medallas. Recarga la página para intentarlo otra vez.</p>}
+        {repisas.map((r) => (
+          <div key={r.id} className="mt-7">
+            <h3 className="text-sm font-semibold mb-3">{r.titulo}</h3>
+            <ul className="grid grid-cols-3 sm:grid-cols-6 gap-x-2 gap-y-4 pb-3 border-b-4 border-hall-gold/70">
+              {r.lugares.map((l) => (
+                <li key={l.id} className="flex flex-col items-center text-center text-xs">
+                  <Medalla metal={l.metal} />
+                  {l.nombre ? <span className="mt-1.5 text-hall-cream/80">{l.nombre}</span> : <span className="sr-only">Lugar vacío</span>}
+                  {l.nombre && (l.metal ? <span className="font-semibold text-hall-gold">{l.metal.nombre}</span> : <span className="sr-only">Sin medalla</span>)}
+                </li>
+              ))}
             </ul>
-          ) : (
-            <div className="rounded-xl border border-dashed border-hall-navy/25 px-6 py-10 text-center">
-              <p className="font-semibold text-hall-navy">Todavía está vacía.</p>
-              <p className="text-sm text-hall-dark/70 mt-1">
-                {accesos?.todo ? 'Aquí aparecerán tus medallas.' : 'Lo primero que verás aquí es tu curso, cuando lo habilitemos.'}
-              </p>
-              {!accesos?.todo && <Link to="/cursos" className="inline-block mt-4 text-sm font-semibold text-hall-navy underline">Ver los cursos</Link>}
-            </div>
-          )}
-        </>
-      )}
-    </section>
-  )
-}
-
-function Curso({ curso, habilitado, medallas, abierto }) {
-  return (
-    <li className="bg-white rounded-xl border border-hall-navy/10 shadow-sm overflow-hidden">
-      {PORTADAS[curso.id]?.portada && <img src={`/portadas/${curso.id}.webp`} alt="" loading="lazy" className="w-full aspect-video object-cover" />}
-      <div className="p-5">
-        <h3 className="font-serif text-lg font-bold text-hall-navy leading-snug">
-          <Link to={`/cursos/${curso.id}`} className="hover:text-hall-gold">{nombreCorto(curso)}</Link>
-        </h3>
-        {curso.rutaTitulo && <p className="text-sm text-hall-dark/70">{curso.titulo}</p>}
-        {habilitado && <p className="inline-block mt-2 text-xs font-semibold rounded px-2 py-1 bg-hall-gold/30 text-hall-navy">Curso habilitado</p>}
-        {medallas.length > 0 && (
-          <ul aria-label="Medallas" className="grid grid-cols-3 gap-3 mt-4">
-            {medallas.map(({ leccion, metal }) => (
-              <li key={leccion.n} className="flex flex-col items-center text-center gap-1">
-                <Medalla metal={metal} />
-                <span className="text-xs font-semibold text-hall-navy">{etiquetaLeccion(leccion.n)}</span>
-                <span className="text-xs text-hall-dark/70">{metal.nombre}</span>
-              </li>
-            ))}
-          </ul>
-        )}
-        {abierto && <Link to={`/cursos/${curso.id}`} className="inline-block mt-4 text-sm font-semibold text-hall-navy underline hover:text-hall-gold">Entrar al curso</Link>}
+          </div>
+        ))}
       </div>
-    </li>
+    </section>
   )
 }

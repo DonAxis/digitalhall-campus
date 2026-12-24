@@ -87,12 +87,14 @@ export async function darAcceso({ uid, cursoId, titulo, porUid, pago }) {
 
 // Tabla de accesos: da y quita varios cursos de un alumno en una sola operación.
 // Solo toca los cursos que cambian, así dos managers pueden trabajar a la vez.
-export async function cambiarAccesos({ uid, dar, quitar, porUid, pago }) {
+// conservar: ids que se quedan al pasar una cuenta de "ve todo" a cursos sueltos (sin aviso ni pago).
+export async function cambiarAccesos({ uid, dar, quitar, porUid, pago, conservar }) {
   const batch = writeBatch(db)
   const cursos = {}
+  conservar?.forEach((id) => { cursos[id] = { desde: serverTimestamp(), por: porUid } })
   dar.forEach((c) => { cursos[c.id] = { desde: serverTimestamp(), por: porUid } })
   quitar.forEach((c) => { cursos[c.id] = deleteField() })
-  batch.set(doc(db, 'campus_accesos', uid), { cursos }, { merge: true })
+  batch.set(doc(db, 'campus_accesos', uid), conservar ? { cursos, todo: false } : { cursos }, { merge: true })
   if (dar.length && pago && (pago.forma || pago.monto || pago.referencia || pago.fecha)) {
     batch.set(doc(collection(db, 'campus_pagos')), {
       uid, curso: dar[0].id, cursos: dar.map((c) => c.id), forma: pago.forma, monto: pago.monto,
